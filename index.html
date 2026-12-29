@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<!-- Protección del navegador: solo pueden correr scripts de estos sitios. Si se suma un servicio nuevo, hay que agregarlo acá. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.google-analytics.com https://connect.facebook.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' data: blob: https: wss://*.supabase.co; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.facebook.com https://td.doubleclick.net https://www.googletagmanager.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://www.facebook.com">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-10WE08DXZN"></script>
 <script>
@@ -20,10 +22,8 @@
 <link rel="apple-touch-icon" href="/favicon.png">
 <link rel="shortcut icon" href="/favicon.png">
 <title>Registro audiovisual de música electrónica | Archivo Secreto del Lab</title>
-<meta name="description" content="Grabá tu DJ set en San Telmo, Buenos Aires: video editado, audio masterizado, fotos y clips. Más de 200 sets de la escena electrónica porteña. Reservá online.">
+<meta name="description" content="Grabá tu DJ set en Buenos Aires: video editado, audio masterizado, fotos y clips. Más de 200 sets de la escena electrónica porteña. Reservá online.">
 <meta name="robots" content="index, follow">
-<!-- CSP temporarily disabled for Figma capture -->
-<!-- <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://apis.google.com https://accounts.google.com https://fonts.googleapis.com https://*.supabase.co https://api.allorigins.win https://corsproxy.io https://*.cloudflare.com https://www.googletagmanager.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: https://*.google-analytics.com https://www.googletagmanager.com; frame-src https://www.youtube.com https://calendar.google.com https://content.googleapis.com https://content-sheets.googleapis.com https://docs.google.com;"> -->
 <link rel="canonical" href="https://archivosecretodellab.com">
   <meta property="og:title" content="Registro audiovisual de música electrónica | Archivo Secreto del Lab">
   <meta property="og:description" content="Registro audiovisual independiente de la escena electrónica porteña. Más de 200 DJ sets en el archivo. Reservá online. Buenos Aires, Argentina.">
@@ -41,7 +41,7 @@
   <meta name="twitter:image" content="https://archivosecretodellab.com/img/og-cover.jpg">
   <meta name="author" content="Archivo Secreto del Lab">
   <meta name="geo.region" content="AR-C">
-  <meta name="geo.placename" content="San Telmo, Buenos Aires">
+  <meta name="geo.placename" content="Buenos Aires">
 <script type="application/ld+json">
 [
   {
@@ -57,7 +57,7 @@
     "email": "produccion@archivosecretodellab.com",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "San Telmo, Buenos Aires",
+      "addressLocality": "Buenos Aires",
       "addressRegion": "Ciudad Autónoma de Buenos Aires",
       "addressCountry": "AR"
     },
@@ -65,6 +65,45 @@
       "@type": "City",
       "name": "Buenos Aires"
     },
+    "foundingDate": "2025",
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Grecia Talavera",
+        "alternateName": "Grecia",
+        "jobTitle": "Fotografía y comunicación en medios digitales",
+        "description": "Realizadora audiovisual y directora creativa. Construyó el universo visual del Archivo, fotografía cada set y se encarga de la comunicación de la marca.",
+        "url": "https://archivosecretodellab.com/dj/grecia/",
+        "sameAs": [
+          "https://www.instagram.com/garevalat/",
+          "https://archivosecretodellab.com/dj/grecia/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Ivan Kamenskii",
+        "alternateName": "Saiti",
+        "jobTitle": "Producción audiovisual y edición de sets",
+        "description": "DJ y productor musical. Dirige cada grabación y edita los videosets del Archivo.",
+        "url": "https://archivosecretodellab.com/dj/saiti/",
+        "sameAs": [
+          "https://www.instagram.com/by.saiti/",
+          "https://archivosecretodellab.com/dj/saiti/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Dmitrii Mokhutov",
+        "alternateName": "Di-Moss",
+        "jobTitle": "Ingeniería de sonido y audio mastering",
+        "description": "DJ y productor musical. Mezcla y masteriza el audio de los registros del Archivo.",
+        "url": "https://archivosecretodellab.com/dj/di-moss/",
+        "sameAs": [
+          "https://www.instagram.com/djdi_moss/",
+          "https://archivosecretodellab.com/dj/di-moss/"
+        ]
+      }
+    ],
     "priceRange": "$$",
     "currenciesAccepted": "ARS",
     "paymentAccepted": "Mercado Pago, Efectivo, Transferencia bancaria",
@@ -73,7 +112,7 @@
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
         "opens": "11:00",
-        "closes": "20:00"
+        "closes": "18:00"
       }
     ],
     "hasOfferCatalog": {
@@ -85,7 +124,7 @@
           "itemOffered": {
             "@type": "Service",
             "name": "Grabación de DJ Set — Common Liveset",
-            "description": "Grabación audiovisual profesional de DJ set en San Telmo, Buenos Aires. Incluye producción, grabación y publicación en el Archivo Secreto del Lab.",
+            "description": "Grabación audiovisual profesional de DJ set en Buenos Aires. Incluye producción, grabación y publicación en el Archivo Secreto del Lab.",
             "serviceType": "DJ Set Recording"
           }
         },
@@ -94,7 +133,7 @@
           "itemOffered": {
             "@type": "Service",
             "name": "DJ JAM — Sesión de Grabación Grupal",
-            "description": "Sesiones grupales de grabación DJ en formato jornada. Varios DJs de la escena electrónica porteña en una misma sesión.",
+            "description": "Sesiones grupales de grabación DJ con CDJ en formato jornada. Varios DJs de la escena electrónica porteña en una misma sesión.",
             "serviceType": "Group DJ Recording Session"
           }
         }
@@ -129,6 +168,78 @@
   }
 ]
 </script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "¿Qué tengo que traer?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tus tracks en USB (analizados en Rekordbox) y tus auriculares. Si no tenés, te alquilamos unos por $10.000. Llegá mínimo 10 minutos antes. Hay 10 minutos de tolerancia y la demora se descuenta de tu set. Si llegás más tarde, hay que reagendar y la seña se pierde."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué equipo hay en cabina?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Todos los días, Pioneer XDJ-RX2. En la DJ JAM, CDJ-2000NXS2 con mixer DJM-900NXS2: son fechas especiales con cupos limitados, a $90.000 el set solo y $110.000 el B2B, y las anunciamos en Instagram. Si tocás con vinilos, controlador o tu propio mixer, avisanos antes de la sesión para coordinarlo."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cómo reservo mi fecha?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En menos de 24 hs te escribimos por WhatsApp para coordinar el día y la hora. Ahí te pasamos los datos de Mercado Pago para la seña de $40.000, que deja tu fecha reservada. La seña no tiene devolución, se descuenta del total y con ella te pasamos la dirección."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cómo pago el resto?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "La seña se descuenta del total. El resto lo pagás el día de la grabación, en efectivo o por transferencia."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Puedo cambiar la fecha o cancelar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí, podés reprogramar: avisanos con al menos 48 hs de anticipación y elegí una nueva fecha dentro de los 7 días siguientes. La seña no tiene devolución: si cancelás, se pierde."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuándo recibo el material?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En menos de 10 días te llega el link de descarga con tu videoset, el audio masterizado, las fotos y los 4 best moments. El contenido es 100% individual, salvo en los sets B2B. El link vence a los 10 días y después se elimina: bajalo apenas lo recibas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Hay descuento si ya grabé en el Archivo?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí: si ya grabaste un set con nosotros, tenés 10% OFF de comunidad. Aplica solo al Set Common y se descuenta el día de la grabación."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Dónde se publica mi set?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En el YouTube y el Instagram del Archivo, y en tu ficha dentro de archivosecretodellab.com, junto a todos los artistas del registro."
+   }
+  }
+ ]
+}
+</script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,700;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
 
@@ -156,7 +267,7 @@ body::before{
   content:'';
   position:fixed;
   inset:-20px;
-  background:url('/img/bg-hero.png') center center / cover no-repeat;
+  background:url('/img/bg-hero.webp') center center / cover no-repeat;
   filter:blur(2px) brightness(.5) saturate(1.25) contrast(1.1);
   transform:scale(1.02);
   z-index:0;
@@ -183,7 +294,7 @@ body:has(#pg-home.on)::after{opacity:1; transition:opacity 1.2s cubic-bezier(.16
 #ticker{z-index:7500}
 /* Terminal cursor personalizado (parpadeante) — sólo desktop con mouse */
 @media (hover:hover) and (pointer:fine){
-  html,body,a,button,.snt,.nt,.fc,.gc,.logo,.admin-lock,.fb,.chip,.tdbtn,.cta{cursor:none}
+  .snt,.nt,.fc,.gc,.logo,.admin-lock,.fb,.chip,.tdbtn,.cta,[onclick]{cursor:pointer}
   input,textarea,select,[contenteditable="true"]{cursor:text}
 }
 #term-cursor{
@@ -1551,14 +1662,74 @@ fbq('track', 'PageView');
   .gc-set .gc-set-img,.gc-set:hover .gc-set-img{filter:none !important;transition:none !important}
 }
 </style>
+<style>
+/* Limpieza visual (dic 2026): sin líneas divisorias en el menú ni brillo en el botón principal. */
+#hdr,#nav,.subnav{border-bottom-color:transparent}
+.cta,.cta:hover,#pg-home .cta,#pg-home .cta:hover{box-shadow:none}
+</style>
+<style>
+/* Accesibilidad y lectura (dic 2026) */
+a.nt,a.snt,a.logo,a.cta{text-decoration:none}a.logo{color:inherit}
+.nt:focus-visible,.snt:focus-visible,.logo:focus-visible,.cta:focus-visible,.admin-lock:focus-visible,.gc-set:focus-visible,.asdl-foot a:focus-visible,.asdl-foot button:focus-visible{outline:2px solid #fff;outline-offset:-3px}
+.h-d{color:rgba(255,255,255,.78)}
+.gts .gts-wall-n{color:#1b00e6}
+#pg-home .h-n{color:#1b00e6;-webkit-text-stroke-color:#1b00e6}
+.srch::placeholder{color:rgba(255,255,255,.6)}
+.gc-set-fecha,.gc-set.no-cover .gc-set-fecha,.gc-set-multi{color:rgba(255,255,255,.82)}
+#pg-archivo .texto-archivo .arc-stat-n{color:#1b00e6!important}
+#pg-archivo .texto-archivo .arc-m-kicker{color:#fff!important}
+.cta-par{display:flex;flex-wrap:wrap;gap:12px;pointer-events:auto}
+#pg-home .cta-2,.cta-2{background:rgba(6,6,6,.45);border:1px solid rgba(255,255,255,.55)}
+#pg-home .cta-2:hover,.cta-2:hover{background:#fff;color:#060606}
+@media(max-width:700px){
+  #nav{justify-content:space-between;padding:0 12px}
+  .nt{font-size:12px;letter-spacing:.04em;padding:0 6px;height:44px}
+  .nt-largo{display:none}
+  /* Portada en celular: ARCHIVO +200 SETS manda. El texto de arriba no se ve, pero sigue para Google y lectores de pantalla. */
+  #pg-home .h-eye{position:absolute!important;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  #pg-home .h-w,#pg-home .h-n{font-size:min(22.5vw,17vh)!important;line-height:.94!important;letter-spacing:-.06em}
+  #pg-home .h-c{margin-bottom:18px}
+  .snt{height:44px}
+  #pg-home .cta{font-size:12px;letter-spacing:.12em;padding:0 18px;min-height:48px}
+  .asdl-foot ul{gap:0}
+  .asdl-foot ul a,.asdl-foot ul button{display:flex;align-items:center;min-height:44px;width:100%}
+}
+@media(max-width:360px){.nt{font-size:11px;letter-spacing:0;padding:0 4px}}
+</style>
+<style>
+/* ── DJ Sets: la ficha entra completa en cualquier tamaño de tarjeta ── */
+.gc-set{container-type:inline-size}
+.gc-set-ficha{padding:clamp(10px,4cqw,24px);background:rgba(6,6,6,.72)}
+.ficha-inner{max-width:none;width:auto;text-align:left}
+.ficha-name{font-size:clamp(15px,4.6cqw,24px);line-height:1.15;letter-spacing:-.02em;margin-bottom:clamp(8px,2.6cqw,16px);overflow-wrap:anywhere}
+.ficha-data{gap:clamp(3px,1.2cqw,8px);margin-bottom:clamp(10px,3cqw,18px)}
+.ficha-row{grid-template-columns:auto minmax(0,1fr);gap:14px}
+.ficha-row .k{width:8ch;font-size:12px;letter-spacing:0;text-transform:none;text-align:left;color:rgba(255,255,255,.76)}
+.ficha-row .v{font-size:clamp(12px,2.8cqw,14px);line-height:1.35;letter-spacing:0}
+.ficha-actions{justify-content:flex-start;margin-top:0}
+.ficha-btn-archive{font-size:12px;letter-spacing:.06em;text-transform:none;padding:clamp(7px,2cqw,11px) 18px;background:var(--b)}
+/* ── DJ JAM: una línea por jornada ── */
+.jsec{padding:26px 0 30px}.jh{padding:0 40px}
+.jdate,.jcnt{font-size:12px;letter-spacing:.08em}
+.jfila{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:12px 0;margin:-12px 0}.jfila::-webkit-scrollbar{display:none}
+.jfila .gc-set{flex:none;width:clamp(270px,29vw,460px)}
+.jfila .gc-set:hover{transform:none}
+.jfila:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+@media(max-width:700px){.jh{padding:0 12px;gap:4px 12px}.jdate,.jcnt{letter-spacing:0}}
+</style>
+<style>
+/* Textura: pinceladas de la tela pintada de la cabina. Azul de marca de base, negro muy sutil. */
+#pg-agenda,#pg-djsets,#pg-renta,#pg-archivo{background:#060606 url('/img/textura-negra.webp') 50% 0/900px auto}
+#pg-agenda .gts-llevas,#pg-agenda .gts-end,#pg-agenda .gts-fmt.on{background:#1b00e6 url('/img/textura-azul.webp') 50% 30%/900px auto}
+</style>
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1133425549194108&ev=PageView&noscript=1"/></noscript>
 
 <!-- NOISE + SCANLINES (Windows 98 vibe) -->
-<div id="noise"></div>
-<div id="scan"></div>
-<div id="term-cursor"></div>
+
+
+
 <!-- TICKER (CNN style) -->
 <div id="ticker">
   <div class="tk-tag" id="tk-tag" onclick="tickerTagClick()" role="link" tabindex="0" title="Archivo Secreto del Lab" aria-label="Archivo Secreto del Lab" onkeydown="if(event.key==='Enter'){tickerTagClick();}">ASDL</div>
@@ -1567,7 +1738,7 @@ fbq('track', 'PageView');
       <span class="hl">PRÓXIMO ESTRENO</span><span class="sep">·</span>
       <span class="tk-next-artist">Muy pronto</span><span class="sep">·</span>
       <span class="tk-next-date"></span><span class="sep">·</span>
-      <span class="hl">Reservá tu fecha</span><span class="sep">——</span>
+      <span class="hl">Reservá tu set</span><span class="sep">——</span>
       <span>Archivo Secreto del Lab</span><span class="sep">·</span>
       <span>Buenos Aires</span><span class="sep">·</span>
       <span>Digital Electronic Archive</span><span class="sep">·</span>
@@ -1575,7 +1746,7 @@ fbq('track', 'PageView');
       <span class="hl">PRÓXIMO ESTRENO</span><span class="sep">·</span>
       <span class="tk-next-artist">Muy pronto</span><span class="sep">·</span>
       <span class="tk-next-date"></span><span class="sep">·</span>
-      <span class="hl">Reservá tu fecha</span><span class="sep">——</span>
+      <span class="hl">Reservá tu set</span><span class="sep">——</span>
       <span>Archivo Secreto del Lab</span><span class="sep">·</span>
       <span>Buenos Aires</span><span class="sep">·</span>
       <span>Digital Electronic Archive</span><span class="sep">·</span>
@@ -1587,26 +1758,26 @@ fbq('track', 'PageView');
 <!-- MAIN SHELL -->
 <div id="shell">
   <div id="hdr">
-    <div class="logo" onclick="goHome()">Archivo Secreto del Lab</div>
+    <a class="logo" href="/" onclick="return navIr(event,'home')">Archivo Secreto del Lab</a>
     <div class="hdr-r">
       <span class="hdr-meta" id="hdr-count">+200 Sets</span>
-      <div class="live-pill"><div class="dot"></div><span>Archivo activo</span></div>
-      <button class="admin-lock" onclick="showLogin()"><svg width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="1.5" y="7" width="11" height="8.5" rx="1.75" stroke="#1B00E6" stroke-width="1.4" fill="none"/><path d="M3.75 7V4.5C3.75 2.98 4.98 1.75 6.5 1.75C8.02 1.75 9.25 2.98 9.25 4.5V7" stroke="#1B00E6" stroke-width="1.4" stroke-linecap="round" fill="none"/><circle cx="6.5" cy="11.25" r="1" fill="#1B00E6"/></svg></button>
+      
+      <button type="button" class="admin-lock" aria-label="Acceso del equipo" title="Acceso del equipo" onclick="showLogin()"><svg width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="1.5" y="7" width="11" height="8.5" rx="1.75" stroke="#1B00E6" stroke-width="1.4" fill="none"/><path d="M3.75 7V4.5C3.75 2.98 4.98 1.75 6.5 1.75C8.02 1.75 9.25 2.98 9.25 4.5V7" stroke="#1B00E6" stroke-width="1.4" stroke-linecap="round" fill="none"/><circle cx="6.5" cy="11.25" r="1" fill="#1B00E6"/></svg></button>
     </div>
   </div>
 
-  <div id="nav">
-    <div class="nt on" data-pg="home" onclick="navTo('home',this)">Inicio</div>
-    <div class="nt" data-pg="djsets" onclick="navTo('djsets',this)">DJ Sets</div>
-    <div class="nt" data-pg="agenda" onclick="navTo('agenda',this)">Grabá tu set</div>
-    <div class="nt" data-pg="renta" onclick="navTo('renta',this)">Alquiler de equipos</div>
-  </div>
+  <nav id="nav" aria-label="Principal">
+    <a class="nt on" data-pg="home" href="/" onclick="return navIr(event,'home')" aria-current="page">Inicio</a>
+    <a class="nt" data-pg="djsets" href="/?ir=djsets" onclick="return navIr(event,'djsets')">DJ Sets</a>
+    <a class="nt" data-pg="agenda" href="/?ir=agenda" onclick="return navIr(event,'agenda')">Grabá tu set</a>
+    <a class="nt" data-pg="renta" href="/?ir=renta" onclick="return navIr(event,'renta')">Alquiler<span class="nt-largo">&nbsp;de equipos</span></a>
+  </nav>
 
   <div id="content">
 
     <!-- INICIO -->
     <div id="pg-home" class="pg on">
-      <div class="vline"></div>
+      
       <div id="cl"></div>
       <div class="hero">
         <h1 class="h-eye">Grabación de DJ sets en Buenos Aires<br><br>Registro audiovisual de música electrónica</h1>
@@ -1616,7 +1787,7 @@ fbq('track', 'PageView');
           <span class="h-w">Sets</span>
         </div>
         <div class="h-d">Hogar de DJs emergentes y consolidados<br>Sin géneros, sin límites</div>
-        <button class="cta" onclick="entrarArchivo()">→ Entrá al Archivo</button>
+        <div class="cta-par"><a class="cta" href="/?ir=agenda" onclick="return navIr(event,'agenda')">→ Grabá tu set</a><button type="button" class="cta cta-2" onclick="entrarArchivo()">Entrá al Archivo</button></div>
       </div>
     </div>
 
@@ -1692,7 +1863,7 @@ fbq('track', 'PageView');
       </style>
 
       <div class="hero-archivo">
-        <div class="cursor-aura" style="z-index:1" aria-hidden="true"></div>
+        
 
         <!-- TEXTO centrado, sin video -->
         <div class="texto-archivo visible" id="texto-archivo">
@@ -1726,7 +1897,7 @@ fbq('track', 'PageView');
               <div class="arc-stat-l">Suscriptores YouTube</div>
             </div>
             <div class="arc-stat">
-              <div class="arc-stat-n" id="ig-stat-followers">+1.400</div>
+              <div class="arc-stat-n" id="ig-stat-followers">+2.000</div>
               <div class="arc-stat-l">Seguidores Instagram</div>
             </div>
           </div>
@@ -1752,7 +1923,7 @@ fbq('track', 'PageView');
           <span id="ig-stat-posts" style="display:none">306</span>
 
           <div class="enter-row">
-            <button class="arc-enter-btn" onclick="navTo('djsets',document.querySelector('[data-pg=djsets]'))">
+            <button class="arc-enter-btn" onclick="navTo('djsets',document.querySelector('.nt[data-pg=djsets]'))">
               → Ver el archivo completo
             </button>
           </div>
@@ -1812,11 +1983,12 @@ fbq('track', 'PageView');
     <div id="pg-djsets" class="pg">
       <!-- Sub-nav -->
       <div class="subnav">
-        <div class="snt on" data-sub="djs" onclick="subnavTo('djs',this)">Todos los Sets</div>
-        <div class="snt" data-sub="jams" onclick="subnavTo('jams',this)">DJ JAM</div>
-        <div class="snt" data-sub="common" onclick="subnavTo('common',this)">Common Livesets</div>
-        <div class="snt" data-sub="custom" onclick="subnavTo('custom',this)">Custom Livesets</div>
-        <div class="snt" data-sub="public" onclick="subnavTo('public',this)">Archivo Público</div>
+        <a class="snt on" data-sub="djs" href="/?ir=djsets" onclick="return navIr(event,'djsets','djs')" aria-current="page">Todos los Sets</a>
+        <a class="snt" data-sub="jams" href="/?ir=djsets&amp;sub=jams" onclick="return navIr(event,'djsets','jams')">DJ JAM</a>
+        <a class="snt" data-sub="common" href="/?ir=djsets&amp;sub=common" onclick="return navIr(event,'djsets','common')">Common Livesets</a>
+        <a class="snt" data-sub="custom" href="/?ir=djsets&amp;sub=custom" onclick="return navIr(event,'djsets','custom')">Custom Livesets</a>
+        <a class="snt" data-sub="public" href="/?ir=djsets&amp;sub=public" onclick="return navIr(event,'djsets','public')">Archivo Público</a>
+        <a class="snt" href="/dj/" style="text-decoration:none">Descubrí quiénes han sido parte →</a>
 
       </div>
 
@@ -1828,7 +2000,7 @@ fbq('track', 'PageView');
           <button class="fb" id="sort-oldest" onclick="sortDjs('oldest',this)">Más antiguo</button>
           <button class="fb" id="sort-newest" onclick="sortDjs('newest',this)">Más reciente</button>
           <button class="fb" onclick="filterDjs('soon',this)" style="margin-left:8px">Próximamente</button>
-          <input class="srch" id="srch-djs" placeholder="Buscar artista..." oninput="filterDjs('search',null)">
+          <input class="srch" id="srch-djs" type="search" aria-label="Buscar artista" placeholder="Buscar artista..." oninput="filterDjs('search',null)">
         </div>
         <div class="rc" id="rc-djs"></div>
         <div class="pgrid" id="grid-djs"></div>
@@ -1868,7 +2040,7 @@ fbq('track', 'PageView');
     <div id="pg-agenda" class="pg">
       <style>
       /* ═══ GRABA TU SET v2 — todo bajo .gts, no toca estilos globales ═══ */
-      .gts{--g-b:#1b00e6;--g-b2:#2b1aff;--g-w:#ffffff;--g-w2:rgba(255,255,255,.62);--g-w3:rgba(255,255,255,.38);--g-line:rgba(255,255,255,.1);--g-card:#0b0b10;--g-ok:#3ddc97;
+      .gts{--g-b:#1b00e6;--g-b2:#1b00e6;--g-w:#ffffff;--g-w2:rgba(255,255,255,.78);--g-w3:rgba(255,255,255,.66);--g-line:rgba(255,255,255,.1);--g-card:#0b0b10;--g-ok:#3ddc97;
         color:var(--g-w);font-family:'IBM Plex Mono',monospace;padding-bottom:0}
       .gts *{box-sizing:border-box}
       .gts-wrap{max-width:1120px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
@@ -1909,7 +2081,7 @@ fbq('track', 'PageView');
       .gts-fmt{position:relative;background:var(--g-card);border:1px solid var(--g-line);padding:22px 18px 18px;display:flex;flex-direction:column;gap:10px;cursor:pointer;text-align:left;color:inherit;font:inherit;transition:border-color .2s,transform .2s}
       .gts-fmt:hover{border-color:rgba(43,26,255,.6)}
       .gts-fmt.rec{border:1px solid rgba(43,26,255,.55)}
-      .gts-fmt.on{background:linear-gradient(180deg,#2b1aff 0%,#1b00e6 55%,#1400b8 100%);border-color:#4a3dff;box-shadow:0 18px 50px -18px rgba(27,0,230,.85);transform:translateY(-4px)}
+      .gts-fmt.on{background:#1b00e6;border-color:#1b00e6}
       .gts-fmt.on .gts-fmt-n,.gts-fmt.on .gts-fmt-ideal,.gts-fmt.on .gts-fmt-ideal b,.gts-fmt.on ul,.gts-fmt.on .gts-fmt-p small,.gts-fmt.on .gts-fmt-ex{color:#fff;opacity:1}
       .gts-fmt.on ul{border-top-color:rgba(255,255,255,.3)}
       .gts-fmt.on li::before{color:#fff}
@@ -2155,7 +2327,51 @@ fbq('track', 'PageView');
         .gts-bar .gts-btn{flex-shrink:0;padding:12px 16px;min-height:46px;font-size:12px}
       }
       @media (prefers-reduced-motion:reduce){.gts *{transition:none!important}}
-      </style>
+      /* ── Grabá tu set: menos negro, todo a la misma escala ── */
+.gts-wrap{max-width:1280px}
+.gts-sec{padding-top:clamp(48px,5.4vw,80px)}.gts-top{padding-top:clamp(32px,3.6vw,56px)}
+.gts-wall-top{margin-bottom:clamp(24px,2.6vw,36px)}
+.gts-h2{font-size:clamp(32px,4.3vw,60px);line-height:1.04;text-wrap:balance}.gts-p{font-size:clamp(16px,1.3vw,18px);line-height:1.65;text-wrap:pretty}
+.gts-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,80px);align-items:end}.gts-head .gts-h2{margin:0}
+.gts-llevas{background:#1b00e6;margin-top:clamp(48px,5.4vw,80px);padding:clamp(32px,3.6vw,56px) 0}
+.gts-llevas .gts-h2{margin:0 0 clamp(24px,2.8vw,40px)}
+.gts-inc-g{list-style:none;margin:0;padding:0;border:0;background:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.45fr) minmax(0,1fr);gap:clamp(18px,2.4vw,36px)}
+.gts-inc-i,.gts-inc-i:hover{background:none;padding:0}.gts-inc-i::before{display:none}
+.gts-inc-i svg{width:clamp(48px,4.6vw,68px);height:clamp(48px,4.6vw,68px);color:#fff;margin:0 0 14px -4px}
+.gts-inc-i b{font-size:clamp(16px,1.4vw,20px);line-height:1.25;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.gts-book{background:none}
+.gts-fmts{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:clamp(32px,3.4vw,48px) 0 clamp(32px,3.4vw,48px)}
+.gts-fmt{padding:clamp(24px,2.4vw,36px);gap:18px}
+.gts-fmt-badge{font-size:12px;letter-spacing:.04em;text-transform:none;left:clamp(24px,2.4vw,36px);top:-13px;padding:5px 10px}
+.gts-fmt-n{font-family:'Space Mono',monospace;font-size:clamp(18px,1.6vw,22px);letter-spacing:-.02em;text-transform:none}
+.gts-fmt-p{font-size:clamp(40px,4.1vw,60px);letter-spacing:-.05em}
+.gts-fmt-p small{display:block;font-family:'IBM Plex Mono',monospace;font-size:16px;line-height:1.4;margin:10px 0 0;letter-spacing:0}
+.gts-fmt-ideal{font-size:16px;line-height:1.55;min-height:0}
+.gts-fmt-ideal b{font-size:13px;letter-spacing:0;text-transform:none;opacity:.8}
+.gts-fmt ul{font-size:16px;line-height:1.45;gap:9px;padding-top:18px}
+.gts-fmt li{padding-left:18px;position:relative}.gts-fmt li::before{content:'›';position:absolute;left:0;color:#fff}
+.gts-fmt-cta{font-size:15px;letter-spacing:.02em;text-transform:none;margin-top:4px;min-height:34px}
+@supports(grid-template-rows:subgrid){@media(min-width:901px){.gts-fmt{display:grid;grid-row:span 5;grid-template-rows:subgrid}}}
+.gts-exp,.gts-tes-g{margin-top:clamp(24px,2.6vw,36px)}
+.gts-fmt-ideal,.gts-fmt li,.gts-head .gts-p{text-wrap:balance}
+.gts-inc-i b{white-space:nowrap}
+.gts-llevas{padding:clamp(48px,6vw,96px) 0}.gts-llevas .gts-h2{margin-bottom:clamp(36px,4.4vw,68px)}
+.gts-llevas .gts-inc-g{grid-template-columns:repeat(6,auto);justify-content:space-between}
+.gts-book{padding-top:clamp(64px,7.4vw,116px)}.gts-head .gts-p{font-size:clamp(18px,1.9vw,27px);line-height:1.4;color:#fff}
+@media(max-width:900px){.gts-llevas .gts-inc-g{grid-template-columns:repeat(3,auto);gap:44px 24px}}
+@media(max-width:640px){.gts-llevas .gts-inc-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 14px}}
+#gts-fab,#gts-bar-btn{background:#1b00e6;border-color:#1b00e6;color:#fff}
+.gts-faq summary::after{color:#fff}
+.asdl-foot-in{max-width:1280px}
+.gts-exp-i{height:clamp(200px,27vw,380px)}
+.gts-asi-cta{margin-top:24px;padding-top:0;border:0}
+.gts-faq{margin-top:clamp(20px,2.4vw,32px)}.gts-faq details p{max-width:80ch}
+.gts-end{background:#1b00e6;border:0;margin-top:clamp(48px,5.4vw,80px);padding:clamp(44px,5vw,76px) 0}
+.gts-end .gts-wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end}
+.gts-end .gts-h1{font-size:clamp(44px,8vw,116px)}.gts-end .gts-p{color:#fff;margin-bottom:18px}.gts-end .gts-btn{background:#fff;border-color:#fff;color:#1b00e6}
+@media(max-width:900px){.gts-fmts{grid-template-columns:1fr}.gts-inc-g{grid-template-columns:repeat(3,minmax(0,1fr))}.gts-head,.gts-end .gts-wrap{grid-template-columns:minmax(0,1fr);gap:16px}}
+@media(max-width:640px){.gts-inc-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px}.gts-fmt{flex:0 0 84%}.gts-fmts{padding-top:16px}}
+</style>
 
       <div class="gts">
 
@@ -2169,18 +2385,33 @@ fbq('track', 'PageView');
                 <div class="gts-eyebrow">Ellos ya están en el Archivo</div>
                 <h2 class="gts-h2">Más de 200 sets registrados.</h2>
                 <p class="gts-p">Cada cara es un set real, grabado en esta cabina. Tocá cualquiera para ver su registro.</p>
-                <div class="gts-wall-meta"><span>Video, fotos, clips y audio masterizado</span><span>Desde <b id="gts-desde">$45.000</b></span><span>Lun a dom · <b>11 a 19 hs</b></span><span>San Telmo, CABA</span></div>
+                <div class="gts-wall-meta"><span>Video, fotos, clips y audio masterizado</span><span>Desde <b id="gts-desde">$70.000</b></span><span>Todos los días · <b>11 a 18 hs</b></span><span>Buenos Aires</span></div>
               </div>
             </div>
             <div class="gts-wall-faces" id="gts-faces"></div>
           </div>
         </section>
 
+        <!-- 02 · QUÉ TE LLEVÁS: solo íconos y títulos -->
+        <section class="gts-llevas" aria-label="Qué te llevás">
+          <div class="gts-wrap">
+            <h2 class="gts-h2">Qué te llevás</h2>
+            <ul class="gts-inc-g">
+              <li class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M4 11h22v18H4z"/><path d="M28 16l8-5v18l-8-5z"/></svg><b>Videoset<br>editado</b></li>
+              <li class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M4 17h4v6H4zM10 11h4v18h-4zM16 5h4v30h-4zM22 13h4v14h-4zM28 8h4v24h-4zM34 16h2v8h-2z"/></svg><b>Audio<br>master</b></li>
+              <li class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M4 8h32v24H4zm3 21h26l-8-11-6 7-4-4z" fill-rule="evenodd"/><path d="M26 11h5v5h-5z"/></svg><b>Fotos<br>profesionales</b></li>
+              <li class="gts-inc-i"><svg viewBox="8 0 40 40" fill="currentColor" aria-hidden="true"><path d="M12 3h16v34H12zm4 12v10l9-5z" fill-rule="evenodd"/></svg><b>4 Best<br>Moments</b></li>
+              <li class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M2 9h36v22H2zm14 5v12l10-6z" fill-rule="evenodd"/></svg><b>Publicación en<br>canales oficiales</b></li>
+              <li class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M6 4h28v32H6zm5 5v10h10V9zm0 14v3h18v-3zm0 6v3h12v-3z" fill-rule="evenodd"/></svg><b>Una ficha<br>para siempre</b></li>
+            </ul>
+          </div>
+        </section>
+
         <!-- 03 · RESERVA -->
         <section class="gts-sec gts-book" id="gts-book" aria-label="Reservá tu sesión">
           <div class="gts-wrap">
-            <h2 class="gts-h2">Reservá tu sesión hoy.</h2>
-            <p class="gts-p">Elegí cómo querés grabar y cuándo. Nada queda confirmado hasta que el equipo te escriba.</p>
+            <div class="gts-head"><h2 class="gts-h2">Reservá tu sesión hoy.</h2>
+            <p class="gts-p">Grabamos en nuestra cabina o donde estés.</p></div>
 
             <div class="gts-fmts" id="gts-fmts"></div>
 
@@ -2199,7 +2430,7 @@ fbq('track', 'PageView');
                 <div class="gts-sum-r"><span>Fecha</span><span id="gts-sum-fecha" class="empty">Sin elegir</span></div>
                 <div class="gts-sum-r"><span>Hora</span><span id="gts-sum-hora" class="empty">Sin elegir</span></div>
                 <div class="gts-sum-tot"><span class="gts-mono">Total</span><b id="gts-sum-tot">—</b></div>
-                <div class="gts-sum-foot" id="gts-sum-foot">Seña de $20.000 por Mercado Pago, recién cuando confirmamos tu fecha. Se descuenta del total.</div>
+                <div class="gts-sum-foot" id="gts-sum-foot">Seña de $40.000 por Mercado Pago, recién cuando confirmamos tu fecha. Se descuenta del total.</div>
                 <div class="gts-help">
                   <a class="gts-wa" id="gts-wa" href="https://api.whatsapp.com/send?phone=541154705205&amp;text=Hola%2C%20equipo%20del%20Archivo.%20Quiero%20agendar%20mi%20DJ%20SET%20y%20ser%20parte%20del%20registro" target="_blank" rel="noopener">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 01-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0012.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 005.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 00-3.48-8.41z"/></svg>
@@ -2208,26 +2439,6 @@ fbq('track', 'PageView');
                   <div class="gts-jamlink">¿Preferís grabar en una jornada con otros DJs? <button type="button" onclick="GTS.openJam()">Descubrí la DJ JAM →</button></div>
                 </div>
               </aside>
-            </div>
-          </div>
-        </section>
-
-        <!-- 04 · QUÉ TE LLEVÁS -->
-        <section class="gts-sec" aria-label="Qué te llevás">
-          <div class="gts-wrap">
-            <div class="gts-eyebrow">Qué te llevás</div>
-            <h2 class="gts-h2">Vos tocás. Nosotros hacemos el resto.</h2>
-            <div class="gts-inc-g">
-              <div class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M4 11h22v18H4z"/><path d="M28 16l8-5v18l-8-5z"/></svg><b>Videoset editado</b><p>Tu set filmado con 1, 2 o más cámaras según la sesión, y editado por el equipo.</p></div>
-              <div class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M4 17h4v6H4zM10 11h4v18h-4zM16 5h4v30h-4zM22 13h4v14h-4zM28 8h4v24h-4zM34 16h2v8h-2z"/></svg><b>Audio masterizado</b><p>Tu set mezclado y masterizado, listo para subir a donde quieras.</p></div>
-              <div class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M4 8h32v24H4zm3 21h26l-8-11-6 7-4-4z" fill-rule="evenodd"/><path d="M26 11h5v5h-5z"/></svg><b>Fotos de tu sesión</b><p>Fotos profesionales de tu set en cabina, para tu perfil y tus redes.</p></div>
-              <div class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M12 3h16v34H12zm4 12v10l9-5z" fill-rule="evenodd"/></svg><b>Clips de la jornada</b><p>Clips verticales listos para mover tus historias y tus reels.</p></div>
-              <div class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M2 9h36v22H2zm14 5v12l10-6z" fill-rule="evenodd"/></svg><b>Publicado en el canal</b><p>Tu set sale en el canal de YouTube del Archivo, con tu nombre y tu número.</p></div>
-              <div class="gts-inc-i"><svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M6 4h28v32H6zm5 5v10h10V9zm0 14v3h18v-3zm0 6v3h12v-3z" fill-rule="evenodd"/></svg><b>Tu lugar en el Archivo</b><p>Ficha propia con tu propuesta, tus links y todos tus sets. Tu número queda para siempre.</p></div>
-            </div>
-            <div class="gts-gear">
-              <div class="gts-gear-n">Pioneer XDJ-RX2</div>
-              <p>La cabina de todos los sets del Archivo, con monitores DM-40. Traé tus tracks en USB, analizados en Rekordbox. ¿Vinilos, controlador o tu propio mixer? Avisanos antes y lo coordinamos.</p>
             </div>
           </div>
         </section>
@@ -2266,12 +2477,12 @@ fbq('track', 'PageView');
               </summary>
               <div class="gts-jam-body">
                 <div>
-                  <p class="gts-jam-big">7 horas.<br><span>Todos los domingos.</span></p>
-                  <p class="gts-p">Un día en el que artistas de distintos géneros graban su DJ set uno detrás de otro y entran juntos al registro. Todos se llevan su material completo: videoset, clips, fotos y audio masterizado.</p>
+                  <p class="gts-jam-big">Con CDJ.<br><span>Cupos limitados.</span></p>
+                  <p class="gts-p">Un día en el que artistas de distintos géneros graban su DJ set de una hora en CDJ-2000NXS2 y DJM-900NXS2, uno detrás de otro, y entran juntos al registro. Todos se llevan su material completo: videoset, clips, fotos y audio masterizado.</p>
                   <p class="gts-p" style="margin-top:12px">Pero acá no venís solo a grabar: te encontrás con otros artistas que también quieren profesionalizar su carrera, y con un público que celebra cada set, sin importar el género ni la trayectoria.</p>
                   <p class="gts-p" style="margin-top:12px;color:#fff"><b>Eso es la DJ JAM, y podés ser parte de la próxima: elegí tu horario.</b></p>
                   <div class="gts-jam-faces" id="gts-jam-faces"></div>
-                  <p class="gts-mono">Mismo valor que un Set Common · <span id="gts-jam-precio">$70.000</span></p>
+                  <p class="gts-mono">Set solo $90.000 · B2B $110.000</p>
                 </div>
                 <div>
                   <div class="gts-jam-next" id="gts-jam-next"></div>
@@ -2298,14 +2509,14 @@ fbq('track', 'PageView');
             <div class="gts-eyebrow">Preguntas frecuentes</div>
             <h2 class="gts-h2">Antes de venir.</h2>
             <div class="gts-faq">
-              <details><summary><em>01</em>¿Qué tengo que traer?</summary><p>Tus tracks en USB (analizados en Rekordbox) y tus auriculares. Si no tenés, te alquilamos unos por $10.000. Llegá mínimo 10 minutos antes. La tolerancia es de 10 minutos: si llegás más tarde, hay que reagendar.</p></details>
-              <details><summary><em>02</em>¿Qué equipo hay en cabina?</summary><p>Pioneer XDJ-RX2 con monitores Pioneer DM-40. Si tocás con vinilos, controlador o tu propio mixer, avisanos antes de la sesión para coordinarlo.</p></details>
-              <details><summary><em>03</em>¿Cuándo confirman mi reserva?</summary><p>En menos de 24 hs te escribimos por WhatsApp. Ahí te pasamos el link de Mercado Pago para la seña de $20.000, que deja tu fecha reservada. La seña no tiene devolución, se descuenta del total y con ella te pasamos la dirección.</p></details>
+              <details><summary><em>01</em>¿Qué tengo que traer?</summary><p>Tus tracks en USB (analizados en Rekordbox) y tus auriculares. Si no tenés, te alquilamos unos por $10.000. Llegá mínimo 10 minutos antes. Hay 10 minutos de tolerancia y la demora se descuenta de tu set. Si llegás más tarde, hay que reagendar y la seña se pierde.</p></details>
+              <details><summary><em>02</em>¿Qué equipo hay en cabina?</summary><p>Todos los días, Pioneer XDJ-RX2. En la DJ JAM, CDJ-2000NXS2 con mixer DJM-900NXS2: son fechas especiales con cupos limitados, a $90.000 el set solo y $110.000 el B2B, y las anunciamos en Instagram. Si tocás con vinilos, controlador o tu propio mixer, avisanos antes de la sesión para coordinarlo.</p></details>
+              <details><summary><em>03</em>¿Cómo reservo mi fecha?</summary><p>En menos de 24 hs te escribimos por WhatsApp para coordinar el día y la hora. Ahí te pasamos los datos de Mercado Pago para la seña de $40.000, que deja tu fecha reservada. La seña no tiene devolución, se descuenta del total y con ella te pasamos la dirección.</p></details>
               <details><summary><em>04</em>¿Cómo pago el resto?</summary><p>La seña se descuenta del total. El resto lo pagás el día de la grabación, en efectivo o por transferencia.</p></details>
               <details><summary><em>05</em>¿Puedo cambiar la fecha o cancelar?</summary><p>Sí, podés reprogramar: avisanos con al menos 48 hs de anticipación y elegí una nueva fecha dentro de los 7 días siguientes. La seña no tiene devolución: si cancelás, se pierde.</p></details>
-              <details><summary><em>06</em>¿Cuándo recibo el material?</summary><p>Entre 10 y 15 días hábiles te llega el link de descarga. Vence a los 10 días y después se elimina: bajalo apenas lo recibas.</p></details>
-              <details><summary><em>07</em>¿Hay descuento si ya grabé en el Archivo?</summary><p>Sí: si ya grabaste un set con nosotros, tenés 10% OFF de comunidad. Se descuenta el día de la grabación. No aplica al Set B2B ni a la DJ JAM.</p></details>
-              <details><summary><em>08</em>¿Dónde se publica mi set?</summary><p>En el canal de YouTube del Archivo y en tu ficha dentro de archivosecretodellab.com, junto a todos los artistas del registro.</p></details>
+              <details><summary><em>06</em>¿Cuándo recibo el material?</summary><p>En menos de 10 días te llega el link de descarga con tu videoset, el audio masterizado, las fotos y los 4 best moments. El contenido es 100% individual, salvo en los sets B2B. El link vence a los 10 días y después se elimina: bajalo apenas lo recibas.</p></details>
+              <details><summary><em>07</em>¿Hay descuento si ya grabé en el Archivo?</summary><p>Sí: si ya grabaste un set con nosotros, tenés 10% OFF de comunidad. Aplica solo al Set Common y se descuenta el día de la grabación.</p></details>
+              <details><summary><em>08</em>¿Dónde se publica mi set?</summary><p>En el YouTube y el Instagram del Archivo, y en tu ficha dentro de archivosecretodellab.com, junto a todos los artistas del registro.</p></details>
             </div>
           </div>
         </section>
@@ -2313,9 +2524,9 @@ fbq('track', 'PageView');
         <!-- 09 · CIERRE -->
         <section class="gts-end" aria-label="Reservá">
           <div class="gts-wrap">
-            <h2 class="gts-h1" style="font-size:clamp(40px,8vw,84px)">Volvete parte.</h2>
-            <p class="gts-p" style="margin:22px 0 28px">Grabá tu set en el Archivo.</p>
-            <button class="gts-btn" type="button" onclick="GTS.goBook('cierre')">Reservar mi set <span class="arr">→</span></button>
+            <h2 class="gts-h1">Volvete parte.</h2>
+            <div><p class="gts-p">Grabá tu set en el Archivo.</p>
+            <button class="gts-btn" type="button" onclick="GTS.goBook('cierre')">Reservar mi set <span class="arr">→</span></button></div>
           </div>
         </section>
 
@@ -2324,7 +2535,7 @@ fbq('track', 'PageView');
         <!-- CTA PERSISTENTE -->
         <button class="gts-btn gts-fab" id="gts-fab" type="button" onclick="GTS.goBook('fijo')">Reservar mi set <span class="arr">→</span></button>
         <div class="gts-bar" id="gts-bar">
-          <div class="gts-bar-i" id="gts-bar-i"><b>Desde $45.000</b>Lun a dom · 11 a 19 hs</div>
+          <div class="gts-bar-i" id="gts-bar-i"><b>Desde $70.000</b>Todos los días · 11 a 18 hs</div>
           <button class="gts-btn" type="button" id="gts-bar-btn" onclick="GTS.barAction()">Reservar <span class="arr">→</span></button>
         </div>
       </div>
@@ -2333,7 +2544,7 @@ fbq('track', 'PageView');
 
     <!-- CONTÁCTANOS — ELIMINADO · funcionalidad unificada en #pg-agenda -->
     <div id="pg-renta" class="pg">
-      <div class="cursor-aura" style="position:fixed;z-index:0" aria-hidden="true"></div>
+      
       <div class="rpg">
         <style>
         #pg-renta .rv-wrap{ position:relative; }
@@ -2341,7 +2552,7 @@ fbq('track', 'PageView');
         #pg-renta .rv-wrap > *{ position:relative; z-index:1; }
         #pg-renta .rv-eye{ font-size:12px; letter-spacing:.32em; color:#1B00E6; text-transform:uppercase; margin-bottom:28px; }
         #pg-renta .rv-hero{ font-family:'Space Mono',monospace; font-weight:700; font-size:clamp(38px,5vw,56px); line-height:1.0; letter-spacing:-.035em; color:var(--ivory); margin:0 0 22px; }
-        #pg-renta .rv-hero span{ color:#1B00E6; }
+        #pg-renta .rv-hero span{ color:#1b00e6; }
         #pg-renta .rv-lead{ font-size:14px; line-height:1.8; color:rgba(255,255,255,.6); max-width:520px; margin:0 0 32px; }
         #pg-renta .rv-ticker{ overflow:hidden; border-top:1px solid var(--wf); border-bottom:1px solid var(--wf); padding:12px 0; margin:0 0 52px; }
         #pg-renta .rv-ticker-in{ display:inline-flex; white-space:nowrap; animation:rvTick 22s linear infinite; font-size:12px; letter-spacing:.22em; color:rgba(255,255,255,.5); text-transform:uppercase; }
@@ -2728,6 +2939,8 @@ function imgURL(folder, filename){
   return IMG_BASE + '/' + folder + '/' + encodeURI(filename) + '.jpg';
 }
 
+// Miniatura liviana (la arma _tools/miniaturas.js en GitHub): img/covers/NOMBRE.jpg → img/covers/m/NOMBRE.webp
+function asdlMini(u){ return String(u).replace(/\/(covers|perfiles)\/([^\/]+)\.(jpe?g|png)$/i, '/$1/m/$2.webp'); }
 // Debug helper — loguear si una imagen falla
 
 // Fallback global: cualquier imagen .jpg/.jpeg de GitHub que falle se reintenta
@@ -2744,25 +2957,7 @@ document.addEventListener('error', function(e){
   }
 }, true);
 
-// Aura azul que sigue el cursor en Renta y Manifiesto (mismo efecto que la confirmación).
-// Los .cursor-aura sólo se ven cuando su página está activa (heredan el display de la pág).
-(function(){
-  var auraRM = window.matchMedia && window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-  var auraHover = window.matchMedia && window.matchMedia('(hover:hover)').matches;
-  var aT = { x:(window.innerWidth||1000)/2, y:(window.innerHeight||700)*0.4 };
-  var aG = { x:aT.x, y:aT.y };
-  var HALF = 300, ang = 0;
-  if(auraHover){ document.addEventListener('pointermove', function(e){ aT.x=e.clientX; aT.y=e.clientY; }); }
-  function apply(){ var a=document.querySelectorAll('.cursor-aura'); for(var i=0;i<a.length;i++){ a[i].style.transform='translate('+(aG.x-HALF)+'px,'+(aG.y-HALF)+'px)'; } }
-  function loop(){
-    if(!auraHover){ ang+=0.008; aT.x=window.innerWidth/2+Math.cos(ang)*window.innerWidth*0.20; aT.y=window.innerHeight/2+Math.sin(ang)*window.innerHeight*0.18; }
-    aG.x += (aT.x-aG.x)*0.07; aG.y += (aT.y-aG.y)*0.07;
-    apply();
-    requestAnimationFrame(loop);
-  }
-  apply();
-  if(!auraRM && auraHover) requestAnimationFrame(loop); // en mobile no hay cursor: no corre el bucle
-})();
+
 
 // ── PERFILES MAP — nombres exactos en img/perfiles/ ────────────
 var PERFILES_MAP = {
@@ -3005,14 +3200,13 @@ const sb = supabase.createClient(SUPA_URL, SUPA_KEY);
 // Estos valores son DEFAULTS. La fuente de verdad es la tabla `config` de Supabase.
 // Si querés cambiar el precio en producción → UPDATE config SET value='70000' WHERE key='precio_solo';
 let CFG = {
-  precio_basico: 45000, // Set Básico
   precio_solo: 70000,   // Set Common
   precio_b2b:  90000,   // Set B2B
-  precio_custom: 120000,// Set Custom (desde — a confirmar)
-  senia: 20000,
+  precio_custom_hora: 120000, // Set Custom (desde, por hora)
+  senia: 40000,
   descuento_comunidad: 10,
   horario_inicio: 11,
-  horario_fin: 20,
+  horario_fin: 18,
   texto_confirmacion: 'AGENDADO. Prepará tu USB, nos vemos pronto en el Archivo.',
 };
 
@@ -3028,6 +3222,11 @@ async function loadConfig(){
       _counterOverride = Number(CFG.counter_override);
       TOTAL = _counterOverride;
     }
+    // Sets ocultos y nombres corregidos: lo que dice Supabase manda sobre lo guardado en este navegador
+    var _antes=JSON.stringify(smGetHidden())+JSON.stringify(smGetNames());
+    smSetHidden(_smLista(CFG.hidden_sets));
+    try{ localStorage.setItem(SM_NAMES_KEY, CFG.sets_names ? String(CFG.sets_names) : '{}'); }catch(e){}
+    if(_antes!==JSON.stringify(smGetHidden())+JSON.stringify(smGetNames())) smRefrescar();
     // Aplicar ticker_text desde Supabase
     if(CFG.ticker_text && CFG.ticker_text.toString().trim()){
       if(typeof applyTickerText === 'function') applyTickerText(CFG.ticker_text);
@@ -3264,7 +3463,7 @@ async function mergeSheetSets(){
     for(var u=0; u<urls.length && !text; u++){
       try{
         var r=await fetch(urls[u], {cache:'no-store'});
-        if(r.ok){ var t=await r.text(); if(/NOMBRE/i.test(t.slice(0,400))) text=t; }
+        if(r.ok){ var t=await r.text(); if(/NOMBRE|ESTADO/i.test(t.slice(0,400))) text=t; }
       }catch(e){}
     }
     if(!text){ console.warn('[ASDL] Sheet de sets: no se pudo leer, se usa lo que ya había'); return; }
@@ -3278,6 +3477,8 @@ function _aplicarSheet(text){
     var head=splitCSVRow(lines[0], ',').map(function(x){ return _shNorm(String(x).replace(/^"|"$/g,'')); });
     var col=function(re){ return head.findIndex(function(x){ return re.test(x); }); };
     var C={ asdl:col(/^ASDL/), nombre:col(/NOMBRE|ARTISTA/), cat:col(/TIPO|REGISTRO/), yt:col(/YOUTUBE|LINK/), fecha:col(/FECHA/), estado:col(/ESTADO/) };
+    // Si alguien pisa el título de la columna A, el nombre sigue siendo la primera columna
+    if(C.nombre<0 && [C.asdl,C.cat,C.yt,C.fecha,C.estado].indexOf(0)<0) C.nombre=0;
     if(C.nombre<0 || C.estado<0){ console.warn('[ASDL] Sheet de sets: columnas no reconocidas'); return; }
     var idx={}, porYt={}, max=0;
     SM.forEach(function(s,i){ idx[s.id]=i; var y=_shYt(s.url_yt); if(y) porYt[y]=s.id; var n=parseInt(String(s.id).replace(/\D/g,''),10); if(n>max) max=n; });
@@ -3518,7 +3719,7 @@ const DJS = [
  {i:'009',artist:'Ezra',alias:'Ezra',genre:'Hypnotic Techno · Groove Techno · Hard Groove · Detroit Techno',exp:'',bio:'DJ de Buenos Aires, egresado de la Academia Art House y estudiante del sello Concepto Hipnótico. Pasó por fechas en Fungi, Otra Historia y Fractal by TCQ. Influenciado por William Arist, Microtact y JKS, se inclina por selecciones introspectivas, de texturas hipnóticas y mentales.',type:'DJ JAM',session:'Solo',links:'@ezra.dj',reg:'Jun 2025'},
  {i:'010',artist:'Jony Peder',alias:'Jony Peder',genre:'Tech House · Disco · Afro House',exp:'',bio:'DJ y residente de su propio ciclo. Su tech house toma influencias del pop, el funky disco y el afro house, con un enfoque disruptivo, festivo y de mucha energía. Pasó por cabinas como Crobar, Kika, Morocco y Linie, y fue residente en el Four Seasons Buenos Aires.',type:'DJ JAM',session:'Solo',links:'@jonypeder',reg:'Jun 2025'},
  {i:'011',artist:'Nielo',alias:'Nielo',genre:'Disco · Funk · House',exp:'',bio:'Talentoso, generoso y lleno de energía. Llegó al Lab con un pedacito del mundo de Disco Domingo Buenos Aires: vino con sus amigos a hacer un custom live set, y la cabina se llenó de esa vibra única.',type:'Custom Liveset',session:'Solo',links:'@nielomusic',reg:'Jun 2025'},
- {i:'012',artist:'Di-Moss',alias:'Dimoss',genre:'Melodic Techno',exp:'',bio:'Hace lo que mejor sabe: llevarnos de viaje. Su melodic techno es profundo, preciso y emocional, y cuando quiere se pone furioso. Productor en formación constante en Art House, su búsqueda se nota en cada capa de sonido. Es una de las tres cabezas detrás del Archivo: pone el cuerpo tanto en la producción como frente a los decks.',type:'DJ JAM',session:'Solo',links:'@djdi_moss',reg:'Jun 2025'},
+ {i:'012',artist:'Di-Moss',alias:'Dimoss',genre:'Melodic Techno',exp:'',bio:'Hace lo que mejor sabe: llevarnos de viaje. Su melodic techno es profundo, preciso y emocional, y cuando quiere se pone furioso. Productor en formación constante en Art House, su búsqueda se nota en cada capa de sonido. Es cofundador del Archivo: mezcla y masteriza el audio de los sets.',type:'DJ JAM',session:'Solo',links:'@djdi_moss',reg:'Jun 2025'},
  {i:'013',artist:'Olu',alias:'Olu',genre:'Techno · Hard Techno',exp:'',bio:'DJ nacida en la escena siberiana. Encuentra inspiración en sus raíces, el cine, la fotografía, la naturaleza y los mundos visuales. Su selección mezcla lo introspectivo con lo enérgico, buscando despertar sensaciones fuertes a través del ritmo y la narrativa sonora.',type:'DJ JAM',session:'Solo',links:'@oluoluoluoluoluoluoluolu',reg:'Jun 2025'},
  {i:'014',artist:'Martin G',alias:'Martin G',genre:'House',exp:'',bio:'DJ y cofundador del ciclo VOIDZ. Recorrió distintas cabinas de Buenos Aires con el house en todas sus variantes, sin quedarse en un solo molde. Combina intensidades para mantener la pista activa, con una selección cuidada que prioriza ritmo, variedad y fluidez.',type:'DJ JAM',session:'Solo',links:'@dj.marting',reg:'Jun 2025'},
  {i:'015',artist:'Abbica',alias:'Abbica',genre:'Tech House',exp:'',bio:'Sets que no dan respiro: groove, energía y momentos de conexión real. Puro tech house con pulsos melódicos y vocales, en una mezcla intensa y versátil que alterna momentos brillantes con pasajes más oscuros. Lo suyo no es solo para bailar, sino para liberar cuerpo y mente.',type:'DJ JAM',session:'Solo',links:'@Abbica__',reg:'Jun 2025'},
@@ -3548,7 +3749,7 @@ const DJS = [
  {i:'039',artist:'Santi Paez',alias:'Santi Paez',genre:'Melodic House · Melodic Techno · Indie Dance',exp:'',bio:'En poco tiempo armó un perfil claro y sólido entre el melodic house, el melodic techno y el indie dance. Quiere transmitir la música de otra manera y conectar directo cabina con pista. Sus recorridos son sólidos y sin distracciones: dejan que la música hable.',type:'DJ JAM',session:'Solo',links:'@santipaez.ofc',reg:'Sep 2025'},
  {i:'040',artist:'Ruku',alias:'Ruku',genre:'Hard Groove · Hypnotic Techno · Techno',exp:'',bio:'Paraguayo, mezcla y produce desde Asunción. Sets dinámicos y profundos, de energía directa, entre el hard groove, el techno hipnótico y el techno. También impulsa Transit Techno, un ciclo donde comparte su visión del género y conecta con la escena local.',type:'DJ JAM',session:'Solo',links:'@rukuonrepeat',reg:'Sep 2025'},
  {i:'041',artist:'Nujire',alias:'Nujire',genre:'Dubstep · Riddim',exp:'',bio:'Vino al Lab a mostrar lo que sabe hacer detrás de los decks, y grabó el primer set de dubstep y riddim del Archivo. Mezclas limpias e intensas, cortes rápidos y potencia, sosteniendo siempre la tensión que define a estos dos géneros. En su segunda visita volvió con D1no Dubz, en quien confía a ciegas: gusto musical y técnica.',type:'DJ JAM',session:'Solo',links:'@babiloniko',reg:'Sep 2025'},
- {i:'042',artist:'Saiti',alias:'Saiti',genre:'House · Deep Tech · Tech House · Disco · Funk · Techno',exp:'',bio:'DJ nómada, nacido en Rusia y viviendo en Argentina. Es una de las cabezas detrás del Archivo y responsable de todo lo técnico y sonoro de cada set. Su terreno es el house, el deep tech, el tech house, el disco y el funk, siempre con trucos propios para sorprender; en Ache Paraje se animó al techno, del minimal brillante al hypnotic groove. Tocó en Ache Paraje, Morocco, La Biblioteca, Zegre y Carnal Bar.',type:'DJ JAM',session:'Solo',links:'@by.saiti',reg:'Sep 2025'},
+ {i:'042',artist:'Saiti',alias:'Saiti',genre:'House · Deep Tech · Tech House · Disco · Funk · Techno',exp:'',bio:'DJ nómada, nacido en Rusia y viviendo en Argentina. Es cofundador del Archivo: dirige cada grabación y edita los sets. Su terreno es el house, el deep tech, el tech house, el disco y el funk, siempre con trucos propios para sorprender; en Ache Paraje se animó al techno, del minimal brillante al hypnotic groove. Tocó en Ache Paraje, Morocco, La Biblioteca, Zegre y Carnal Bar.',type:'DJ JAM',session:'Solo',links:'@by.saiti',reg:'Sep 2025'},
  {i:'044',artist:'SIO B2B PERTY',alias:'SIO B2B PERTY',genre:'Minimal · Techno · House · Deep House',exp:'',bio:'Dos maneras de entender la pista que se potencian juntas. Perty apuesta por el minimal y el techno, con ganas de devolverle a la pista la euforia que alguna vez sintió como público; Sio arma todo alrededor del groove, con minimal y house actual cruzados con clásicos de los 90 y 2000. En dupla, entre funky, house y deep house, se los nota cómodos y con confianza plena en cada mezcla.',type:'DJ JAM',session:'B2B',links:'@siosio.o · @jperty_',reg:'Sep 2025'},
  {i:'046',artist:'N!nΞ',alias:'Nine',genre:'Drum & Bass · UK Garage',exp:'',bio:'Velocidad y técnica son sus mejores aliadas. Vive el drum and bass y el UK garage a su manera: transiciones rápidas, clásicos de todos los tiempos que rompen la estructura y un scratching que muestra su nivel en vivo. Llegó al Archivo para quedarse.',type:'Common Liveset',session:'Solo',links:'@ninetoninear',reg:'Sep 2025'},
  {i:'047',artist:'Cataclismo',alias:'Cataclismo',genre:'Hypnotic Techno · Hard Techno · Psytrance',exp:'',bio:'Hace honor a su nombre: cada sesión destruye lo previsible para abrir espacio a sensaciones nuevas. Ritmos alterados, destellos psicodélicos y efectos en su justa medida. La fineza convive con la potencia cruda, y nada lo encierra en un solo género: viaja del hypnotic al hard, jugando con texturas y atmósferas.',type:'DJ JAM',session:'Solo',links:'@cataclismo.dj',reg:'Sep 2025'},
@@ -3561,7 +3762,7 @@ const DJS = [
  {i:'054',artist:'Soulder',alias:'Soulder',genre:'Drum & Bass',exp:'',bio:'Apasionado por los bajos y las baterías que definen su sonido. Forma parte de las crews Killer Drums, Aguantero Bass y Hoshiko Sound System, desde donde empuja la escena local. En sus sets aparecen matices melódicos y transiciones dinámicas, con toda la intensidad y el ritmo del bass.',type:'DJ JAM',session:'Solo',links:'@soulder.dnb',reg:'Oct 2025'},
  {i:'055',artist:'Victoria Poletti',alias:'Victoria Poletti',genre:'House · Tech House · Techno',exp:'',bio:'Lo que más la representa es su selección: nada entra al set por casualidad. Busca que las mezclas fluyan limpias y con carácter, entre el house, el tech house y el techno, con una impronta personal que la llevó a compartir cabina con referentes como La Cintia.',type:'Common Liveset',session:'Solo',links:'@victoriapolettidj',reg:'Oct 2025'},
  {i:'056',artist:'AGUS COSTA B2B AGUS DOMENE',alias:'AGUS COSTA B2B AGUS DOMENE',genre:'Tech House · Melodic House · Indie Dance',exp:'',bio:'Amigos dentro y fuera de la cabina. Se conocen bien, y esa complicidad se escucha en cómo construyen el set: el groove del tech house equilibrado con matices melódicos e influencias del indie dance. En el Lab juntaron lo que más disfrutan.',type:'DJ JAM',session:'B2B',links:'@agus.costaaa · @agusdomene',reg:'Oct 2025'},
- {i:'057',artist:'Grecia',alias:'Grecia',genre:'UK Garage · Stutter House · Techno · Deep Tech',exp:'',bio:'Una de las sesiones más esperadas desde adentro del equipo. Para Grecia, mezclar no es una carrera: le nace, y ver a sus amigxs disfrutando contagia las ganas de mostrar lo que la mueve. Toca por disfrute, sin corset ni obsesión por la perfección, entre UK garage, stutter house, techno y deep tech, y deja que la música muestre lo que de verdad pasa por sus auriculares y su corazón. Junto a Saiti inauguró la nueva cabina del Archivo con un B2B 100% improvisado.',type:'DJ JAM',session:'Solo',links:'@garevalat',reg:'Oct 2025'},
+ {i:'057',artist:'Grecia',alias:'Grecia',genre:'UK Garage · Stutter House · Techno · Deep Tech',exp:'',bio:'Cofundadora del Archivo: construyó su universo visual, fotografía cada set y lleva la comunicación. Para ella, mezclar no es una carrera: le nace, y ver a sus amigxs disfrutando contagia las ganas de mostrar lo que la mueve. Toca por disfrute, sin corset ni obsesión por la perfección, entre UK garage, stutter house, techno y deep tech, y deja que la música muestre lo que de verdad pasa por sus auriculares y su corazón. Junto a Saiti inauguró la nueva cabina del Archivo con un B2B 100% improvisado.',type:'DJ JAM',session:'Solo',links:'@garevalat',reg:'Oct 2025'},
  {i:'058',artist:'Komi',alias:'Komi',genre:'UK Garage · Dubstep · Drum & Bass',exp:'',bio:'Inquieto por naturaleza, quiere compartir tanto el sonido que lo identifica como el que él mismo crea. Sus sets cruzan UK garage, dubstep y drum and bass con un sello propio, y suelen incluir varias de sus producciones. Vino a la cabina con toda la onda y la idea de que más gente escuche lo que tiene para mostrar.',type:'DJ JAM',session:'Solo',links:'@komidub',reg:'Oct 2025'},
  {i:'060',artist:'Juli Harley',alias:'Juli Harley',genre:'House · Techno',exp:'',bio:'Avanza con fluidez entre el house y el techno, del pulso profundo al movimiento más enérgico. Tiene un oído sensible y una intuición afinada para conectar con quien escucha: progresiones que cuentan una historia y cambios sutiles que nunca rompen el hilo. Fundó e impulsa Glow and Beat, un ciclo que abre espacio a artistas emergentes de la escena under.',type:'DJ JAM',session:'Solo',links:'@jjuliharley',reg:'Oct 2025'},
  {i:'061',artist:'Bau Olivares',alias:'Bau Olivares',genre:'Hypnotic Techno · Organic House · Progressive',exp:'',bio:'Energía joven, curiosa y muy conectada con lo que hace. Navega entre texturas hipnóticas, grooves orgánicos y pasajes progresivos que envuelven el ambiente. Improvisa, se deja llevar y lee el momento para responder con lo que el cuerpo pide. Desde Villa Lugano al mundo, con humildad, pasión y una sensibilidad que lo distingue en la nueva generación.',type:'DJ JAM',session:'Solo',links:'@bau.olivaressss',reg:'Oct 2025'},
@@ -4008,7 +4209,11 @@ window.addEventListener('pageshow', function(){ try{
 document.addEventListener('DOMContentLoaded', function(){ try{
   var q=new URLSearchParams(location.search), ir=q.get('ir'), dj=q.get('dj');
   if(dj){ setTimeout(function(){ navTo('djsets', document.querySelector('.nt[data-pg="djsets"]')); openFicha('N:'+dj); }, 400); }
-  else if(ir==='djsets'||ir==='agenda'||ir==='renta'){ setTimeout(function(){ navTo(ir, document.querySelector('.nt[data-pg="'+ir+'"]')); }, 300); }
+  else if(ir==='djsets'||ir==='agenda'||ir==='renta'||ir==='archivo'){ setTimeout(function(){
+    var sb0=document.querySelector('.snt[data-sub="'+(q.get('sub')||'djs')+'"]');
+    if(ir==='djsets' && sb0){ document.querySelectorAll('.snt').forEach(function(n){ n.classList.toggle('on',n===sb0); }); }
+    navTo(ir, document.querySelector('.nt[data-pg="'+ir+'"]'));
+  }, 300); }
 }catch(err){} });
 document.addEventListener('DOMContentLoaded', function(){ try{ if(new URLSearchParams(location.search).get('jornada')) setTimeout(function(){ navTo('agenda', document.querySelector('.nt[data-pg="agenda"]')); }, 300); }catch(err){} });
 
@@ -4048,9 +4253,9 @@ function renderFooters(){
       items.push('<span class="sep">·</span>');
     }
   }catch(err){}
-  items.push('<button type="button" onclick="asdlFootGo(\'agenda\',\'gts-book\')">Reservá tu fecha →</button>','<span class="sep">·</span>',
+  items.push('<button type="button" onclick="asdlFootGo(\'agenda\',\'gts-book\')">Reservá tu set →</button>','<span class="sep">·</span>',
              '<span>'+e(cifra)+' Sets publicados</span>','<span class="sep">·</span>',
-             '<span>DJ JAM · todos los domingos</span>','<span class="sep">·</span>',
+             '<span>DJ JAM · con CDJ</span>','<span class="sep">·</span>',
              '<span>Archivo Secreto del Lab · Buenos Aires</span>','<span class="sep">——</span>');
   var vuelta=items.join('');
   var copia=vuelta.replace(/<button /g,'<button tabindex="-1" ');
@@ -4079,7 +4284,7 @@ document.addEventListener('DOMContentLoaded', function(){ try{ renderFooters(); 
 
 // ═══ "Entrá al Archivo": el inicio sube y el manifiesto entra desde abajo, como si se hiciera scroll ═══
 function entrarArchivo(){
-  var tab=document.querySelector('[data-pg=archivo]');
+  var tab=null;
   var home=document.getElementById('pg-home');
   var rm=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(rm || !home || typeof home.animate!=='function'){ navTo('archivo', tab); return; }
@@ -4101,7 +4306,66 @@ function entrarArchivo(){
   setTimeout(seguir, 700); // seguro: si la animación no termina, igual se entra
 }
 
+// ═══ Historial: cada sección tiene su dirección y el botón Atrás vuelve a la anterior ═══
+var _navAtras=false;
+function _navSub(){ var a=document.querySelector('.snt.on[data-sub]'); return a ? a.dataset.sub : 'djs'; }
+function _navGuardarLugar(){
+  try{ var c=document.getElementById('content'); history.replaceState(Object.assign({},history.state,{y:c?c.scrollTop:0}),''); }catch(err){}
+}
+function _navAnotar(pg, sub){
+  if(_navAtras) return;
+  sub = pg==='djsets' ? (sub||'djs') : '';
+  var h=history.state||{};
+  if(h.pg===pg && (h.sub||'')===sub && !h.ov) return;
+  _navGuardarLugar();
+  var u = pg==='home' ? '/' : '/?ir='+pg+(sub && sub!=='djs' ? '&sub='+sub : '');
+  try{ history.pushState({pg:pg,sub:sub},'',u); }catch(err){}
+}
+// Clic en un enlace del menú: navega sin recargar. Con Ctrl, Cmd o Shift se abre en otra pestaña, como cualquier enlace.
+function navIr(e, pg, sub){
+  if(e && (e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)) return true;
+  if(e) e.preventDefault();
+  if(sub) subnavTo(sub, document.querySelector('.snt[data-sub="'+sub+'"]'));
+  else navTo(pg, document.querySelector('.nt[data-pg="'+pg+'"]'));
+  return false;
+}
+function _navMarcar(){
+  document.querySelectorAll('.nt,.snt').forEach(function(n){ if(n.classList.contains('on')) n.setAttribute('aria-current','page'); else n.removeAttribute('aria-current'); });
+}
+function _navCapa(){ return fichaIsOpen() || !!document.getElementById('encuentro'); }
+(function(){
+  var q=new URLSearchParams(location.search), pg=q.get('ir')||(q.get('dj')?'djsets':q.get('jornada')?'agenda':'home');
+  if(['home','djsets','agenda','renta','archivo'].indexOf(pg)<0) pg='home';
+  var h=history.state;
+  try{ history.replaceState({pg:pg,sub:pg==='djsets'?(q.get('sub')||'djs'):'',y:(h&&h.pg===pg&&h.y)||0},''); }catch(err){}
+})();
+// La ficha y el encuentro B2B se abren encima de la página: Atrás los cierra.
+document.addEventListener('DOMContentLoaded', function(){
+  function anotarCapa(){ if(!_navAtras && _navCapa() && !(history.state||{}).ov){ _navGuardarLugar(); try{ history.pushState(Object.assign({},history.state,{ov:1}),''); }catch(err){} } }
+  function soltarCapa(){ if(!_navAtras && (history.state||{}).ov) history.back(); }
+  if(typeof window.openFicha==='function'){ var abre=window.openFicha; window.openFicha=function(id){ return Promise.resolve(abre(id)).then(function(v){ anotarCapa(); return v; }); }; }
+  if(typeof window.closeFicha==='function'){ var cierra=window.closeFicha; window.closeFicha=function(){ var habia=fichaIsOpen(); cierra(); if(habia) soltarCapa(); }; }
+  if(typeof window.openEncuentro==='function'){ var enc=window.openEncuentro; window.openEncuentro=function(x){ enc(x); anotarCapa(); }; }
+  if(typeof window.cerrarEncuentro==='function'){ var cie=window.cerrarEncuentro; window.cerrarEncuentro=function(){ var habia=!!document.getElementById('encuentro'); cie(); if(habia) soltarCapa(); }; }
+});
+window.addEventListener('popstate', function(e){
+  var h=e.state; if(!h || !h.pg) return;
+  _navAtras=true;
+  try{
+    if(fichaIsOpen()) closeFicha();
+    if(document.getElementById('encuentro') && typeof cerrarEncuentro==='function') cerrarEncuentro();
+    var ya=document.body.getAttribute('data-pg')||'home';
+    if(ya!==h.pg || (h.pg==='djsets' && _navSub()!==h.sub)){
+      if(ya!==h.pg) navTo(h.pg, document.querySelector('.nt[data-pg="'+h.pg+'"]'));
+      if(h.pg==='djsets') subnavTo(h.sub||'djs', document.querySelector('.snt[data-sub="'+(h.sub||'djs')+'"]'));
+      var c=document.getElementById('content'), y=h.y||0;
+      if(c) requestAnimationFrame(function(){ c.scrollTop=y; setTimeout(function(){ if(Math.abs(c.scrollTop-y)>4) c.scrollTop=y; },350); });
+    }
+  } finally { _navAtras=false; }
+});
+
 function navTo(pg, el){
+  _navAnotar(pg, _navSub());
   // Cerrar la ficha si está abierta para que cualquier tab navegue de inmediato.
   var _f=document.getElementById('ficha');
   if(_f){ _f.classList.remove('show'); _f.classList.remove('on'); _f.style.display='none'; }
@@ -4113,6 +4377,7 @@ function navTo(pg, el){
     target.classList.add('on');
   }
   if(el) el.classList.add('on');
+  _navMarcar();
   if(typeof updateTickerTag==='function') updateTickerTag();
   document.body.setAttribute('data-pg', pg);
   if(pg==='home'){
@@ -4146,7 +4411,7 @@ async function loadSocialStats(){
 }
 
 function goHome(){
-  navTo('home', document.querySelector('[data-pg=home]'));
+  navTo('home', document.querySelector('.nt[data-pg="home"]'));
 }
 
 // Ticker tag: en Home es la etiqueta de marca "ASDL"; en cualquier vista interna
@@ -4181,11 +4446,13 @@ function tickerTagClick(){
   goHome();
 }
 function subnavTo(sub, el){
+  _navAnotar('djsets', sub);
   document.querySelectorAll('.subpg').forEach(p=>p.classList.remove('on'));
   document.querySelectorAll('.snt').forEach(n=>n.classList.remove('on'));
   const target=document.getElementById('sub-'+sub);
   if(target) target.classList.add('on');
   if(el) el.classList.add('on');
+  _navMarcar();
   // render según sub
   if(sub==='jams'){const c=document.getElementById('sub-jams');if(c&&!c.innerHTML.trim())renderJamsInto(c);}
   if(sub==='common') renderCommon();
@@ -4723,8 +4990,10 @@ var BIO_PLANTILLA = /^(set grabado (para|en) el archivo|participante de la dj ja
 function _normNombre(t){
   return String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^A-Za-z0-9 ]/g,'').toUpperCase().replace(/\s+/g,' ').trim();
 }
+// Artistas que no cedieron su imagen para usarla fuera de su set: no salen en mosaicos ni tarjetas de promoción.
+var ASDL_SOLO_SU_SET = ['MORTEL'];
 function perfilCompleto(dj){
-  if(!dj || dj.hidden) return false;
+  if(!dj || dj.hidden || ASDL_SOLO_SU_SET.indexOf(String(dj.artist||'').toUpperCase())>-1) return false;
   var bio = String(dj.bio||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
   if(bio.length < 60 || BIO_PLANTILLA.test(bio)) return false;
   var links = String(dj.links||'').trim();
@@ -4786,7 +5055,7 @@ function spawnCard(){
   sumar(_photoCache[dj.i]); sumar(photos[dj.i]); sumar(dj.fotoPerfil);
   var smM = SM.filter(function(s){ return _normNombre(s.artista) === _normNombre(dj.artist); })[0];
   if(smM){ sumar(_photoCache[smM.id]); sumar(photos[smM.id]); }
-  [getPerfilFilename(dj.artist), dj.artist, dj.artist.toUpperCase()].forEach(function(n){ sumar(imgURL('img/perfiles', n)); });
+  [getPerfilFilename(dj.artist), dj.artist, dj.artist.toUpperCase()].forEach(function(n){ sumar(asdlMini(imgURL('img/perfiles', n))); sumar(imgURL('img/perfiles', n)); });
 
   // La tarjeta se crea recién cuando la foto cargó. Sin foto, no hay tarjeta.
   var k = 0;
@@ -5114,7 +5383,7 @@ window.openFicha = async function openFicha(id){
       try{
         var _pgAct = document.body.getAttribute('data-pg') || 'home';
         sessionStorage.setItem('asdl_vuelta', JSON.stringify({pg:_pgAct, y:(document.getElementById('content')||{}).scrollTop||0}));
-        if(_pgAct==='djsets' || _pgAct==='agenda' || _pgAct==='renta') history.replaceState(null,'','/?ir='+_pgAct);
+        _navGuardarLugar();
       }catch(err){}
       location.href = '/dj/'+_slugDJ+'/';
       return;
@@ -5611,7 +5880,7 @@ async function rzCargar(){
   var en7=new Date(); en7.setDate(en7.getDate()+7); var lim=en7.getFullYear()+'-'+pad(en7.getMonth()+1)+'-'+pad(en7.getDate());
   var prox=vivas.filter(function(r){ return r.fecha && r.fecha>=hoy && r.fecha<=lim; }).sort(function(a,b){ return (a.fecha+a.horario).localeCompare(b.fecha+b.horario); });
   // embudo 30 días
-  var pasos=[['vio_reserva','Vio la reserva'],['eligio_fecha','Eligió día y hora'],['envio','Envió la reserva']], cnt={};
+  var pasos=[['vio_reserva','Vio la reserva'],['eligio_fecha','Empezó la reserva'],['envio','Envió la reserva']], cnt={};
   pasos.forEach(function(p){ var u={}; EV.forEach(function(x){ if(x.evento===p[0]) u[x.sesion]=1; }); cnt[p[0]]=Object.keys(u).length; });
   var baseF=cnt.vio_reserva||0;
   // próxima jornada
@@ -5686,7 +5955,7 @@ function renderAdminArtistsMerged(c){
     var pubTotal = SM.filter(function(s){ return s.estado==='Publicado'; }).length;
 
     var header = '<div style="display:flex;align-items:center;gap:12px;margin-bottom:18px">'
-      +'<input id="am-search" placeholder="Buscar artista..." value="'+searchQ+'" '
+      +'<input id="am-search" aria-label="Buscar artista" placeholder="Buscar artista..." value="'+searchQ+'" '
       +'oninput="window._amSearch(this.value)" '
       +'style="flex:1;background:#0a0a0a;border:1px solid #1a1a1a;color:#ece4e2;font-size:10px;padding:8px 12px">'
       +'<span style="font-size:9px;color:#444;white-space:nowrap">'
@@ -5791,10 +6060,12 @@ function renderAdminArtistsMerged(c){
       // Toggle visibilidad
       var tog = e.target.getAttribute('data-amtoggle');
       if(tog){
-        smToggleVisible(tog);
-        var nowVis = smIsVisible(tog);
-        e.target.textContent = nowVis ? '👁 ON' : '✖ OFF';
-        e.target.classList.toggle('sm-toggle-off', !nowVis);
+        var boton=e.target; boton.disabled=true;
+        smToggleVisible(tog).then(function(){
+          var nowVis = smIsVisible(tog); boton.disabled=false;
+          boton.textContent = nowVis ? '👁 ON' : '✖ OFF';
+          boton.classList.toggle('sm-toggle-off', !nowVis);
+        });
         return;
       }
       // Expand/collapse
@@ -6110,10 +6381,10 @@ function _jorHora(h){
   if(H>23 || M>59) return null;
   return String(H).padStart(2,'0')+':'+String(M).padStart(2,'0');
 }
-function _jorPrecio(j){
+function _jorPrecio(j, b2b){
   var hoy=new Date().toISOString().slice(0,10);
   var d=(Number(j.descuento)>0 && j.descuento_hasta && hoy<=j.descuento_hasta) ? Number(j.descuento) : 0;
-  return Math.round((Number(j.precio)||70000)*(1-d/100));
+  return Math.round(((Number(j.precio)||70000)+(j.tipo==='DJ JAM'&&!j.b2b&&b2b?20000:0))*(1-d/100));
 }
 async function renderAdminJornadas(c){
   var inp='width:100%;box-sizing:border-box;background:rgba(255,255,255,.04);border:1px solid var(--wf);color:#fff;padding:10px 11px;font-family:inherit;font-size:12px';
@@ -6126,7 +6397,7 @@ async function renderAdminJornadas(c){
     +'<div id="jor-box" class="jz-formbox" style="display:none">'
     +'<input type="hidden" id="jf-id"><div class="jz-kick" style="margin-bottom:14px">Datos de la jornada</div>'
     +'<div class="jz-fgrid">'
-    +'<div><label style="'+lab+'">Tipo</label><select id="jf-tipo" style="'+inp+'" onchange="jorLugar()"><option>DJ JAM</option><option>Archivo Público</option><option>Home Based</option></select></div>'
+    +'<div><label style="'+lab+'">Tipo</label><select id="jf-tipo" style="'+inp+'" onchange="jorLugar();jorTipoBase()"><option>DJ JAM</option><option>Archivo Público</option><option>Home Based</option></select></div>'
     +'<div style="display:grid;grid-template-columns:1fr 2fr;gap:10px"><div><label style="'+lab+'">Número</label><input id="jf-num" type="number" min="1" style="'+inp+'" placeholder="18"></div><div><label style="'+lab+'">Nombre (opcional)</label><input id="jf-nom" style="'+inp+'" placeholder="FEMALE DJ JAM 3"></div></div>'
     +'<div><label style="'+lab+'">Día</label><input id="jf-fecha" type="date" style="'+inp+'" oninput="jorDia()"><div id="jf-dia" style="font-size:10px;color:var(--wd);margin-top:5px"></div></div>'
     +'<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><div><label style="'+lab+'">Primer set</label><input id="jf-ini" type="time" step="300" value="15:00" style="'+inp+'" oninput="jorAuto()"></div><div><label style="'+lab+'">Cupos</label><input id="jf-n" type="number" min="1" max="12" value="6" style="'+inp+'" oninput="jorAuto()"></div></div>'
@@ -6225,7 +6496,7 @@ function _jzCard(j){
     var ed='<button onclick="jorResForm('+j.id+',\''+x.id+'\')">✏️ Editar</button>';
     if(x.estado==='Confirmada') return '<div class="jz-slot ok"><div class="t">'+h+'</div><div class="n">'+nom+'</div><div class="e">✓ Señado'+(x.senia_monto?' · $'+Number(x.senia_monto).toLocaleString('es-AR'):'')+'</div><div class="b">'+ed+'</div></div>';
     var hs=Math.max(24-Math.floor((Date.now()-new Date(x.created_at).getTime())/36e5),0);
-    var wa=_jzWa(x.whatsapp), txt='¡Hola '+String(x.nombre_artistico||'')+'! Te guardamos las '+h+' hs en la '+_jorLabel(j)+' ('+_jzFecha(j.fecha)+'). Para quedártelas, la seña es de $'+Math.max(Number(x.senia)||0,20000).toLocaleString('es-AR')+' por Mercado Pago. ¿Te paso los datos?';
+    var wa=_jzWa(x.whatsapp), txt='¡Hola '+String(x.nombre_artistico||'')+'! Te guardamos las '+h+' hs en la '+_jorLabel(j)+' ('+_jzFecha(j.fecha)+'). Para quedártelas, la seña es de $'+(Number(x.senia)||40000).toLocaleString('es-AR')+' por Mercado Pago. ¿Te paso los datos?';
     return '<div class="jz-slot pend" id="jzs-'+k+'"><div class="t">'+h+'</div><div class="n">'+nom+'</div><div class="e">⏳ Sin seña · se libera en '+hs+' h</div>'
       +'<div class="b"><button class="ok" onclick="jorSenia(\''+x.id+'\')">✓ Seña recibida</button>'
       +(wa?'<a href="https://wa.me/'+wa+'?text='+encodeURIComponent(txt)+'" target="_blank" rel="noopener">💬 Pedir seña</a>':'')
@@ -6236,7 +6507,7 @@ function _jzCard(j){
     +'<div class="jz-name">'+_jorEsc(j.tipo+(j.numero?' '+String(j.numero).padStart(3,'0'):''))+'</div>'
     +'<div class="jz-when">'+(j.nombre?_jorEsc(j.nombre)+' · ':'')+_jzFecha(j.fecha).replace(/^./,function(m){ return m.toUpperCase(); })+' <span>· '+_jzFaltan(j.fecha)+(j.lugar?' · '+_jorEsc(j.lugar):'')+'</span></div>'
     +(j.detalle?'<div class="jz-when" style="margin-top:6px">'+_jorEsc(j.detalle)+'</div>':'')
-    +'<div class="jz-when" style="margin-top:6px"><span>'+(j.b2b?'B2B · ':'')+'sets de '+(j.duracion||60)+' min · $'+Number(j.precio).toLocaleString('es-AR')+' el cupo'+(Number(j.descuento)>0&&j.descuento_hasta?' · '+j.descuento+'% OFF hasta el '+_jzFecha(j.descuento_hasta):'')+'</span></div></div>'
+    +'<div class="jz-when" style="margin-top:6px"><span>'+(j.b2b?'B2B · ':'')+'sets de '+(j.duracion||60)+' min · $'+Number(j.precio).toLocaleString('es-AR')+' el cupo'+(j.tipo==='DJ JAM'&&!j.b2b?' (B2B $'+(Number(j.precio)+20000).toLocaleString('es-AR')+')':'')+(Number(j.descuento)>0&&j.descuento_hasta?' · '+j.descuento+'% OFF hasta el '+_jzFecha(j.descuento_hasta):'')+'</span></div></div>'
     +'<div class="jz-big"><b>'+res.length+'<small>/'+tot+'</small></b><span>cupos tomados</span>'+(cobrado?'<div style="margin-top:10px;font-size:11px;color:#fff">$'+cobrado.toLocaleString('es-AR')+' en señas</div>':'')+'</div></div>'
     +'<div class="jz-bar"><i class="s" style="width:'+pct(ok.length)+'"></i><i class="p" style="width:'+pct(pe.length)+'"></i></div>'
     +'<div class="jz-legend"><span><i style="background:#1b00e6"></i><b>'+ok.length+'</b> señados</span><span><i style="background:#5533ff"></i><b>'+pe.length+'</b> esperando seña</span><span><i style="background:rgba(255,255,255,.15)"></i><b>'+libres+'</b> libres</span></div>'
@@ -6250,7 +6521,7 @@ function _jzCard(j){
 }
 async function jorSenia(id){
   var x=JOR_RES.find(function(r){ return String(r.id)===String(id); })||{};
-  var monto=Math.max(Number(x.senia)||0, 20000);
+  var monto=Number(x.senia)||40000;
   var r=await sb.from('reservas').update({estado:'Confirmada', senia_recibida_at:new Date().toISOString(), senia_monto:monto}).eq('id',id);
   if(r && r.error) await sb.from('reservas').update({estado:'Confirmada'}).eq('id',id);
   await jorCargar();
@@ -6268,9 +6539,19 @@ async function jorLiberar(id, btn){
   }
   await jorCargar();
 }
-function jorDia(){ var v=(document.getElementById('jf-fecha')||{}).value, o=document.getElementById('jf-dia'); if(!o) return; if(!v){ o.textContent=''; return; } var t=_jzFecha(v); var dom=new Date(v+'T12:00').getDay()===0; o.innerHTML=t.charAt(0).toUpperCase()+t.slice(1)+(document.getElementById('jf-tipo').value==='DJ JAM'&&!dom?' · <span style="color:#ffb020">ojo: la DJ JAM es los domingos</span>':''); }
+function jorDia(){ var v=(document.getElementById('jf-fecha')||{}).value, o=document.getElementById('jf-dia'); if(!o) return; if(!v){ o.textContent=''; return; } var t=_jzFecha(v); o.innerHTML=t.charAt(0).toUpperCase()+t.slice(1); }
 
-function jorLugar(){ var t=document.getElementById('jf-tipo').value, w=document.getElementById('jf-lugar-w'); if(w) w.style.display = t==='DJ JAM' ? 'none' : 'block'; try{ jorDia(); }catch(e){} }
+// La DJ JAM se graba con CDJ: propone 7 cupos de 1 hora desde las 11 y $90.000 (el B2B suma $20.000 solo)
+function jorTipoBase(){
+  var g=function(k){ return document.getElementById(k); }; if(!g('jf-tipo') || g('jf-id').value) return;
+  var jam=g('jf-tipo').value==='DJ JAM', usadas=JOR_ADMIN.filter(function(x){ return x.tipo===g('jf-tipo').value && x.numero; }).reduce(function(m,x){ return Math.max(m,x.numero); },0);
+  g('jf-num').value=usadas?usadas+1:'';
+  g('jf-precio').value=jam?90000:70000; g('jf-dto').value=jam?0:10;
+  if(jam){ g('jf-ini').value='11:00'; g('jf-n').value=7; g('jf-dur').value=60; g('jf-cambio').value=10; g('jf-det').value='CDJ-2000NXS2 + DJM-900NXS2'; }
+  else if(g('jf-det').value==='CDJ-2000NXS2 + DJM-900NXS2') g('jf-det').value='';
+  jorAuto();
+}
+function jorLugar(){ var t=document.getElementById('jf-tipo').value, w=document.getElementById('jf-lugar-w'); if(w) w.style.display='block'; try{ jorDia(); }catch(e){} }
 // Horarios que ya tienen una reserva en la jornada que se está editando
 function _jorTomadas(){
   var id=+((document.getElementById('jf-id')||{}).value||0); if(!id) return [];
@@ -6301,7 +6582,7 @@ function jorForm(id){
     var prox=JOR_ADMIN.filter(function(x){ return x.tipo==='DJ JAM' && x.numero; }).reduce(function(m,x){ return Math.max(m,x.numero); },0);
     set('jf-tipo','DJ JAM'); set('jf-num',prox?prox+1:''); set('jf-nom',''); set('jf-fecha',''); set('jf-hasta',''); set('jf-lugar',''); set('jf-estado','Abierta');
     set('jf-dur',60); set('jf-cambio',10); set('jf-det',''); document.getElementById('jf-b2b').checked=false;
-    jorAuto();
+    jorTipoBase();
   }
   jorLugar(); jorDia(); document.getElementById('jf-msg').textContent=''; _jorDurMarca();
   b.scrollIntoView({behavior:'smooth',block:'start'});
@@ -6320,16 +6601,17 @@ async function jorGuardar(){
   if(perdidos.length) return aviso('No guardé: estos horarios ya están reservados y no están en la lista: '+perdidos.map(function(t){ return t.n+' ('+t.h+')'; }).join(', ')+'. Volvé a escribirlos o cancelá esa reserva primero.');
   var dur=+v('jf-dur')||60, cambio=v('jf-cambio')===''?10:+v('jf-cambio');
   var tipo=v('jf-tipo');
-  if(tipo!=='DJ JAM' && !v('jf-lugar')) return aviso('Falta el lugar: es la dirección que le llega al DJ cuando seña.');
+  if(!v('jf-lugar')) return aviso('Falta el lugar: es la dirección que le llega al DJ cuando seña.');
   var fila={ tipo:tipo, numero:v('jf-num')?+v('jf-num'):null, nombre:v('jf-nom')||null, fecha:v('jf-fecha'), horarios:hs,
     precio:+String(v('jf-precio')).replace(/\D/g,'')||70000, descuento:+v('jf-dto')||0, descuento_hasta:v('jf-hasta')||null,
-    lugar: tipo==='DJ JAM' ? null : v('jf-lugar'), estado:v('jf-estado')||'Abierta',
+    lugar: v('jf-lugar'), estado:v('jf-estado')||'Abierta',
     duracion:dur, cambio:cambio, detalle:v('jf-det')||null, b2b:!!(document.getElementById('jf-b2b')||{}).checked };
   aviso('Guardando…','var(--wd)');
   var id=v('jf-id'), r;
   try{ r = id ? await sb.from('jornadas').update(fila).eq('id',+id) : await sb.from('jornadas').insert([fila]); }catch(e){ r={error:e}; }
   if(r && r.error){
     var em=String(r.error.message||r.error);
+    if(/tipo_check/.test(em)) return aviso('Supabase todavía no conoce el tipo "'+tipo+'". Mandale este mensaje a Claude.');
     return aviso(/duracion|cambio|detalle|b2b/.test(em) ? 'Falta un paso en Supabase: corré ASDL_jornadas_v2.sql y volvé a guardar.' : 'No se pudo guardar: '+em);
   }
   document.getElementById('jor-box').style.display='none';
@@ -6358,13 +6640,14 @@ function jorCopiar(id, btn){
   var t=_jorLink(j), ok=function(){ var o=btn.textContent; btn.textContent='✓ Copiado'; setTimeout(function(){ btn.textContent=o; },1500); };
   try{ navigator.clipboard.writeText(t).then(ok, function(){ btn.textContent=t; }); }catch(e){ btn.textContent=t; }
 }
-function jorCupoForm(id, h){
+function jorCupoForm(id, h, b2b){
   var g=document.getElementById('jzg-'+id); if(!g) return;
-  var prev=document.getElementById('jz-cf'); var mismo=prev && prev.getAttribute('data-k')===id+'-'+h; if(prev) prev.remove(); if(mismo) return;
+  var prev=document.getElementById('jz-cf'); var mismo=prev && prev.getAttribute('data-k')===id+'-'+h; if(prev) prev.remove(); if(mismo && b2b===undefined) return;
   var inp='width:100%;box-sizing:border-box;background:rgba(0,0,0,.4);border:1px solid var(--wf);color:#fff;padding:10px;font-family:inherit;font-size:12px';
-  var k=id+'-'+h.replace(':',''), jb=(JOR_ADMIN.find(function(x){ return x.id===id; })||{}).b2b;
+  var k=id+'-'+h.replace(':',''), jx=JOR_ADMIN.find(function(x){ return x.id===id; })||{}, jb=jx.b2b||!!b2b;
   var d=document.createElement('div'); d.id='jz-cf'; d.className='jz-cf'; d.setAttribute('data-k', id+'-'+h);
   d.innerHTML='<div style="grid-column:1/-1" class="jz-kick">Cargar el cupo de las '+h+' hs</div>'
+    +(jx.tipo==='DJ JAM'&&!jx.b2b?'<select style="'+inp+';grid-column:1/-1" onchange="jorCupoForm('+id+',\''+h+'\',this.value===\'b2b\')"><option value="solo">Set solo · $'+_jorPrecio(jx,false).toLocaleString('es-AR')+'</option><option value="b2b"'+(jb?' selected':'')+'>Set B2B · $'+_jorPrecio(jx,true).toLocaleString('es-AR')+'</option></select>':'')
     +(jb?_jorModoHTML('jcdu-'+k, false, 'jcb-'+k, 'jcn-'+k, 'NOMBRE DEL DÚO *', 'DJ 1 · NOMBRE ARTÍSTICO *'):'')
     +'<input id="jcn-'+k+'" style="'+inp+'" placeholder="'+(jb?'DJ 1 · NOMBRE ARTÍSTICO *':'NOMBRE ARTÍSTICO *')+'">'
     +(jb?'<input id="jcb-'+k+'" style="'+inp+'" placeholder="DJ 2 · NOMBRE ARTÍSTICO *">':'')
@@ -6445,17 +6728,18 @@ async function jorCupoGuardar(id, h){
   var m=document.getElementById('jcm-'+k), j=JOR_ADMIN.find(function(x){ return x.id===id; }); if(!j) return;
   var nombre=String(g('jcn-')).toUpperCase(), email=g('jce-'), pago=g('jcs-');
   if(!nombre){ m.textContent='Falta el nombre.'; m.style.color='var(--red)'; return; }
-  var duo=!!j.b2b && _jorEsDuo('jcdu-'+k), dj2=duo?'':String(g('jcb-')).toUpperCase(), mail2=g('jcf-');
-  if(j.b2b && !duo && !dj2){ m.textContent='Falta el nombre del DJ 2.'; m.style.color='var(--red)'; return; }
+  var jb=!!j.b2b || !!document.getElementById('jcb-'+k);
+  var duo=jb && _jorEsDuo('jcdu-'+k), dj2=duo?'':String(g('jcb-')).toUpperCase(), mail2=g('jcf-');
+  if(jb && !duo && !dj2){ m.textContent='Falta el nombre del DJ 2.'; m.style.color='var(--red)'; return; }
   if(mail2 && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail2)){ m.textContent='El mail del DJ 2 no parece válido.'; m.style.color='var(--red)'; return; }
   if(mail2 && asdlMailFix(mail2)){ m.textContent='DJ 2: ¿quisiste decir '+asdlMailFix(mail2)+'?'; m.style.color='var(--red)'; return; }
   if(dj2) nombre=nombre+' B2B '+dj2;
   if(email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ m.textContent='Ese mail no parece válido.'; m.style.color='var(--red)'; return; }
   if(email && asdlMailFix(email)){ m.textContent='¿Quisiste decir '+asdlMailFix(email)+'?'; m.style.color='var(--red)'; return; }
-  var senia=Math.max(Number((typeof CFG!=='undefined'&&CFG.senia))||0, 20000);
+  var senia=Math.max(Number((typeof CFG!=='undefined'&&CFG.senia))||0, 40000);
   var fila={ nombre_artistico:nombre, email:email||null, whatsapp:g('jcw-')||null, genero:'', links:'', tipo:j.tipo, fecha:j.fecha, horario:h,
     jornada_id:j.id, origen:g('jco-'), ya_registrado:false, mensaje:'Jornada: '+_jorLabel(j)+(duo?' · B2B con: '+nombre+(mail2?' ('+mail2+')':''):(dj2?' · B2B con: '+dj2+(mail2?' ('+mail2+')':''):'')), es_comunidad:false, descuento:_jorPrecio(j)<Number(j.precio),
-    precio_base:_jorPrecio(j), senia:senia, estado: pago?'Confirmada':'Pendiente' };
+    precio_base:_jorPrecio(j,jb), senia:senia, estado: pago?'Confirmada':'Pendiente' };
   if(pago){ fila.senia_recibida_at=new Date().toISOString(); fila.senia_monto=senia; }
   m.textContent='Guardando…'; m.style.color='var(--wd)';
   var r; try{ r=await sb.from('reservas').insert([fila]); }catch(e){ r={error:e}; }
@@ -6473,11 +6757,11 @@ function nrFormHTML(){
     +'<div><label style="'+lab+'">Llegó por</label><select id="nr-origen" style="'+inp+'"><option value="instagram">Instagram</option><option value="whatsapp">WhatsApp</option><option value="presencial">En persona</option><option value="otro">Otro</option></select></div>'
     +'<div><label style="'+lab+'">Mail (para que le lleguen los mails)</label><input id="nr-email" type="email" style="'+inp+'"></div>'
     +'<div><label style="'+lab+'">WhatsApp</label><input id="nr-wa" style="'+inp+'" placeholder="11 5555 5555"></div>'
-    +'<div><label style="'+lab+'">Set</label><select id="nr-tipo" style="'+inp+'"><option value="Basico">Set Básico</option><option value="Common" selected>Set Common</option><option value="B2B">Set B2B</option><option value="Custom">Set Custom</option></select></div>'
+    +'<div><label style="'+lab+'">Set</label><select id="nr-tipo" style="'+inp+'"><option value="Common" selected>Set Common</option><option value="B2B">Set B2B</option><option value="Custom">Set Custom</option></select></div>'
     +'<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><div><label style="'+lab+'">Día</label><input id="nr-fecha" type="date" style="'+inp+'"></div><div><label style="'+lab+'">Hora</label><input id="nr-hora" type="time" step="300" style="'+inp+'"></div></div>'
     +'</div>'
     +'<label style="display:flex;align-items:center;gap:8px;margin:14px 0 4px;font-size:11px;color:#fff;cursor:pointer"><input id="nr-senia" type="checkbox"> Ya pagó la seña (entra confirmada: le llega el mail con la dirección y la invitación del calendario)</label>'
-    +'<label style="display:flex;align-items:center;gap:8px;margin:4px 0 12px;font-size:11px;color:var(--wd);cursor:pointer"><input id="nr-comu" type="checkbox"> Ya grabó en el Archivo (10% OFF de comunidad, salvo B2B)</label>'
+    +'<label style="display:flex;align-items:center;gap:8px;margin:4px 0 12px;font-size:11px;color:var(--wd);cursor:pointer"><input id="nr-comu" type="checkbox"> Ya grabó en el Archivo (10% OFF de comunidad, solo Set Common)</label>'
     +'<div id="nr-msg" style="font-size:11px;letter-spacing:.04em;min-height:16px;margin-bottom:10px;color:var(--wd)"></div>'
     +'<div style="display:flex;gap:8px"><button class="tdbtn" id="nr-ok" onclick="nrGuardar(false)" style="color:#fff;border-color:var(--b)">Guardar reserva</button><button class="tdbtn" onclick="nrToggle()">Cancelar</button></div>'
     +'</div>';
@@ -6491,13 +6775,13 @@ function nrToggle(){
   if(!b._escucha){ b._escucha=true; b.addEventListener('input', function(){ var o=document.getElementById('nr-ok'); if(o && o.textContent==='Guardar igual'){ o.textContent='Guardar reserva'; o.onclick=function(){ nrGuardar(false); }; } }); }
 }
 function _nrMin(h){ var m=/^(\d{1,2}):(\d{2})/.exec(String(h||'')); return m ? (+m[1])*60+(+m[2]) : null; }
-function _nrDur(t){ t=String(t||'').toLowerCase(); return (t.indexOf('b2b')>-1||t.indexOf('custom')>-1) ? 90 : (t.indexOf('bas')>-1 ? 30 : 60); }
+function _nrDur(t){ t=String(t||'').toLowerCase(); return (t.indexOf('custom')>-1) ? 90 : (t.indexOf('bas')>-1 ? 30 : 60); }
 async function nrGuardar(forzar){
   var v=function(id){ var e=document.getElementById(id); return e ? String(e.value||'').trim() : ''; };
   var c=function(id){ var e=document.getElementById(id); return !!(e && e.checked); };
   var msg=document.getElementById('nr-msg'), ok=document.getElementById('nr-ok');
   var nombre=v('nr-nombre').toUpperCase(), email=v('nr-email'), tipo=v('nr-tipo')||'Common', fecha=v('nr-fecha'), hora=v('nr-hora');
-  var pago=c('nr-senia'), comu=c('nr-comu') && tipo!=='B2B';
+  var pago=c('nr-senia'), comu=c('nr-comu') && tipo==='Common';
   var aviso=function(t,col){ if(msg){ msg.textContent=t; msg.style.color=col||'var(--red)'; } };
   if(!nombre) return aviso('Falta el nombre artístico.');
   if(email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return aviso('Ese mail no parece válido. Revisalo o dejalo vacío.');
@@ -6517,19 +6801,21 @@ async function nrGuardar(forzar){
       return;
     }
   }
-  var claves={Basico:'precio_basico',Common:'precio_solo',B2B:'precio_b2b',Custom:'precio_custom'}, pisos={Basico:45000,Common:70000,B2B:90000,Custom:120000};
+  var claves={Common:'precio_solo',B2B:'precio_b2b',Custom:'precio_custom_hora'}, pisos={Common:70000,B2B:90000,Custom:120000};
   var base=Math.max(Number(CFG[claves[tipo]])||0, pisos[tipo]);
   var final=comu ? Math.round(base*(1-(Number(CFG.descuento_comunidad)||10)/100)) : base;
-  var senia=Math.max(Number(CFG.senia)||0, 20000);
+  var senia=Math.max(Number(CFG.senia)||0, 40000);
   var fila={ nombre_artistico:nombre, email:email||null, whatsapp:v('nr-wa')||null, tipo:tipo, fecha:fecha||null, horario:hora||null,
     estado: pago?'Confirmada':'Pendiente', origen:v('nr-origen')||'otro', es_comunidad:comu, descuento:comu, precio_base:final, senia:senia,
     ya_registrado:comu, genero:'', mensaje:'Cargada desde el Panel' };
+  if(tipo!=='Custom') fila.duracion=60;
+  if(pago){ var lugar=pedirLugar(); if(!lugar) return aviso('Falta la dirección para confirmar.'); fila.lugar=lugar; }
   if(pago){ fila.senia_recibida_at=new Date().toISOString(); fila.senia_monto=senia; }
   if(ok){ ok.disabled=true; ok.textContent='Guardando…'; }
   try{
     var res=await sb.from('reservas').insert([fila]);
     if(res && res.error){ // por si todavía no se corrió el SQL de las columnas nuevas
-      ['origen','senia_recibida_at','senia_monto'].forEach(function(k){ delete fila[k]; });
+      ['origen','senia_recibida_at','senia_monto','duracion'].forEach(function(k){ delete fila[k]; });
       res=await sb.from('reservas').insert([fila]);
     }
     if(res && res.error) throw res.error;
@@ -6561,7 +6847,7 @@ function renderReservasList(reservas, filtro='all'){
         <span style="font-size:7px;letter-spacing:.14em;padding:3px 8px;text-transform:uppercase;background:${r.estado==='Confirmada'?'rgba(0,201,103,.15)':r.estado==='Cancelada'?'rgba(255,59,59,.1)':'rgba(255,255,255,.06)'};color:${r.estado==='Confirmada'?'var(--green)':r.estado==='Cancelada'?'var(--red)':'var(--wd)'}">${r.estado}</span>
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;font-size:10px;letter-spacing:.07em;color:var(--wd);margin-bottom:10px">
-        <div>📅 ${formatFecha(r.fecha)} ${esc(r.horario)}hs</div>
+        <div>📅 ${r.fecha?formatFecha(r.fecha)+' '+esc(r.horario)+'hs':'<b style="color:#fff">Fecha a coordinar</b>'}</div>
         <div>🎛 ${esc(r.tipo||'Solo')} · ${esc(r.genero||'—')}</div>
         <div>💰 $${(r.precio_base||0).toLocaleString('es-AR')}${r.descuento?' (-10%)':''}</div>
         <div>✉️ ${esc(r.email)}</div>
@@ -6571,10 +6857,47 @@ function renderReservasList(reservas, filtro='all'){
       </div>
       ${r.mensaje?`<div style="font-size:10px;color:rgba(255,255,255,.35);font-style:italic;margin-bottom:8px">"${esc(r.mensaje)}"</div>`:''}
       <div style="display:flex;gap:6px;flex-wrap:wrap">
+        ${r.estado==='Pendiente'&&resWa(r)?`<a class="tdbtn" href="${resWa(r)}" target="_blank" rel="noopener" style="text-decoration:none;color:#fff;border-color:var(--b)">Escribirle por WhatsApp</a>`:''}
+        ${r.estado!=='Cancelada'&&!r.jornada_id&&r.estado!=='Confirmada'?`<button class="tdbtn" onclick="resFechaForm('${r.id}')">${r.fecha?'Cambiar fecha':'Poner fecha'}</button>`:''}
         ${r.estado!=='Confirmada'?`<button class="tdbtn" onclick="confirmarReserva('${r.id}')" title="Marca la seña como recibida y confirma: le llega al DJ el mail con la dirección y el evento del calendario" style="color:var(--green);border-color:rgba(0,201,103,.3)">✓ Seña recibida · confirmar</button>`:''}
         ${r.estado!=='Cancelada'?`<button class="tdbtn" onclick="cancelarReserva('${r.id}')" style="color:var(--red);border-color:rgba(255,59,59,.3)">✕ Cancelar</button>`:''}
       </div>
+      <div id="rf-${r.id}"></div>
     </div>`).join('');
+}
+// Link de WhatsApp al DJ con el mensaje para coordinar (o pedir la seña si ya hay fecha)
+function resWa(r){
+  var n=String(r.whatsapp||'').replace(/\D/g,''); if(n.length<8) return '';
+  if(n.indexOf('54')!==0) n='549'+n.replace(/^0/,''); else if(n.charAt(2)!=='9') n='549'+n.slice(2);
+  var set=({Common:'Set Common',B2B:'Set B2B',Custom:'Set Custom'})[r.tipo]||r.tipo||'set';
+  var t='Hola '+(r.nombre_artistico||'')+', te escribimos del Archivo Secreto del Lab. Recibimos tu pedido de '+set+'. ';
+  t+= r.fecha ? 'Tu fecha es el '+formatFecha(r.fecha)+' a las '+String(r.horario||'').slice(0,5)+' hs. Para reservarla, la seña es de $'+(Number(r.senia)||40000).toLocaleString('es-AR')+'.'
+              : (r.tipo==='Custom' ? '¿Qué día, dónde y cuántas horas querés grabar?' : '¿Qué días te quedan cómodos, entre las 11 y las 18 hs? Pasame dos o tres opciones y te confirmo cuál.');
+  return 'https://wa.me/'+n+'?text='+encodeURIComponent(t);
+}
+// Poner o cambiar la fecha que se acordó por WhatsApp
+function resFechaForm(id, aviso){
+  var b=document.getElementById('rf-'+id); if(!b) return;
+  if(b.innerHTML && !aviso){ b.innerHTML=''; return; }
+  var r=(window._dbReservas||[]).find(function(x){ return String(x.id)===String(id); })||{};
+  var inp='background:rgba(255,255,255,.04);border:1px solid var(--wf);color:#fff;padding:9px 11px;font-family:inherit;font-size:12px;color-scheme:dark';
+  b.innerHTML='<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px"><input id="rfd-'+id+'" type="date" aria-label="Día" style="'+inp+'" value="'+esc(r.fecha||'')+'"><input id="rfh-'+id+'" type="time" step="300" aria-label="Hora" style="'+inp+'" value="'+(/^\d{1,2}:\d{2}/.test(r.horario||'')?esc(String(r.horario).slice(0,5)):'')+'"><button class="tdbtn" id="rfb-'+id+'" onclick="resFechaGuardar(\''+id+'\')" style="color:#fff;border-color:var(--b)">Guardar fecha</button></div><div id="rfm-'+id+'" style="font-size:11px;margin-top:8px;color:var(--wd)">'+(aviso||'')+'</div>';
+}
+async function resFechaGuardar(id, forzar){
+  var d=document.getElementById('rfd-'+id).value, h=document.getElementById('rfh-'+id).value, m=document.getElementById('rfm-'+id), btn=document.getElementById('rfb-'+id);
+  var r=(window._dbReservas||[]).find(function(x){ return String(x.id)===String(id); })||{};
+  if(!d || !h){ m.textContent='Falta el día o la hora.'; m.style.color='var(--red)'; return; }
+  var s=_nrMin(h), e=s+_nrDur(r.tipo);
+  var choca=(window._dbReservas||[]).filter(function(x){ if(String(x.id)===String(id) || x.fecha!==d || x.estado==='Cancelada') return false; var a=_nrMin(x.horario); return a!=null && s<a+_nrDur(x.tipo)+10 && a<e+10; });
+  if(choca.length && !forzar){
+    m.textContent='Ojo: se pisa con '+choca.map(function(x){ return x.nombre_artistico+' ('+x.horario+')'; }).join(', ')+', contando los 10 min entre sets. Tocá "Guardar igual" si es a propósito.'; m.style.color='var(--red)';
+    btn.textContent='Guardar igual'; btn.onclick=function(){ resFechaGuardar(id, true); };
+    ['rfd-','rfh-'].forEach(function(k){ document.getElementById(k+id).oninput=function(){ btn.textContent='Guardar fecha'; btn.onclick=function(){ resFechaGuardar(id); }; }; });
+    return;
+  }
+  var res; try{ res=await sb.from('reservas').update({fecha:d, horario:h}).eq('id',id); }catch(x){ res={error:x}; }
+  if(res && res.error){ m.textContent='No se pudo guardar: '+(res.error.message||res.error); m.style.color='var(--red)'; return; }
+  adminTab('agenda-admin');
 }
 
 function filterReservas(estado, el){
@@ -6613,14 +6936,26 @@ async function adminAddFecha(){
 }
 
 
+// Como el espacio cambia, antes de confirmar se pregunta a qué dirección va el DJ (se recuerda la última en este navegador).
+// Devuelve null si cancelan. Es la dirección que sale en el mail y en el calendario.
+function pedirLugar(){
+  var ult=''; try{ ult=localStorage.getItem('asdl_ultimo_lugar')||''; }catch(e){}
+  var l=prompt('¿A qué dirección va el DJ? Le llega en el mail de confirmación.', ult);
+  if(l===null) return null;
+  l=l.trim(); if(!l){ alert('Falta la dirección. No confirmé la reserva.'); return null; }
+  try{ localStorage.setItem('asdl_ultimo_lugar', l); }catch(e){}
+  return l;
+}
 // Un solo clic: la seña quedó registrada (fecha y monto) y la reserva pasa a Confirmada.
 // Al confirmarse, Supabase manda el mail con la dirección y crea el evento del calendario.
 async function confirmarReserva(id){
   try{
     var r=(window._dbReservas||[]).find(function(x){ return String(x.id)===String(id); })||{};
-    var monto=Number(r.senia)>0 ? Math.max(Number(r.senia),20000) : 20000;
-    var res=await sb.from('reservas').update({estado:'Confirmada', senia_recibida_at:new Date().toISOString(), senia_monto:monto}).eq('id',id);
-    if(res && res.error) await sb.from('reservas').update({estado:'Confirmada'}).eq('id',id); // por si faltan las columnas de seña
+    if(!r.fecha || !_jorHora(String(r.horario||'').slice(0,5))){ resFechaForm(id,'Primero poné el día y la hora que acordaron: van en el mail y en el calendario.'); return; }
+    var lugar=r.lugar || pedirLugar(); if(!lugar) return;
+    var monto=Number(r.senia)||40000;
+    var res=await sb.from('reservas').update({estado:'Confirmada', lugar:lugar, senia_recibida_at:new Date().toISOString(), senia_monto:monto}).eq('id',id);
+    if(res && res.error){ alert('No se pudo confirmar: '+(res.error.message||res.error)); return; }
     adminTab('agenda-admin');
   }catch(e){}
 }
@@ -6642,7 +6977,6 @@ setTimeout(() => { initCards(); }, 0);
   await loadConfig();
   await loadDisponibilidad();
   // Cargar nombres y sets ocultos desde Supabase (fuente de verdad compartida)
-  if(typeof loadNamesFromSupabase === 'function') loadNamesFromSupabase();
   // Actualizar precios en el formulario
   const ps=document.getElementById('precio-solo');
   const pb=document.getElementById('precio-b2b');
@@ -6658,6 +6992,13 @@ setTimeout(() => { initCards(); }, 0);
 
 // ─── TICKER TAPE editable ─────────────────────────────────────
 var TICKER_KEY = 'asdl_ticker_text';
+var ASDL_REAPERTURA = '2027-01-04'; // primer día de grabación después de las vacaciones
+function asdlTextoReapertura(){
+  var n=new Date(), hoy=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2);
+  if(hoy>=ASDL_REAPERTURA) return '';
+  var p=ASDL_REAPERTURA.split('-'), M=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  return '!Volvemos a grabar el '+(+p[2])+' de '+M[+p[1]-1]+': ya podés reservar';
+}
 function getTickerText(){
   try{
     var saved = localStorage.getItem(TICKER_KEY);
@@ -6669,7 +7010,8 @@ function applyTickerText(txt){
   var inner = document.querySelector('.tk-inner');
   if(!inner) return;
   // Duplicar para el loop infinito
-  var items = txt.split('|').map(function(s){ return s.trim(); }).filter(Boolean);
+  // Si hablan de vacaciones: hasta la reapertura se aclara que ya se puede reservar; después, el mensaje desaparece solo.
+  var items = txt.split('|').map(function(s){ s=s.trim(); return /vacacion/i.test(s) ? asdlTextoReapertura() : s; }).filter(Boolean);
   var html = items.map(function(t,i){
     var isHL = t.startsWith('!');
     var label = isHL ? t.slice(1) : t;
@@ -6748,7 +7090,7 @@ function _setsDeArtista(nombre, alias){
   var a = _nomNorm(nombre), b = _nomNorm(alias);
   var mismo = function(x){ var q=_nomNorm(x); return q && (q===a || (b && q===b)); };
   return (typeof SM!=='undefined' ? SM : []).filter(function(x){
-    if(x.estado === 'Oculto') return false;
+    if(x.estado === 'Oculto' || (!currentUser && !smIsVisible(x.id))) return false;
     if(mismo(x.artista)) return true;
     try{ if(typeof NAME_ALIAS!=='undefined' && mismo(NAME_ALIAS[String(x.artista||'').toUpperCase()])) return true; }catch(e){}
     var partes = _b2bPartes(x.artista);
@@ -6798,6 +7140,10 @@ function smBuildCard(s, delay){
     openFicha(this.dataset.smid);
   });
 
+  card.tabIndex = 0; card.setAttribute('role','link');
+  card.setAttribute('aria-label', _displayName + ', ' + (s.categoria||'set') + (s.fecha ? ', ' + smDate(s.fecha) : ''));
+  card.addEventListener('keydown', function(e){ if(e.key==='Enter' && e.target===card){ e.preventDefault(); card.click(); } });
+
   // ── Imagen como <img> (no background-image) — funciona con CORS ──
   var imgEl = document.createElement('img');
   imgEl.className = 'gc-set-img';
@@ -6806,12 +7152,15 @@ function smBuildCard(s, delay){
   imgEl.setAttribute('decoding', 'async');
 
   function showImg(url){
-    imgEl.src = url;
+    // Primero la miniatura liviana; si todavía no existe, la portada original.
+    var mini = asdlMini(url);
+    imgEl.src = mini;
     imgEl.onload = function(){
       card.classList.remove('no-cover');
       card.classList.add('has-cover');
     };
     imgEl.onerror = function(){
+      if(mini!==url && imgEl.dataset.mini!=='0'){ imgEl.dataset.mini='0'; imgEl.src=url; return; }
       // (el reintento .jpg→.png ya lo hace el listener global de más arriba, antes de que esto se ejecute)
       // Fallback B2B: probar primer artista
       var firstArtist = artNombre.includes(' B2B ')
@@ -6858,7 +7207,7 @@ function smBuildCard(s, delay){
   // Body
   var eH = isPend
     ? '<div class="gc-set-estado pend">Pr\xF3ximamente</div>'
-    : '<div class="gc-set-estado pub">Publicado</div>';
+    : '';
   var mH = hasMulti
     ? '<div class="gc-set-multi">Set ' + chronoNum + '/' + allSets.length + '</div>'
     : '';
@@ -6899,17 +7248,18 @@ function smBuildCard(s, delay){
   var ficha = document.createElement('div');
   ficha.className = 'gc-set-ficha';
   var rows = '';
-  rows += '<div class="ficha-row"><span class="k">ID</span><span class="v">' + s.id + '</span></div>';
-  rows += '<div class="ficha-row"><span class="k">TIPO</span><span class="v">' + (s.categoria || '') + '</span></div>';
-  if(genre) rows += '<div class="ficha-row"><span class="k">G&Eacute;NERO</span><span class="v">' + genre + '</span></div>';
-  if(dateStr) rows += '<div class="ficha-row"><span class="k">FECHA</span><span class="v">' + dateStr + '</span></div>';
-  if(hasMulti) rows += '<div class="ficha-row"><span class="k">SET</span><span class="v">' + chronoNum + ' DE ' + allSets.length + '</span></div>';
+  // Todo entra siempre en la tarjeta: hasta tres géneros, y la fecha junto al número de set.
+  var gen3 = String(genre||'').split(/\s*[·,\/|]\s*/).filter(Boolean).slice(0,3).join(' · ');
+  rows += '<div class="ficha-row"><span class="k">Tipo</span><span class="v">' + (s.categoria || '') + '</span></div>';
+  if(gen3) rows += '<div class="ficha-row"><span class="k">G&eacute;nero</span><span class="v">' + gen3 + '</span></div>';
+  if(s.fecha) rows += '<div class="ficha-row"><span class="k">Fecha</span><span class="v">' + smDate(s.fecha) + '</span></div>';
+  rows += '<div class="ficha-row"><span class="k">Registro</span><span class="v">' + s.id + (hasMulti ? ' · set ' + chronoNum + ' de ' + allSets.length : '') + '</span></div>';
   ficha.innerHTML =
       '<div class="ficha-inner">'
     +   '<div class="ficha-name">' + _displayName + '</div>'
     +   '<div class="ficha-data">' + rows + '</div>'
     +   '<div class="ficha-actions">'
-    +     '<button class="ficha-btn-archive" data-action="dj">[ ABRIR REGISTRO ]</button>'
+    +     '<button class="ficha-btn-archive" data-action="dj" tabindex="-1">Abrir registro</button>'
     +   '</div>'
     + '</div>';
   card.appendChild(ficha);
@@ -6939,50 +7289,33 @@ function smGetHidden(){
 function smSetHidden(arr){
   try{ localStorage.setItem(SM_HIDDEN_KEY, JSON.stringify(arr)); }catch(e){}
 }
-function smToggleVisible(setId){
-  var hidden = smGetHidden();
-  var idx = hidden.indexOf(setId);
-  var nowVisible;
-  if(idx === -1){ hidden.push(setId); nowVisible = false; }
-  else { hidden.splice(idx,1); nowVisible = true; }
-  smSetHidden(hidden);
-  // Persistir en Supabase — tabla sets_hidden
-  if(typeof sb !== 'undefined'){
-    if(!nowVisible){
-      // Ocultar: insertar en sets_hidden
-      sb.from('sets_hidden').upsert({set_id: setId}, {onConflict:'set_id'})
-        .then(function(res){ if(res.error) console.warn('sets_hidden insert error:', res.error.message); });
-    } else {
-      // Mostrar: eliminar de sets_hidden
-      sb.from('sets_hidden').delete().eq('set_id', setId)
-        .then(function(res){ if(res.error) console.warn('sets_hidden delete error:', res.error.message); });
-    }
-  }
-  // Refrescar grids públicos
-  if(typeof renderDjs==='function') renderDjs();
-  if(typeof renderCommon==='function') renderCommon();
-  if(typeof renderCustom==='function') renderCustom();
-  if(typeof renderPublic==='function') renderPublic();
+// La lista de ocultos vive en la tabla config de Supabase (clave hidden_sets): es la misma para el equipo y para las visitas.
+function smRefrescar(){
+  ['renderDjs','renderCommon','renderCustom','renderPublic'].forEach(function(f){ try{ if(typeof window[f]==='function') window[f](); }catch(err){} });
+  try{ var cj=document.getElementById('sub-jams'); if(cj && cj.innerHTML.trim()) renderJamsInto(cj); }catch(err){}
 }
+async function smToggleVisible(setId){
+  var antes=smGetHidden(), base=antes;
+  try{
+    var act=await sb.from('config').select('value').eq('key','hidden_sets').maybeSingle();
+    if(act.error) throw act.error;
+    if(act.data) base=_smLista(act.data.value);
+    var arr=base.indexOf(setId)===-1 && antes.indexOf(setId)===-1 ? base.concat(setId) : base.filter(function(x){ return x!==setId; });
+    var res=await sb.from('config').upsert({key:'hidden_sets', value:JSON.stringify(arr)}, {onConflict:'key'}).select('key');
+    if(res.error) throw res.error;
+    if(!res.data || !res.data.length) throw new Error('sin permiso para guardar');
+    smSetHidden(arr); smRefrescar();
+    return true;
+  }catch(err){
+    console.warn('hidden_sets:', err && err.message);
+    alert('No se pudo guardar el cambio, así que el set quedó como estaba. Revisá tu conexión o volvé a entrar al Panel.');
+    return false;
+  }
+}
+function _smLista(v){ try{ var a=typeof v==='string'?JSON.parse(v||'[]'):v; return Array.isArray(a)?a:[]; }catch(e){ return []; } }
 function smIsVisible(setId){
   return smGetHidden().indexOf(setId) === -1;
 }
-
-// ─── Cargar hidden_sets desde Supabase al inicio ──────────────
-(function loadHiddenFromSupabase(){
-  if(typeof sb === 'undefined') return;
-  // Leer de tabla sets_hidden (fuente de verdad compartida)
-  sb.from('sets_hidden').select('set_id')
-    .then(function(res){
-      if(res.data && res.data.length){
-        var arr = res.data.map(function(r){ return r.set_id; });
-        smSetHidden(arr);
-        // Refrescar grids si ya están renderizados
-        if(typeof renderDjs === 'function') renderDjs();
-      }
-      if(res.error) console.warn('loadHiddenFromSupabase error:', res.error.message);
-    });
-})();
 
 // ─── RENAME artista en SM ─────────────────────────────────────
 var SM_NAMES_KEY = 'asdl_sm_names';
@@ -6993,23 +7326,6 @@ function smGetName(setId, fallback){
   var names = smGetNames();
   return names[setId] || fallback;
 }
-// Cargar nombres desde Supabase al init
-function loadNamesFromSupabase(){
-  if(typeof sb === 'undefined') return;
-  sb.from('sets_names').select('set_id,nombre')
-    .then(function(res){
-      if(res.data && res.data.length){
-        var names = smGetNames();
-        res.data.forEach(function(r){ names[r.set_id] = r.nombre; });
-        try{ localStorage.setItem(SM_NAMES_KEY, JSON.stringify(names)); }catch(e){}
-        // Refrescar grids
-        if(typeof renderDjs === 'function') renderDjs();
-      }
-      if(res.error) console.warn('loadNamesFromSupabase error:', res.error.message);
-    });
-}
-
-
 // ─── FOTO DE PERFIL (reflejo blur) ───────────────────────────
 
 // ═══ ADMIN: tabla de sets con upload de miniaturas ═══
@@ -7088,17 +7404,43 @@ function buildSoonCTA(){
   var a=document.createElement('a');
   a.className='soon-cta';
   a.href='javascript:void(0)';
-  a.onclick=function(){ navTo('agenda', document.querySelector('[data-pg="agenda"]')); };
+  a.onclick=function(){ navTo('agenda', document.querySelector('.nt[data-pg="agenda"]')); };
   a.innerHTML='<div class="cta-t">¿Querés ser parte de los próximos estrenos del Archivo? Reservá tu set.</div>'
     +'<div class="cta-s">→ Te confirmamos en menos de 24 hs</div>';
   return a;
 }
 
 // ═══ OVERRIDE renderJamsInto ═══
+// Cada DJ JAM es una línea: los sets corren solos de derecha a izquierda. Con el mouse encima, el dedo o el teclado, frena.
+function jamCorrer(f){
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  var ve=false, freno=0, x=0, ant=0;
+  var frenar=function(ms){ freno=performance.now()+ms; };
+  f.addEventListener('mouseenter', function(){ freno=Infinity; });
+  f.addEventListener('mouseleave', function(){ freno=0; });
+  f.addEventListener('focusin', function(e){ if(e.target.matches(':focus-visible')) freno=Infinity; });
+  f.addEventListener('focusout', function(){ freno=0; });
+  f.addEventListener('touchstart', function(){ freno=Infinity; }, {passive:true});
+  f.addEventListener('touchend', function(){ frenar(2500); }, {passive:true});
+  f.addEventListener('wheel', function(){ frenar(1500); }, {passive:true});
+  function paso(t){
+    if(!ve || !f.isConnected) return;
+    var dt=Math.min(60, t-(ant||t)); ant=t;
+    var una=f.children[f._vuelta] ? f.children[f._vuelta].offsetLeft-f.children[0].offsetLeft : 0;
+    if(una>0){
+      if(Math.abs(f.scrollLeft-x)>2) x=f.scrollLeft;
+      if(t>freno) x+=dt*0.035;
+      if(x>=una) x-=una;
+      f.scrollLeft=x;
+    }
+    requestAnimationFrame(paso);
+  }
+  new IntersectionObserver(function(e){ var v=e[0].isIntersecting; if(v && !ve){ ve=true; ant=0; x=f.scrollLeft; requestAnimationFrame(paso); } else if(!v) ve=false; }).observe(f);
+}
 function renderJamsInto(c){
   if(!c) return;
   var groups={};
-  SM.filter(function(s){return s.tipo==='DJ_JAM' && s.estado!=='Oculto' && s.estado!=='Pendiente';}).forEach(function(s){
+  SM.filter(function(s){return s.tipo==='DJ_JAM' && s.estado!=='Oculto' && s.estado!=='Pendiente' && smIsVisible(s.id);}).forEach(function(s){
     var cat=s.categoria;
     if(!groups[cat]) groups[cat]=[];
     groups[cat].push(s);
@@ -7119,10 +7461,17 @@ function renderJamsInto(c){
     sec.innerHTML='<div class="jh"><div class="jtit">'+cat+'</div>'
       +'<div class="jdate">'+smDate(fechas[0])+(fechas.length>1?' &mdash; '+smDate(fechas[fechas.length-1]):'')+'</div>'
       +'<div class="jcnt">'+sets.length+' sets</div></div>';
-    var jg=document.createElement('div');
-    jg.className='jgrid-sets';
-    sets.forEach(function(s,i){ jg.appendChild(smBuildCard(s, Math.min(i * 0.06, 0.9).toFixed(2))); });
-    sec.appendChild(jg);
+    var fila=document.createElement('div');
+    fila.className='jfila'; fila.tabIndex=0; fila.setAttribute('role','group'); fila.setAttribute('aria-label',cat+': '+sets.length+' sets. Deslizá para verlos todos.');
+    var copias=Math.max(2, Math.ceil((window.innerWidth*2)/(sets.length*280)));
+    for(var v=0; v<copias; v++) sets.forEach(function(s){
+      var k=smBuildCard(s, 0); if(window._revealObs) window._revealObs.unobserve(k);
+      k.classList.remove('reveal-pending');
+      if(v>0){ k.setAttribute('aria-hidden','true'); k.tabIndex=-1; }
+      fila.appendChild(k);
+    });
+    fila._vuelta=sets.length;
+    sec.appendChild(fila); jamCorrer(fila);
     c.appendChild(sec);
   });
 }
@@ -8202,42 +8551,6 @@ async function fetchYouTubeStats(){
 // (oct 2026) Se quitó la lectura del formulario de DJs: esa planilla tiene datos personales y es privada.
 // Las fichas nuevas se cargan con Claude o desde el Panel.
 
-// ═══════════════════════════════════════════════════════
-// Terminal cursor parpadeante (sólo desktop con mouse)
-// ═══════════════════════════════════════════════════════
-(function(){
-  if(!window.matchMedia || !window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
-  var c = document.getElementById('term-cursor');
-  if(!c) return;
-  c.classList.add('on');
-  var x = 0, y = 0, tx = 0, ty = 0, raf = null;
-  function move(){
-    // pequeña suavización (5-10% lag) para que no se sienta rígido
-    tx += (x - tx) * 0.55;
-    ty += (y - ty) * 0.55;
-    c.style.left = tx + 'px';
-    c.style.top = ty + 'px';
-    raf = requestAnimationFrame(move);
-  }
-  window.addEventListener('mousemove', function(e){ x = e.clientX; y = e.clientY; if(!raf) move(); });
-  // Modo "hover" sobre elementos clickeables
-  document.addEventListener('mouseover', function(e){
-    var t = e.target;
-    if(t.closest('a,button,.nt,.snt,.fc,.gc,.gc-set,.chip,.fb,.tdbtn,.logo,.admin-lock,[onclick]')){
-      c.classList.add('hover');
-    }
-  });
-  document.addEventListener('mouseout', function(e){
-    var t = e.target;
-    if(t.closest('a,button,.nt,.snt,.fc,.gc,.gc-set,.chip,.fb,.tdbtn,.logo,.admin-lock,[onclick]')){
-      c.classList.remove('hover');
-    }
-  });
-  // Ocultar cuando sale de la ventana
-  document.addEventListener('mouseleave', function(){ c.style.opacity = '0'; });
-  document.addEventListener('mouseenter', function(){ c.style.opacity = '1'; });
-})();
-
 window.addEventListener('load', function(){
   // 1. Actualizar inmediatamente con SM hardcodeado (carga instantánea)
   updateAllCounters();
@@ -8417,7 +8730,22 @@ function adminDeleteDJ(djId){
 
 // Lee una variable global sin romper si su script no terminó de cargar
 // (una variable 'let/const' de un script fallido no se puede ni consultar con typeof).
-function _gtsHay(nombre){ try{ return (0,eval)(nombre) !== undefined; }catch(e){ return false; } }
+// Dice si una pieza de la web ya está cargada. Sin eval: la protección del navegador no lo permite.
+function _gtsHay(nombre){
+  switch(nombre){
+    case 'CFG': return typeof CFG !== 'undefined';
+    case 'DJS': return typeof DJS !== 'undefined';
+    case 'IMG_BASE': return typeof IMG_BASE !== 'undefined';
+    case 'JAMS': return typeof JAMS !== 'undefined';
+    case 'NAME_ALIAS': return typeof NAME_ALIAS !== 'undefined';
+    case 'SM': return typeof SM !== 'undefined';
+    case '_photoCache': return typeof _photoCache !== 'undefined';
+    case 'blockedDates': return typeof blockedDates !== 'undefined';
+    case 'photos': return typeof photos !== 'undefined';
+    case 'sb': return typeof sb !== 'undefined';
+  }
+  return typeof window[nombre] !== 'undefined';
+}
 
 // ═══════════════════════════════════════════════════════════════
 // FICHA DEL ENCUENTRO — se abre al tocar un set B2B
@@ -8481,7 +8809,7 @@ function openEncuentro(set){
     + '#encuentro .enc-k{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin-bottom:10px}'
     + '#encuentro .enc-t{font-family:"Space Mono",monospace;font-weight:700;font-size:clamp(24px,4.5vw,40px);line-height:1.05;letter-spacing:-.03em;margin:0 0 6px}'
     + '#encuentro .enc-t i{font-style:normal;color:#fff;font-size:.6em;vertical-align:middle;margin:0 .3em}'
-    + '#encuentro .enc-meta{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:24px}'
+    + '#encuentro .enc-meta{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-bottom:24px}'
     + '#encuentro .enc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}'
     + '#encuentro .enc-col{border:1px solid rgba(255,255,255,.1);padding:18px;text-align:center;display:flex;flex-direction:column;align-items:center}'
     + '#encuentro .enc-foto{position:relative;width:96px;height:96px;margin:0 auto 12px;border-radius:0;overflow:hidden;background:#15152a;display:flex;align-items:center;justify-content:center}'
@@ -8524,23 +8852,27 @@ function openEncuentro(set){
 
 window.GTS = (function(){
   var FMT = {
-    Basico:{n:'Set Básico', corto:'Básico', min:30, cfg:'precio_basico', def:45000,
-      ideal:'Querés registrar tu set y llevarte material, sin una gran producción.',
-      items:['30 minutos de grabación','1 cámara + audio masterizado','Edición y publicación','10 fotos y 4 clips verticales']},
     Common:{n:'Set Common', corto:'Common', min:60, cfg:'precio_solo', def:70000, rec:true,
       ideal:'Querés un set completo de una hora y contenido para mover tus redes.',
-      items:['1 hora de grabación','2 cámaras + audio masterizado','Edición y publicación','15 fotos y 7 clips verticales','Contenido 360°']},
-    B2B:{n:'Set B2B', corto:'B2B', min:90, cfg:'precio_b2b', def:90000,
-      ideal:'Tocan de a dos y quieren un registro largo del encuentro. Precio total por los dos: $45.000 cada DJ.',
-      items:['90 minutos de grabación','2 cámaras + audio masterizado','Edición y publicación','20 fotos y 10 clips verticales','Contenido 360°']},
-    Custom:{n:'Set Custom', corto:'Custom', min:90, cfg:'precio_custom', def:120000, desde:true,
-      ideal:'Tenés un lanzamiento, un live o una idea que no entra en ningún formato.',
-      items:['Desde 90 minutos','Desde 3 cámaras','Edición y publicación','Más de 20 fotos y clips verticales','La idea la coordinamos con vos']}
+      items:['1 hora de grabación','2 cámaras + audio masterizado','Edición y publicación','Fotos profesionales y 4 best moments','Cabina Pioneer XDJ-RX2']},
+    B2B:{n:'Set B2B', corto:'B2B', min:60, cfg:'precio_b2b', def:90000,
+      ideal:'Tocan de a dos y quieren registrar ese encuentro.',
+      items:['1 hora de grabación','2 cámaras + audio masterizado','Edición y publicación','Fotos profesionales y 4 best moments','Cabina Pioneer XDJ-RX2']},
+    Custom:{n:'Set Custom', corto:'Custom', min:90, cfg:'precio_custom_hora', def:120000, desde:true, porHora:true,
+      ideal:'Tenés una fecha, un lanzamiento o un live y querés que lo registremos ahí.',
+      items:['Vamos a tu fecha: transporte incluido en CABA','3 cámaras + 2 drops','Audio masterizado y fotos profesionales','Edición y publicación','La idea la coordinamos con vos']}
   };
-  var ORDEN = ['Basico','Common','B2B','Custom'];
-  var APERTURA = 11*60, CIERRE = 20*60, PASO = 30, ANTICIPACION_H = 48, DIAS = 30;
+  var ORDEN = ['Common','B2B','Custom'];
+  var APERTURA = 11*60, CIERRE = 18*60, PASO = 30, ANTICIPACION_H = 48, DIAS = 30;
   // 10 minutos libres entre un set y el siguiente (cambio de DJ y prueba de sonido). La base de datos aplica la misma regla.
   var MARGEN = 10;
+  // false: el DJ elige formato, deja sus datos y el equipo coordina el día por WhatsApp.
+  // true: vuelve el calendario público con días y horarios (todo ese código sigue acá abajo).
+  var CON_CALENDARIO = false;
+  // Primer día con agenda abierta (vuelta de vacaciones). Pasada la fecha, no hace falta tocar nada.
+  var REAPERTURA = ASDL_REAPERTURA;
+  // Días de la semana que se ofrecen para reservas sueltas (0 domingo … 6 sábado): todos
+  var DIAS_ABIERTOS = [0,1,2,3,4,5,6];
   var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
   var DIAS_N = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
 
@@ -8554,7 +8886,8 @@ window.GTS = (function(){
   function $(id){ return document.getElementById(id); }
   function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
   // f.def es el valor del Manual de Marca V3 y funciona como piso: si la tabla config trae un número menor, se ignora.
-  function precio(t){ var f=FMT[t]; if(!f) return 0; var v=Number((_gtsHay('CFG')&&CFG)?CFG[f.cfg]:NaN); return v>0?Math.max(v,f.def):f.def; }
+  function precio(t){ var f=FMT[t]; if(!f) return 0;
+    var v=Number((_gtsHay('CFG')&&CFG)?CFG[f.cfg]:NaN); return v>0?Math.max(v,f.def):f.def; }
   function plata(n){ return '$'+Number(n||0).toLocaleString('es-AR'); }
   function pad(n){ return String(n).padStart(2,'0'); }
   function hhmm(m){ return pad(Math.floor(m/60))+':'+pad(m%60); }
@@ -8568,7 +8901,7 @@ window.GTS = (function(){
   function total(){
     var p = precio(S.tipo);
     var dto = (_gtsHay('CFG') && CFG.descuento_comunidad) ? Number(CFG.descuento_comunidad) : 10;
-    if(S.grabo && S.tipo !== 'B2B' && S.tipo !== 'Custom') return {base:p, final:Math.round(p*(1-dto/100)), dto:dto};
+    if(S.grabo && S.tipo === 'Common') return {base:p, final:Math.round(p*(1-dto/100)), dto:dto};
     return {base:p, final:p, dto:0};
   }
   function sesionId(){
@@ -8602,7 +8935,7 @@ window.GTS = (function(){
     var m = h.match(/^(\d{1,2}):(\d{2})/); if(!m) return null;
     var s = (+m[1])*60 + (+m[2]);
     var t = String(tipo||'').toLowerCase();
-    var dur = (t.indexOf('b2b')>-1 || t.indexOf('custom')>-1) ? 90 : (t.indexOf('bas')>-1 ? 30 : 60);
+    var dur = (t.indexOf('custom')>-1) ? 90 : (t.indexOf('bas')>-1 ? 30 : 60);
     return [s, s+dur];
   }
   async function cargarOcupacion(){
@@ -8639,10 +8972,14 @@ window.GTS = (function(){
       if(r.error) r = await sb.from('jornadas').select(base).eq('estado','Abierta').gte('fecha',hoy).order('fecha');   // si todavía no se corrió el SQL v2
       if(r.error) throw r.error;
       S.jornadas = (r.data||[]).filter(function(j){ return j && j.fecha && Array.isArray(j.horarios) && j.horarios.length; });
+      S.jornadas.forEach(function(j){ j.soloB2B=!!j.b2b; if(esCDJ(j)) j.b2b=!!S.jB2B; });   // soloB2B: jornada armada solo para dúos
       // Los días de jornada no se ofrecen para reservas sueltas
       S.jornadas.forEach(function(j){ S.jams[j.fecha]=1; });
     }catch(e){ S.jornadas = []; }
   }
+  // DJ JAM (siempre con CDJ): en el mismo día conviven sets solos y B2B. El B2B suma este monto al valor del cupo.
+  var CDJ_B2B = 20000;
+  function esCDJ(j){ return !!j && j.tipo==='DJ JAM' && !j.soloB2B; }
   function jLabel(j){ return j.tipo+(j.numero?' '+String(j.numero).padStart(3,'0'):'')+(j.nombre?' · '+j.nombre:''); }
   function jMin(h){ var m=String(h).match(/^(\d{1,2}):(\d{2})/); return m ? (+m[1])*60+(+m[2]) : null; }
   // En una jornada los horarios los define el equipo: un horario está libre si nadie lo tomó
@@ -8651,8 +8988,9 @@ window.GTS = (function(){
     return !(S.tomados||{})[j.fecha+'|'+String(h).slice(0,5)] && horasHasta(j.fecha, m) >= 12;
   }
   // Descuento por reservar antes. El 10% de comunidad no aplica a la DJ JAM ni a las jornadas (Manual de Marca V3)
-  function jPrecio(j){
-    var base=Number(j.precio)||precio('Common'), hoy=iso(new Date());
+  function jPrecio(j, b2b){
+    if(b2b===undefined) b2b=j.b2b;
+    var base=(Number(j.precio)||precio('Common'))+(esCDJ(j)&&b2b?CDJ_B2B:0), hoy=iso(new Date());
     var antes=(Number(j.descuento)>0 && j.descuento_hasta && hoy<=j.descuento_hasta) ? Number(j.descuento) : 0;
     var com=0;
     var dto=Math.max(antes, com);
@@ -8660,6 +8998,10 @@ window.GTS = (function(){
   }
   function jPrecioHTML(j){
     var t=jPrecio(j);
+    if(esCDJ(j)){
+      var a=jPrecio(j,false), b=jPrecio(j,true);
+      return 'Set solo <b>'+plata(a.final)+'</b> · B2B <b>'+plata(b.final)+'</b>'+(a.dto?' · '+a.dto+'% OFF reservando hasta el '+fechaCorta(j.descuento_hasta):'');
+    }
     if(!t.dto) return 'Valor <b>'+plata(t.base)+'</b>';
     return '<s>'+plata(t.base)+'</s><b>'+plata(t.final)+'</b> · '+(t.motivo==='comunidad' ? 'de vuelta en el Archivo, '+t.dto+'% OFF' : t.dto+'% OFF reservando hasta el '+fechaCorta(j.descuento_hasta));
   }
@@ -8680,7 +9022,7 @@ window.GTS = (function(){
       var libres=j.horarios.filter(function(x){ return jLibre(j,x); }).length, sel=(S.jSel && S.jSel.id===j.id) ? S.jSel.hora : null;
       var out='<div class="gts-jor'+(sel?' sel':'')+'" id="jor-'+j.id+'"'+(String(S.jSolo)===String(j.id)?' data-solo="1"':'')+'><div class="gts-jor-k">'+esc(jLabel(j))+'</div>'
         + '<div class="gts-jor-f">'+mayus(fechaLarga(j.fecha))+'</div>'
-        + '<p class="gts-jor-m">'+(libres ? '<b>Quedan '+libres+' de '+j.horarios.length+' horarios</b>' : '<b>Jornada completa</b>')+' · '+(j.b2b?'sets B2B':'sets')+' de '+(Number(j.duracion)||60)+' minutos'+(j.lugar ? ' · '+esc(String(j.lugar).split('·')[0].trim()) : '')+'</p>'
+        + '<p class="gts-jor-m">'+(libres ? '<b>Quedan '+libres+' de '+j.horarios.length+' horarios</b>' : '<b>Jornada completa</b>')+' · '+(j.b2b&&!esCDJ(j)?'sets B2B':'sets')+' de '+(Number(j.duracion)||60)+' minutos'+(j.lugar && j.tipo!=='DJ JAM' ? ' · '+esc(String(j.lugar).split('·')[0].trim()) : '')+'</p>'
         + (j.detalle ? '<p class="gts-jor-m" style="color:#fff">'+esc(j.detalle)+'</p>' : '')
         + '<p class="gts-jor-p" id="gj-precio-'+j.id+'">'+jPrecioHTML(j)+'</p>'
         + '<div class="gts-times-g">'+j.horarios.map(function(x){ var ok=jLibre(j,x);
@@ -8691,6 +9033,8 @@ window.GTS = (function(){
         var duo=!!(j.b2b && D.duo);
         var campoNombre='<div class="gts-field"><label for="gj-n">'+(duo?'Nombre del dúo':'Nombre artístico')+'</label><input class="gts-in" id="gj-n" autocomplete="nickname" placeholder="'+(duo?'Cómo se presentan juntos':'Tu nombre de DJ o proyecto')+'" value="'+esc(D.nombre||'')+'"><div class="gts-err" id="gj-n-err"></div></div>';
         out+='<div class="gts-jor-form">'
+          + (esCDJ(j) ? '<p class="gts-jor-m" style="margin:0 0 8px"><b>¿Cómo vas a tocar?</b></p><div class="gts-chips" style="margin:0 0 16px">'
+              + [[0,'Solo'],[1,'B2B']].map(function(x){ return '<button type="button" class="gts-chip'+(!!j.b2b===!!x[0]?' on':'')+'" onclick="asdlJB2B('+x[0]+')">'+x[1]+' · '+plata(jPrecio(j,!!x[0]).final)+'</button>'; }).join('')+'</div>' : '')
           + (j.b2b ? '<p class="gts-jor-m" style="margin:0 0 8px"><b>¿Cómo se presentan?</b></p>'
               + '<label class="gts-check"><input type="radio" name="gj-duo" onclick="asdlJDuo(0)"'+(duo?'':' checked')+'> Cada uno con su nombre</label>'
               + '<label class="gts-check" style="margin-bottom:14px"><input type="radio" name="gj-duo" onclick="asdlJDuo(1)"'+(duo?' checked':'')+'> Con un nombre de dúo</label>' : '')
@@ -8798,6 +9142,11 @@ window.GTS = (function(){
     }
   }
   // B2B: cambia entre "cada uno con su nombre" y "nombre de dúo" sin perder lo escrito
+  window.asdlJB2B=function(v){
+    var keep=function(id,k){ var el=$(id); if(el) S.datos[k]=el.value.trim(); };
+    keep('gj-n','nombre'); keep('gj-w','wa'); keep('gj-e','email'); keep('gj-i','ig'); keep('gj-b','b2b'); keep('gj-b2e','b2bEmail');
+    S.jB2B=!!v; S.jornadas.forEach(function(j){ if(esCDJ(j)) j.b2b=S.jB2B; }); renderJornadas();
+  };
   window.asdlJDuo=function(d){
     var keep=function(id,k){ var el=$(id); if(el) S.datos[k]=el.value.trim(); };
     keep('gj-n','nombre'); keep('gj-w','wa'); keep('gj-e','email'); keep('gj-i','ig'); keep('gj-b','b2b'); keep('gj-b2e','b2bEmail');
@@ -8821,7 +9170,7 @@ window.GTS = (function(){
       if(ev.target.closest('[data-jotras]')){ S.jSel=null; renderJornadas(); var cc=$('gts-jor'); if(cc) cc.scrollIntoView({behavior:'smooth',block:'start'}); return; }
       if(ev.target.closest('[data-jall]')){
         S.jSolo=null; S.jSel=null;
-        try{ var u=new URL(location.href); u.searchParams.delete('jornada'); history.replaceState(null,'',u.pathname+u.search+u.hash); }catch(e){}
+        try{ var u=new URL(location.href); u.searchParams.delete('jornada'); history.replaceState(history.state,'',u.pathname+u.search+u.hash); }catch(e){}
         renderJornadas(); var ct=document.getElementById('content'); if(ct) ct.scrollTop=0; window.scrollTo(0,0);
       }
     });
@@ -8862,6 +9211,7 @@ window.GTS = (function(){
     var max=new Date(hoy); max.setDate(max.getDate()+DIAS);
     if(d<hoy || d>max) return 'fuera';
     if(S.jams[fecha]) return 'jam';
+    if(fecha<REAPERTURA || DIAS_ABIERTOS.indexOf(d.getDay())<0) return 'no';
     if(S.bloqueados[fecha]) return 'no';
     return horarios(fecha, S.tipo||'Common').some(function(h){return h.ok;}) ? 'ok' : 'no';
   }
@@ -8874,7 +9224,7 @@ window.GTS = (function(){
       return '<button type="button" class="gts-fmt'+(f.rec?' rec':'')+(S.tipo===t?' on':'')+'" data-t="'+t+'">'
         + (f.rec?'<span class="gts-fmt-badge">★ El más elegido</span>':'')
         + '<span class="gts-fmt-n">'+f.n+'</span>'
-        + '<span class="gts-fmt-p">'+(f.desde?'<small>desde</small>':'')+plata(precio(t))+'</span>'
+        + '<span class="gts-fmt-p">'+plata(precio(t))+'<small>'+(f.desde?'Desde, por hora':(t==='B2B'?plata(precio(t)/2)+' cada DJ':'Una hora de set'))+'</small></span>'
         + '<span class="gts-fmt-ideal"><b>Ideal si</b>'+f.ideal+'</span>'
         + '<ul>'+f.items.map(function(i){return '<li>'+i+'</li>';}).join('')+'</ul>'
         + '<span class="gts-fmt-cta"><span>'+(t==='Custom'?'Contanos tu idea →':(S.tipo===t?'<span class="gts-fmt-ok">✓ Elegido</span>':'Elegir →'))+'</span>'
@@ -8919,9 +9269,11 @@ window.GTS = (function(){
       el.classList.toggle('on', !S.enviado && n===S.paso);
       el.classList.toggle('done', S.enviado || n<S.paso);
     });
+    var tabs=$('gts-tabs'); if(tabs) tabs.style.display = CON_CALENDARIO ? '' : 'none';
     var st=$('gts-stage');
     if(S.enviado) st.innerHTML = vistaListo();
     else if(S.tipo==='Custom') st.innerHTML = vistaCustom();
+    else if(!CON_CALENDARIO) st.innerHTML = vistaPedido();
     else if(S.paso===1) st.innerHTML = vistaFecha();
     else if(S.paso===2) st.innerHTML = vistaDatos();
     else st.innerHTML = vistaRevisar();
@@ -8934,6 +9286,22 @@ window.GTS = (function(){
       return '<button type="button" class="gts-chip'+(S.tipo===t?' on':'')+(off?' off':'')+'" data-chip="'+t+'"'+(off?' title="No entra en el horario elegido"':'')+'>'
         + FMT[t].corto+' · '+(t==='Custom'?'a medida':(FMT[t].min>=60?(FMT[t].min/60).toString().replace('.5',' h 30')+(FMT[t].min===60?' h':''):FMT[t].min+' min'))+'</button>';
     }).join('')+'</div>';
+  }
+  function vistaPedido(){
+    var D=S.datos;
+    return '<div class="gts-step"><div class="gts-step-k">'+FMT[S.tipo].n+' · '+plata(precio(S.tipo))+'</div><div class="gts-h3">Dejanos tus datos y te escribimos.</div>'
+      + '<p class="gts-note" style="margin:2px 0 14px">El día y la hora los coordinamos juntos por WhatsApp. Grabamos todos los días, de 11 a 18 hs.'+(iso(new Date())<REAPERTURA?' <b>Retomamos la agenda el '+fechaLarga(REAPERTURA)+'.</b>':'')+'</p>'
+      + chips()
+      + campo('gts-n','Nombre artístico','text','Tu nombre de DJ o proyecto',D.nombre,'autocomplete="nickname"')
+      + '<div id="gts-yo"></div>'
+      + (S.tipo==='B2B' ? campo('gts-b2b','¿Con quién tocás?','text','Nombre artístico de tu dupla',D.b2b,'') : '')
+      + campo('gts-w','WhatsApp','tel','+54 9 11 …',D.wa,'inputmode="tel" autocomplete="tel"')
+      + campo('gts-e','Email','email','tu@email.com',D.email,'inputmode="email" autocomplete="email"')
+      + campo('gts-i','Instagram','text','@tuusuario',D.ig,'autocapitalize="off"')
+      + '<div class="gts-nav"><span></span><button type="button" class="gts-btn" id="gts-send">Enviar solicitud <span class="arr">→</span></button></div>'
+      + '<div class="gts-err" id="gts-send-err" role="alert"></div>'
+      + '<p class="gts-fine" style="margin-top:6px">Al enviar, aceptás nuestra <button type="button" class="gts-priv" onclick="asdlPrivacidad()">Política de privacidad</button>.</p>'
+      + '<p class="gts-fine"><b>No pagás nada hasta que acordemos tu fecha.</b> Después, una seña de '+plata(senia())+' por Mercado Pago la reserva y se descuenta del total (no tiene devolución).</p></div>';
   }
   function vistaFecha(){
     var h='<div class="gts-step"><div class="gts-step-k">Paso 1 de 3</div><div class="gts-h3">¿Cuándo querés grabar?</div>'
@@ -8961,9 +9329,9 @@ window.GTS = (function(){
       var hs=horarios(S.fecha, S.tipo);
       h+='<div class="gts-times"><div class="gts-times-h">'+mayus(fechaLarga(S.fecha))+'</div><div class="gts-times-g">'
         + hs.map(function(x){ return '<button type="button" class="gts-time'+(x.ok?'':' no')+(S.hora===x.min?' on':'')+'"'+(x.ok?' data-hora="'+x.min+'"':' disabled aria-disabled="true"')+'>'+hhmm(x.min)+'</button>'; }).join('')
-        + '</div><p class="gts-note">Tu '+FMT[S.tipo].n+' dura '+(FMT[S.tipo].min>=60?(FMT[S.tipo].min===60?'1 hora':'1 h 30'):'30 min')+'. El último set termina a las 20 hs.</p></div>';
+        + '</div><p class="gts-note">Tu '+FMT[S.tipo].n+' dura '+(FMT[S.tipo].min>=60?(FMT[S.tipo].min===60?'1 hora':'1 h 30'):'30 min')+'. Grabamos todos los días, de 11 a 18 hs.</p></div>';
     } else {
-      h+='<p class="gts-note">Tocá un día para ver los horarios. Podés pedir fecha con al menos 48 hs de anticipación.</p>';
+      h+='<p class="gts-note">Tocá un día para ver los horarios. Grabamos todos los días. Pedí tu fecha con al menos 48 hs de anticipación.'+(iso(new Date())<REAPERTURA?' <b>Retomamos la agenda el '+fechaLarga(REAPERTURA)+'.</b>':'')+'</p>';
     }
     if(S.avisoHora){ h+='<p class="gts-note warn" role="alert">'+esc(S.avisoHora)+'</p>'; S.avisoHora=null; }
     h+='<div class="gts-nav"><span class="gts-mono">'+(S.hora!=null?'✓ '+fechaCorta(S.fecha)+' · '+hhmm(S.hora):'')+'</span>'
@@ -8995,7 +9363,7 @@ window.GTS = (function(){
     return '<div class="gts-step"><div class="gts-step-k">Paso 3 de 3</div><div class="gts-h3">Revisá y enviá.</div>'
       + '<p class="gts-note" style="margin:2px 0 18px">Si algo no está bien, volvé atrás: no se pierde nada.</p>'
       + '<div class="gts-rev">'
-      + fila('Sesión', FMT[S.tipo].n) + fila('Fecha', fechaLarga(S.fecha)) + fila('Hora', hhmm(S.hora)+' hs')
+      + fila('Sesión', FMT[S.tipo].n) + fila('Equipo', 'Pioneer XDJ-RX2') + fila('Fecha', fechaLarga(S.fecha)) + fila('Hora', hhmm(S.hora)+' hs')
       + fila('Artista', esc(D.nombre)) + (S.tipo==='B2B'?fila('B2B con', esc(D.b2b)):'')
       + fila('WhatsApp', esc(D.wa)) + fila('Email', esc(D.email)) + fila('Instagram', esc(D.ig))
       + (t.dto ? fila('Ya grabaste acá', '−'+t.dto+'% · <s style="opacity:.5">'+plata(t.base)+'</s>') : '')
@@ -9009,12 +9377,12 @@ window.GTS = (function(){
   function vistaCustom(){
     var D=S.datos;
     return '<div class="gts-step"><div class="gts-step-k">Set Custom · a medida</div><div class="gts-h3">Contanos tu idea.</div>'
-      + '<p class="gts-note" style="margin:2px 0 14px">Un lanzamiento, un live, una puesta especial: lo armamos con vos. Desde '+plata(precio('Custom'))+' y desde 90 minutos.</p>'
+      + '<p class="gts-note" style="margin:2px 0 14px">Vamos a tu fecha con 3 cámaras + 2 drops. Desde '+plata(precio('Custom'))+' por hora, con transporte incluido dentro de CABA. Si es más lejos, lo cotizamos aparte.</p>'
       + chips()
       + campo('gts-n','Nombre artístico','text','Tu nombre de DJ o proyecto',D.nombre,'autocomplete="nickname"')
       + campo('gts-w','WhatsApp','tel','+54 9 11 …',D.wa,'inputmode="tel" autocomplete="tel"')
       + campo('gts-e','Email','email','tu@email.com',D.email,'inputmode="email" autocomplete="email"')
-      + '<div class="gts-field"><label for="gts-idea">Tu idea</label><textarea class="gts-ta" id="gts-idea" placeholder="Qué querés grabar, cuántas personas, si tenés fecha en mente…">'+esc(D.idea||'')+'</textarea><div class="gts-err" id="gts-idea-err"></div></div>'
+      + '<div class="gts-field"><label for="gts-idea">Tu idea</label><textarea class="gts-ta" id="gts-idea" placeholder="Qué querés grabar, qué día, dónde y cuántas horas…">'+esc(D.idea||'')+'</textarea><div class="gts-err" id="gts-idea-err"></div></div>'
       + '<div class="gts-nav"><span></span><button type="button" class="gts-btn" id="gts-send-custom">Enviar mi idea <span class="arr">→</span></button></div>'
       + '<div class="gts-err" id="gts-send-err" role="alert"></div>'
       + '<p class="gts-fine" style="margin-top:6px">Al enviar, aceptás nuestra <button type="button" class="gts-priv" onclick="asdlPrivacidad()">Política de privacidad</button>.</p>'
@@ -9024,18 +9392,18 @@ window.GTS = (function(){
     var D=S.datos, custom=S.tipo==='Custom';
     return '<div class="gts-done"><div class="gts-done-k">✓ Solicitud enviada</div>'
       + '<div class="gts-h2">Listo, '+esc(D.nombre||'')+'.</div>'
-      + '<p class="gts-p">'+(custom?'Recibimos tu idea. Ya estás en camino al Archivo.':'Pediste tu '+FMT[S.tipo].n+' para el '+fechaLarga(S.fecha)+' a las '+hhmm(S.hora)+' hs. Ya estás en camino al Archivo.')+'</p>'
+      + '<p class="gts-p">'+(custom?'Recibimos tu idea. Ya estás en camino al Archivo.':(CON_CALENDARIO ? 'Pediste tu '+FMT[S.tipo].n+' para el '+fechaLarga(S.fecha)+' a las '+hhmm(S.hora)+' hs.' : 'Recibimos tu pedido de '+FMT[S.tipo].n+'.')+' Ya estás en camino al Archivo.')+'</p>'
       + '<ol>'
-      + '<li><span><b>En menos de 24 hs te escribimos por WhatsApp</b> para confirmar '+(custom?'la propuesta y la fecha':'tu fecha')+'.</span></li>'
+      + '<li><span><b>En menos de 24 hs te escribimos por WhatsApp</b> para '+(custom?'confirmar la propuesta y la fecha':(CON_CALENDARIO?'confirmar tu fecha':'coordinar el día y la hora'))+'.</span></li>'
       + '<li><span>Ahí te pasamos los datos para la <b>seña de '+plata(senia())+'</b> por Mercado Pago (no tiene devolución). Se descuenta del total y con la seña te pasamos la dirección.</span></li>'
-      + '<li><span>El día de tu sesión, <b>llegá mínimo 10 minutos antes</b> con tus tracks en USB y tus auriculares (si no tenés, te alquilamos unos por $10.000). El resto se paga en efectivo o transferencia. La tolerancia es de 10 minutos: si llegás más tarde, hay que reagendar.</span></li>'
-      + '<li><span>Entre <b>10 y 15 días hábiles</b> te llega el link de descarga. Vence a los 10 días: bajalo apenas lo recibas.</span></li>'
+      + '<li><span>El día de tu sesión, <b>llegá mínimo 10 minutos antes</b> con tus tracks en USB y tus auriculares (si no tenés, te alquilamos unos por $10.000). El resto se paga en efectivo o transferencia. La tolerancia es de 10 minutos: si llegás más tarde, hay que reagendar y la seña se pierde.</span></li>'
+      + '<li><span>En <b>menos de 10 días</b> te llega el link de descarga. Vence a los 10 días: bajalo apenas lo recibas.</span></li>'
       + '</ol><p class="gts-fine"><b>Te mandamos todo esto a tu mail</b> ('+esc(D.email||'')+'). Si no lo ves, revisá spam o promociones.</p>'
       + '<p class="gts-fine">La seña no tiene devolución. Podés reprogramar avisando con al menos 48 hs de anticipación, para una nueva fecha dentro de los 7 días siguientes.</p>'
-      + '<div class="gts-nav"><button type="button" class="gts-link" onclick="navTo(\'djsets\',document.querySelector(\'[data-pg=djsets]\'))">Mirá el registro mientras tanto →</button></div></div>';
+      + '<div class="gts-nav"><button type="button" class="gts-link" onclick="navTo(\'djsets\',document.querySelector(\'.nt[data-pg=djsets]\'))">Mirá el registro mientras tanto →</button></div></div>';
   }
-  // La seña nunca baja de $20.000 (Manual de Marca V3), aunque la tabla config tenga un número viejo
-  function senia(){ var v=(_gtsHay('CFG') ? Number(CFG.senia) : NaN); return v>0 ? Math.max(v,20000) : 20000; }
+  // La seña nunca baja de $40.000 (desde el 29/12/2026), aunque la tabla config tenga un número viejo
+  function senia(){ var v=(_gtsHay('CFG') ? Number(CFG.senia) : NaN); return v>0 ? Math.max(v,40000) : 40000; }
 
   function enlazar(){
     var st=$('gts-stage'); if(!st) return;
@@ -9056,7 +9424,7 @@ window.GTS = (function(){
     });
     var n=$('gts-n');
     if(n && S.tipo!=='Custom'){ n.addEventListener('input', function(){ clearTimeout(S._t); S._t=setTimeout(function(){ detectar(n.value); }, 600); }); if(n.value) detectar(n.value); }
-    var e=$('gts-e'); if(e) e.addEventListener('blur', function(){ guardarCampos(); guardarIncompleta(); });
+    var e=$('gts-e'); if(e) e.addEventListener('blur', function(){ guardarCampos(); guardarIncompleta(); if(!CON_CALENDARIO && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(S.datos.email||'')) track('eligio_fecha'); });
     var send=$('gts-send'); if(send) send.addEventListener('click', enviar);
     var sc=$('gts-send-custom'); if(sc) sc.addEventListener('click', enviarCustom);
   }
@@ -9111,7 +9479,7 @@ window.GTS = (function(){
     S.grabo = n>0 || com; S.nSets = n;
     if(box){
       if(S.grabo){
-        var dto=(S.tipo==='B2B')?'':' Tenés <b>'+(total().dto||10)+'% OFF</b> sobre el total.';
+        var dto=(S.tipo!=='Common')?'':' Tenés <b>'+(total().dto||10)+'% OFF</b> sobre el total.';
         box.innerHTML='<div class="gts-hi">De vuelta en el Archivo.'+dto+'</div>';
       } else box.innerHTML='';
     }
@@ -9125,17 +9493,18 @@ window.GTS = (function(){
     var firma=[D.email,D.nombre,D.wa,D.ig,S.tipo,S.fecha,S.hora,S.paso].join('|');
     if(firma===S._firma) return; S._firma=firma;
     try{ sb.from('solicitudes_incompletas').insert([{ email:D.email, nombre_artistico:D.nombre||null, whatsapp:D.wa||null, instagram:D.ig||null,
-      tipo:S.tipo||null, fecha:S.fecha||null, horario:S.hora!=null?hhmm(S.hora):null, paso:S.paso, completada:false }]).then(function(){},function(){}); }catch(e){}
+      tipo:S.tipo||null, fecha:S.fecha||null, horario:S.hora!=null?hhmm(S.hora):null, paso:(CON_CALENDARIO?S.paso:2), completada:false }]).then(function(){},function(){}); }catch(e){}
   }
 
   // ── envío ──
   async function enviar(){
     if(S.enviando) return;
+    if(!CON_CALENDARIO && !validar(true)) return;
     var errEl=$('gts-send-err'), btn=$('gts-send');
     S.enviando=true; if(btn){ btn.disabled=true; btn.innerHTML='Enviando…'; } if(errEl) errEl.textContent='';
     try{
-      await cargarOcupacion();
-      if(!libre(S.fecha, S.hora, S.tipo)){
+      if(CON_CALENDARIO) await cargarOcupacion();
+      if(CON_CALENDARIO && !libre(S.fecha, S.hora, S.tipo)){
         S.hora=null; S.paso=1; S.avisoHora='Alguien acaba de pedir ese horario. Elegí otro y seguimos: tus datos quedan guardados.';
         S.enviando=false; render(); return;
       }
@@ -9143,9 +9512,10 @@ window.GTS = (function(){
       try{ var r=await buscarDJ(D.nombre); existe=!!(r&&r.existe); }catch(e){}
       var reserva = {
         nombre_artistico: D.nombre, email: D.email, whatsapp: D.wa, genero: '',
-        links: D.ig, tipo: S.tipo, fecha: S.fecha, horario: hhmm(S.hora),
+        links: D.ig, tipo: S.tipo, fecha: CON_CALENDARIO ? S.fecha : null, horario: CON_CALENDARIO ? hhmm(S.hora) : 'A coordinar',
         ya_registrado: S.grabo, mensaje: (S.tipo==='B2B' && D.b2b ? 'B2B con: '+D.b2b : ''),
-        es_comunidad: S.grabo && S.tipo!=='B2B', descuento: !!t.dto, precio_base: t.final,
+        duracion: FMT[S.tipo].min,
+        es_comunidad: S.grabo && S.tipo==='Common', descuento: !!t.dto, precio_base: t.final,
         senia: senia(), estado: 'Pendiente'
       };
       var res = await guardarReserva(reserva);
@@ -9166,7 +9536,7 @@ window.GTS = (function(){
       }
       if(errEl) errEl.innerHTML = em.indexOf('ASDL_LIMITE')>-1
         ? 'Ya recibimos varias solicitudes con este mail hoy. Si necesitás cambiar algo, <a href="'+$('gts-wa').href+'" target="_blank" rel="noopener" style="color:inherit">escribinos por WhatsApp</a>.'
-        : 'No pudimos enviar tu solicitud. Probá de nuevo o <a href="'+$('gts-wa').href+'" target="_blank" rel="noopener" style="color:inherit">escribinos por WhatsApp</a>.';
+        : 'No pudimos enviar tu solicitud. Probá de nuevo o <a href="'+'https://api.whatsapp.com/send?phone=541154705205&text='+encodeURIComponent('Hola, equipo del Archivo. Soy '+S.datos.nombre+' y quiero un '+FMT[S.tipo].n+(S.tipo==='B2B'&&S.datos.b2b?' con '+S.datos.b2b:'')+'.')+'" target="_blank" rel="noopener" style="color:inherit">escribinos por WhatsApp</a>.';
       if(btn){ btn.disabled=false; btn.innerHTML='Enviar solicitud <span class="arr">→</span>'; }
     }
     S.enviando=false;
@@ -9197,21 +9567,21 @@ window.GTS = (function(){
   // ── resumen lateral + barra móvil ──
   function resumen(){
     var set=function(id, v){ var el=$(id); if(!el) return; el.textContent = v || 'Sin elegir'; el.classList.toggle('empty', !v); };
-    var custom=S.tipo==='Custom';
+    var custom=S.tipo==='Custom', acoord=custom || !CON_CALENDARIO;
     set('gts-sum-tipo', S.tipo ? FMT[S.tipo].n : '');
-    set('gts-sum-fecha', custom ? 'A coordinar' : (S.fecha ? fechaLarga(S.fecha) : ''));
-    set('gts-sum-hora', custom ? 'A coordinar' : (S.hora!=null ? hhmm(S.hora)+' hs' : ''));
+    set('gts-sum-fecha', acoord ? 'A coordinar' : (S.fecha ? fechaLarga(S.fecha) : ''));
+    set('gts-sum-hora', acoord ? 'A coordinar' : (S.hora!=null ? hhmm(S.hora)+' hs' : ''));
     var t = S.tipo ? total() : null;
-    var tot=$('gts-sum-tot'); if(tot) tot.innerHTML = t ? ((custom?'<small style="font-size:12px;font-weight:400">desde </small>':'')+(t.dto?'<s style="font-size:13px;opacity:.45;font-weight:400">'+plata(t.base)+'</s> ':'')+plata(t.final)) : '—';
+    var tot=$('gts-sum-tot'); if(tot) tot.innerHTML = t ? ((custom?'<small style="font-size:12px;font-weight:400">desde </small>':'')+(t.dto?'<s style="font-size:13px;opacity:.45;font-weight:400">'+plata(t.base)+'</s> ':'')+plata(t.final)+(custom?'<small style="font-size:12px;font-weight:400"> por hora</small>':'')) : '—';
     var n=$('gts-sum-n'); if(n) n.textContent = '';
-    var foot=$('gts-sum-foot'); if(foot) foot.textContent = 'Seña de '+plata(senia())+' por Mercado Pago, recién cuando confirmamos tu fecha. Se descuenta del total.';
+    var foot=$('gts-sum-foot'); if(foot) foot.textContent = 'Seña de '+plata(senia())+' por Mercado Pago, recién cuando confirmamos tu fecha. Se descuenta del total.'+(custom?' Transporte incluido en CABA; fuera de CABA se cotiza aparte.':'');
     var bi=$('gts-bar-i'), bb=$('gts-bar-btn');
     if(bi){
-      if(!S.tocado) bi.innerHTML='<b>Desde '+plata(precio('Basico'))+'</b>Lun a dom · 11 a 19 hs';
-      else bi.innerHTML='<b>'+FMT[S.tipo].n+' · '+(custom?'desde ':'')+plata(t.final)+'</b>'+(custom?'A medida':(S.hora!=null?fechaCorta(S.fecha)+' · '+hhmm(S.hora)+' hs':'Falta elegir fecha'));
+      if(!S.tocado) bi.innerHTML='<b>Desde '+plata(precio('Common'))+'</b>Todos los días · 11 a 18 hs';
+      else bi.innerHTML='<b>'+FMT[S.tipo].n+' · '+(custom?'desde ':'')+plata(t.final)+(custom?' por hora':'')+'</b>'+(custom?'A medida':(S.hora!=null?fechaCorta(S.fecha)+' · '+hhmm(S.hora)+' hs':(CON_CALENDARIO?'Falta elegir fecha':'La fecha la coordinamos')));
     }
     if(bb) bb.innerHTML = (S.tocado ? 'Seguir' : 'Reservar')+' <span class="arr">→</span>';
-    var desde=$('gts-desde'); if(desde) desde.textContent=plata(precio('Basico'));
+    var desde=$('gts-desde'); if(desde) desde.textContent=plata(precio('Common'));
     var jp=$('gts-jam-precio'); if(jp) jp.textContent=plata(precio('Common'));
   }
 
@@ -9229,6 +9599,7 @@ window.GTS = (function(){
     return urls.filter(function(u,i){ return u && urls.indexOf(u)===i; });
   }
   function imgConRespaldo(img, urls, alFallar){
+    if(urls.length && asdlMini(urls[0])!==urls[0]) urls=[asdlMini(urls[0])].concat(urls);   // primero la versión liviana
     var k=0; img.onerror=function(){ k++; if(k<urls.length) img.src=urls[k]; else if(alFallar) alFallar(); };
     if(urls.length) img.src=urls[0]; else if(alFallar) alFallar();
   }
@@ -9285,7 +9656,7 @@ window.GTS = (function(){
     var uno = function(copia){
       return GALERIA.map(function(g,i){
         return '<button type="button" class="gts-exp-i" data-k="'+i+'"'+(copia?' aria-hidden="true" tabindex="-1"':' aria-label="Ver foto: '+esc(g.c)+'"')+'>'
-          + '<img loading="lazy" decoding="async" alt="'+(copia?'':'Sesión en el Archivo Secreto del Lab, San Telmo: '+esc(g.c))+'" src="'+esc(fotoGaleria(g.n))+'"></button>';
+          + '<img loading="lazy" decoding="async" alt="'+(copia?'':'Sesión en el Archivo Secreto del Lab: '+esc(g.c))+'" src="'+esc(fotoGaleria(g.n))+'"></button>';
       }).join('');
     };
     t.innerHTML = uno(false) + uno(true); // dos vueltas iguales para que el movimiento no tenga cortes
@@ -9315,7 +9686,7 @@ window.GTS = (function(){
   }
   function pintarFoto(){
     var g=GALERIA[lbK]; if(!g || !lb) return;
-    var img=lb.querySelector('img'); img.src=fotoGaleria(g.n); img.alt='Sesión en el Archivo Secreto del Lab, San Telmo: '+g.c;
+    var img=lb.querySelector('img'); img.src=fotoGaleria(g.n); img.alt='Sesión en el Archivo Secreto del Lab: '+g.c;
     lb.querySelector('figcaption span').textContent=g.c;
     lb.querySelector('figcaption em').textContent=(lbK+1)+' / '+GALERIA.length;
   }
@@ -9461,7 +9832,7 @@ window.GTS = (function(){
     // Links directos desde Instagram: ?set=common | basico | b2b | custom
     try{
       var q=new URLSearchParams(location.search).get('set');
-      var mapa={basico:'Basico', common:'Common', b2b:'B2B', custom:'Custom'};
+      var mapa={basico:'Common', common:'Common', b2b:'B2B', custom:'Custom'};
       if(q && mapa[q.toLowerCase()] && !S._deep){ S._deep=true; elegirTipo(mapa[q.toLowerCase()], true); }
     }catch(e){}
   }
@@ -9489,7 +9860,7 @@ async function renderAdminEmbudo(c){
   try{ var r4=await sb.from('reservas').select('email').limit(5000); res=(r4&&r4.data)||[]; }catch(e){}
 
   // Embudo: sesiones únicas por paso
-  var pasos=[['vio_reserva','Vio la reserva'],['eligio_sesion','Eligió sesión'],['eligio_fecha','Eligió fecha y hora'],['envio','Envió la solicitud']];
+  var pasos=[['vio_reserva','Vio la reserva'],['eligio_sesion','Eligió sesión'],['eligio_fecha','Empezó la reserva'],['envio','Envió la solicitud']];
   var cnt={}; pasos.forEach(function(p){ var s={}; ev.forEach(function(e){ if(e.evento===p[0]) s[e.sesion]=1; }); cnt[p[0]]=Object.keys(s).length; });
   var base=cnt.vio_reserva||0;
   var barras=pasos.map(function(p){
