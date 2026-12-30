@@ -103,7 +103,7 @@ const data=await p.evaluate(()=>{const up=x=>x.toUpperCase();const pub=new Set()
  const plantilla=/^(participante de|archivo p[uú]blico en directo|sin bio)/i;
  const pil=DJS.filter(d=>!/ B2B /i.test(d.artist)&&d.bio&&d.bio.length>=150&&!plantilla.test(d.bio)).map(d=>{const sets=_setsDeArtista(d.artist,d.alias).filter(s=>s.estado==='Publicado'&&s.url_yt);
   if(!sets.length) return null;
-  return {alias:d.alias,artist:d.artist,genre:d.genre,bio:d.bio,links:d.links,foto:imgURL('img/perfiles',getPerfilFilename(d.artist)),sets:sets.map((s,i)=>{const con=_b2bPartes(s.artista).filter(q=>_nomNorm(q)!==_nomNorm(d.artist)&&_nomNorm(q)!==_nomNorm(d.alias||''));return {id:s.id,yt:s.url_yt,fecha:s.fecha,cover:imgURL('img/covers',getCoverFilename(s.artista,smCoverChronoNum(s.artista,s.id))),cat:s.categoria,con:con.length&&_esB2B(s.artista)?con.join(' y '):'',duo:_etiquetaDuo(s,d.artist,d.alias),conL:con,txt:_esB2B(s.artista)?String((DJS.find(x=>_nomNorm(x.artist)===_nomNorm(NAME_ALIAS[s.artista.toUpperCase()]||s.artista))||{}).bio||'').split(/<br><br>/)[0].replace(/<[^>]+>/g,' '):''}})}});
+  return {alias:d.alias,artist:d.artist,genre:d.genre,bio:d.bio,links:d.links,foto:imgURL('img/perfiles',getPerfilFilename(d.artist)),sets:sets.map((s,i)=>{const con=_b2bPartes(s.artista).filter(q=>_nomNorm(q)!==_nomNorm(d.artist)&&_nomNorm(q)!==_nomNorm(d.alias||'')).map(q=>{const x=_djPorNombre(q);return x?x.artist.toUpperCase():q});return {id:s.id,yt:s.url_yt,fecha:s.fecha,cover:imgURL('img/covers',getCoverFilename(s.artista,smCoverChronoNum(s.artista,s.id))),cat:s.categoria,con:con.length&&_esB2B(s.artista)?con.join(' y '):'',duo:_etiquetaDuo(s,d.artist,d.alias),conL:con,txt:_esB2B(s.artista)?String((DJS.find(x=>_nomNorm(x.artist)===_nomNorm(NAME_ALIAS[s.artista.toUpperCase()]||s.artista))||{}).bio||'').split(/<br><br>/)[0].replace(/<[^>]+>/g,' '):''}})}});
  const ok=new Set(pil.filter(Boolean).map(d=>d.artist));return {duos:[...new Set([...DJS.map(d=>d.artist),...SM.filter(s=>s.estado==='Publicado').map(s=>s.artista)].filter(n=>/ B2B /i.test(n)&&!(NAME_ALIAS[n.toUpperCase()]&&!/ B2B /i.test(NAME_ALIAS[n.toUpperCase()]))))].map(n=>({n,p:_b2bPartes(n)})),pil:pil.filter(Boolean),todos,alias:NAME_ALIAS,fuera:DJS.filter(d=>!ok.has(d.artist)).map(d=>d.artist)}});
 const enPiloto=new Set(data.pil.map(d=>d.artist.toUpperCase())),pages=[],usados={},mapa={},avisos=[];
 const norm=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/[^A-Z0-9 ]/g,'').replace(/\s+/g,' ').trim();
@@ -112,6 +112,8 @@ for(const d of data.pil){let g=slug(d.artist),k=g,i=2;while(usados[k]){k=g+'-'+i
 for(const [a,b] of Object.entries(data.alias)){if(mapa[norm(b)])mapa[norm(a)]=mapa[norm(b)]}
 // Direcciones de los B2B: llevan a la ficha de quien abre el dúo
 const duos={};data.duos.forEach(d=>{const k=d.p.map(x=>mapa[norm(x)]).find(Boolean);if(k){duos[slug(d.n)]=k;mapa[norm(d.n)]=k}});
+// Nombres anteriores o cortos (Deliyus, Matt, Marcos): llevan a la ficha actual
+data.pil.forEach(d=>{const a=slug(d.alias||'');if(a&&a!==d.slug&&!usados[a]&&!duos[a])duos[a]=d.slug});
 fs.rmSync(OUT,{recursive:true,force:true});
 for(const d of data.pil){
  const f=conImagen(d.foto);if(!f)avisos.push('sin foto: '+d.artist);d.foto=f;
