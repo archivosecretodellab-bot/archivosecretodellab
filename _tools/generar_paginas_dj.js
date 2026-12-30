@@ -93,7 +93,7 @@ const data=await p.evaluate(()=>{const up=x=>x.toUpperCase();const pub=new Set()
  const plantilla=/^(participante de|archivo p[uú]blico en directo|sin bio)/i;
  const pil=DJS.filter(d=>d.bio&&d.bio.length>=150&&!plantilla.test(d.bio)).map(d=>{const sets=_setsDeArtista(d.artist,d.alias).filter(s=>s.estado==='Publicado'&&s.url_yt);
   if(!sets.length) return null;
-  return {alias:d.alias,artist:d.artist,genre:d.genre,bio:d.bio,links:d.links,foto:imgURL('img/perfiles',getPerfilFilename(d.artist)),sets:sets.map((s,i)=>{const con=_b2bPartes(s.artista).filter(q=>_nomNorm(q)!==_nomNorm(d.artist));return {id:s.id,yt:s.url_yt,fecha:s.fecha,cover:imgURL('img/covers',getCoverFilename(s.artista,smCoverChronoNum(s.artista,s.id))),cat:s.categoria,con:con.length&&_esB2B(s.artista)?con.join(' y '):'',duo:_etiquetaDuo(s,d.artist,d.alias)}})}});
+  return {alias:d.alias,artist:d.artist,genre:d.genre,bio:d.bio,links:d.links,foto:imgURL('img/perfiles',getPerfilFilename(d.artist)),sets:sets.map((s,i)=>{const con=_b2bPartes(s.artista).filter(q=>_nomNorm(q)!==_nomNorm(d.artist)&&_nomNorm(q)!==_nomNorm(d.alias||''));return {id:s.id,yt:s.url_yt,fecha:s.fecha,cover:imgURL('img/covers',getCoverFilename(s.artista,smCoverChronoNum(s.artista,s.id))),cat:s.categoria,con:con.length&&_esB2B(s.artista)?con.join(' y '):'',duo:_etiquetaDuo(s,d.artist,d.alias)}})}});
  const ok=new Set(pil.filter(Boolean).map(d=>d.artist));return {pil:pil.filter(Boolean),todos,alias:NAME_ALIAS,fuera:DJS.filter(d=>!ok.has(d.artist)).map(d=>d.artist)}});
 const enPiloto=new Set(data.pil.map(d=>d.artist.toUpperCase())),pages=[],usados={},mapa={},avisos=[];
 const norm=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/[^A-Z0-9 ]/g,'').replace(/\s+/g,' ').trim();
