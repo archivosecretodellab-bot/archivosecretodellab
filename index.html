@@ -3485,6 +3485,8 @@ function _aplicarSheet(text){
     if(C.nombre<0 || C.estado<0){ console.warn('[ASDL] Sheet de sets: columnas no reconocidas'); return; }
     var idx={}, porYt={}, max=0;
     SM.forEach(function(s,i){ idx[s.id]=i; var y=_shYt(s.url_yt); if(y) porYt[y]=s.id; var n=parseInt(String(s.id).replace(/\D/g,''),10); if(n>max) max=n; });
+    // Los números ya escritos en el Sheet (también los EN EDICIÓN) quedan reservados: un set sin número nunca los pisa
+    if(C.asdl>=0) lines.slice(1).forEach(function(l){ var m=/^\s*(?:ASDL)?\s*(\d+)\s*$/i.exec(String(splitCSVRow(l, ',')[C.asdl]||'').replace(/^"|"$/g,'')); if(m && +m[1]>max) max=+m[1]; });
     var nuevos=0, cambios=0, edicion=[];
     for(var i=1;i<lines.length;i++){
       var p=splitCSVRow(lines[i], ',').map(function(x){ return String(x||'').replace(/^"|"$/g,'').trim(); });
