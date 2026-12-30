@@ -1706,6 +1706,7 @@ a.nt,a.snt,a.logo,a.cta{text-decoration:none}a.logo{color:inherit}
 .ficha-row{grid-template-columns:auto minmax(0,1fr);gap:14px}
 .ficha-row .k{width:8ch;font-size:12px;letter-spacing:0;text-transform:none;text-align:left;color:rgba(255,255,255,.76)}
 .ficha-row .v{font-size:clamp(12px,2.8cqw,14px);line-height:1.35;letter-spacing:0}
+.ficha-row .v-gen{white-space:nowrap;overflow:hidden}
 .ficha-actions{justify-content:flex-start;margin-top:0}
 .ficha-btn-archive{font-size:12px;letter-spacing:.06em;text-transform:none;padding:clamp(7px,2cqw,11px) 18px;background:var(--b)}
 /* ── DJ JAM: una línea por jornada ── */
@@ -1768,9 +1769,9 @@ a.nt,a.snt,a.logo,a.cta{text-decoration:none}a.logo{color:inherit}
 
   <nav id="nav" aria-label="Principal">
     <a class="nt on" data-pg="home" href="/" onclick="return navIr(event,'home')" aria-current="page">Inicio</a>
-    <a class="nt" data-pg="djsets" href="/?ir=djsets" onclick="return navIr(event,'djsets')">DJ Sets</a>
-    <a class="nt" data-pg="agenda" href="/?ir=agenda" onclick="return navIr(event,'agenda')">Grabá tu set</a>
-    <a class="nt" data-pg="renta" href="/?ir=renta" onclick="return navIr(event,'renta')">Alquiler<span class="nt-largo">&nbsp;de equipos</span></a>
+    <a class="nt" data-pg="djsets" href="/djsets" onclick="return navIr(event,'djsets')">DJ Sets</a>
+    <a class="nt" data-pg="agenda" href="/grabatuset" onclick="return navIr(event,'agenda')">Grabá tu set</a>
+    <a class="nt" data-pg="renta" href="/alquilerdeequipos" onclick="return navIr(event,'renta')">Alquiler<span class="nt-largo">&nbsp;de equipos</span></a>
   </nav>
 
   <div id="content">
@@ -1787,7 +1788,7 @@ a.nt,a.snt,a.logo,a.cta{text-decoration:none}a.logo{color:inherit}
           <span class="h-w">Sets</span>
         </div>
         <div class="h-d">Hogar de DJs emergentes y consolidados<br>Sin géneros, sin límites</div>
-        <div class="cta-par"><a class="cta" href="/?ir=agenda" onclick="return navIr(event,'agenda')">→ Grabá tu set</a><button type="button" class="cta cta-2" onclick="entrarArchivo()">Entrá al Archivo</button></div>
+        <div class="cta-par"><a class="cta" href="/grabatuset" onclick="return navIr(event,'agenda')">→ Grabá tu set</a><button type="button" class="cta cta-2" onclick="entrarArchivo()">Entrá al Archivo</button></div>
       </div>
     </div>
 
@@ -1983,12 +1984,12 @@ a.nt,a.snt,a.logo,a.cta{text-decoration:none}a.logo{color:inherit}
     <div id="pg-djsets" class="pg">
       <!-- Sub-nav -->
       <div class="subnav">
-        <a class="snt on" data-sub="djs" href="/?ir=djsets" onclick="return navIr(event,'djsets','djs')" aria-current="page">Todos los Sets</a>
-        <a class="snt" data-sub="jams" href="/?ir=djsets&amp;sub=jams" onclick="return navIr(event,'djsets','jams')">DJ JAM</a>
-        <a class="snt" data-sub="common" href="/?ir=djsets&amp;sub=common" onclick="return navIr(event,'djsets','common')">Common Livesets</a>
-        <a class="snt" data-sub="custom" href="/?ir=djsets&amp;sub=custom" onclick="return navIr(event,'djsets','custom')">Custom Livesets</a>
-        <a class="snt" data-sub="public" href="/?ir=djsets&amp;sub=public" onclick="return navIr(event,'djsets','public')">Archivo Público</a>
-        <a class="snt" href="/dj/" style="text-decoration:none">Descubrí quiénes han sido parte →</a>
+        <a class="snt on" data-sub="djs" href="/djsets" onclick="return navIr(event,'djsets','djs')" aria-current="page">Todos los Sets</a>
+        <a class="snt" data-sub="jams" href="/djsets?sub=jams" onclick="return navIr(event,'djsets','jams')">DJ JAM</a>
+        <a class="snt" data-sub="common" href="/djsets?sub=common" onclick="return navIr(event,'djsets','common')">Common Livesets</a>
+        <a class="snt" data-sub="custom" href="/djsets?sub=custom" onclick="return navIr(event,'djsets','custom')">Custom Livesets</a>
+        <a class="snt" data-sub="public" href="/djsets?sub=public" onclick="return navIr(event,'djsets','public')">Archivo Público</a>
+        <a class="snt" href="/djsdelarchivo" style="text-decoration:none">Descubrí quiénes han sido parte →</a>
 
       </div>
 
@@ -2964,6 +2965,7 @@ document.addEventListener('error', function(e){
 var PERFILES_MAP = {
   'GONZA ACUÑA': 'GONZA ACUNA',
   'MATT': 'MATT SELVA',
+  'MARCOS': 'MARCOS REICHEL',
   'NĂN CAPTØR': 'NAN CAPTOR',
   'NAN CAPTOR': 'NAN CAPTOR',
   'MADEMOISELLE CHÉRIE': 'MADEMOISELLE CHERRIE',
@@ -3798,7 +3800,7 @@ const DJS = [
  {i:'085',artist:'Tusimonium',alias:'Tusimonium',genre:'Acid · Techno · Hard Techno · Hard Bounce',exp:'',bio:'Ya es parte de la familia del Archivo: lo conocimos en el primer Archivo Público y nunca se fue. Su mezcla es ecléctica, entre el acid, el techno y el hard techno, con salidas al hard bounce y un toque latino twink fairy. Revive clásicos desde una lectura propia y conecta en serio con la pista: si Tusi está en la cabina, el clima se pone bueno.',type:'Common Liveset',session:'Solo',links:'@tusimonium',reg:'Dic 2025'},
  {i:'087',artist:'Teknils',alias:'Teknills',genre:'House · Techno · Trance · Drum & Bass · Disco · Hip Hop',exp:'',bio:'Entiende la música como una herramienta de transformación y una narrativa de "preguntas y respuestas". Su identidad es multigénero, sensible y trascendente: usa el groove y la melodía para contar historias. Sus sets invitan a inspirarse y a encontrar en el baile un espacio para reinventarse.',type:'Common Liveset',session:'Solo',links:'@teknils_',reg:'Dic 2025'},
  {i:'089',artist:'Kaif',alias:'Kaif',genre:'UK Garage',exp:'',bio:'Vino a grabar con un enfoque distinto, explorando el UK garage. Transiciones sólidas, trucos bien aplicados y una narrativa consistente que nos llevó de la mano al disfrute.',type:'Common Liveset',session:'Solo',links:'@kaif_trax',reg:'Dic 2025'},
- {i:'090',artist:'Nmin',alias:'Nmin',genre:'Drum & Bass · Liquid · Deep House · Intelligent · Soulful',exp:'',bio:'DJ de drum and bass radicado en Argentina. Desembarcó en el género después de explorar distintos estilos con la guitarra, y en el DnB encontró una forma de expresión completamente distinta. Se mueve por todo el espectro, con foco en el liquid, el deep, el intelligent y el soulful: baterías rápidas y complejas con melodías armónicas y calmas, en sets que evolucionan de forma progresiva.',type:'Common Liveset',session:'Solo',links:'@nmin.dnb',reg:'Dic 2025'},
+ {i:'090',artist:'Nmin',alias:'Nmin',genre:'Drum & Bass · Liquid · Deep House · Intelligent · Soulful',exp:'',bio:'DJ de drum and bass radicado en Argentina. Desembarcó en el género después de explorar distintos estilos con la guitarra, y en el DnB encontró una forma de expresión completamente distinta. Se mueve por todo el espectro, con foco en el liquid, el deep, el intelligent y el soulful: baterías rápidas y complejas con melodías armónicas y calmas, en sets que evolucionan de forma progresiva.',type:'Common Liveset',session:'Solo',links:'@nmindnb',reg:'Dic 2025'},
  {i:'091',artist:'N1nk09',alias:'Nink09',genre:'Techno · Acid · Industrial · Tribal Techno · Trance · Funk Brasileño',exp:'',bio:'DJ brasileña con una identidad techno donde lo oscuro y lo hipnótico son la base para construir movimiento. En sus sets conviven el techno, el acid y el industrial con exploraciones tribales y guiños al trance y al funk brasileño.',type:'Common Liveset',session:'Solo',links:'@n1nk09',reg:'Dic 2025'},
  {i:'093',artist:'Trømix',alias:'Tromix',genre:'Hard Techno · Industrial',exp:'',bio:'Su inspiración viene del costado más crudo del hard: agresividad dentro de estructuras directas, donde nunca faltan los golpes fuertes. Juega con la velocidad sin olvidar la energía que quiere transmitir. Forma parte de la comunidad TEKGEN y llegó al Archivo de la mano de Rawdon, su profe.',type:'Common Liveset',session:'Solo',links:'@tromix.music',reg:'Dic 2025'},
  {i:'094',artist:'Mark Straits',alias:'Mark Straits',genre:'Deep House · Melodic Techno · Hard Groove · Trance',exp:'',bio:'Sets pensados cien por ciento para la pista. Cruza house profundo, techno melódico, trance y hard groove bien dosificado, con referencias claras a los 80 y 90 pero sin nostalgia forzada. Su energía crece sin apuro en recorridos continuos y cómodos, de esos que se sienten más en el cuerpo que en la cabeza.',type:'Common Liveset',session:'Solo',links:'@djmarkstraits',reg:'Dic 2025'},
@@ -3879,18 +3881,18 @@ const DJS = [
  {i:'199',artist:'ANA BRUSSO',alias:'ANA BRUSSO',genre:'Hardcore · Rawstyle · Industrial',exp:'',bio:'Juega en las ligas de la velocidad y la distorsión sin pedir disculpas: bpms altos y pegada seca, entre hardcore, rawstyle e industrial directo a la mandíbula. Lejos de ser ruido sin rumbo, arma un relato con sentido, con quiebres y armonías que le dan dramatismo a cada drop. Busca esa comunión donde la pista se prende fuego y conecta con su misma locura.',type:'',session:'Solo',links:'@sritabrusso.dj',reg:'Oct 2026'},
  {i:'200',artist:'BLXNDINESE',alias:'BLXNDINESE',genre:'Dubstep · Riddim',exp:'',bio:'Para Blxndinese, la cabina es una extensión de todo su mundo artístico: el escenario, la danza, la performance, el tatuaje, el diseño y las letras. Toda esa carga decanta en los decks como necesidad de conectar y sacudir el presente. Bajos densos, atmósferas dramáticas y la pegada cruda del dubstep y el riddim, cruzados sin prejuicios con himnos de rock, pop, trap y rap.',type:'',session:'Solo',links:'@blxndinese',reg:'Oct 2026'},
  {i:'201',artist:'DJ AZ',alias:'DJ AZ',genre:'Dubstep · EDM · Bass Music',exp:'',bio:'Llega desde San Nicolás de los Arroyos y de una familia de músicos y cantantes: la música es su cable a tierra desde chico. También produce, con lanzamientos en sellos como Thunder Records, Progressive Music y Bass Bangers. En la cabina choca el dubstep con el EDM, le suma el golpe del bass music y guarda siempre un clásico que nadie ve venir. Mucha nostalgia y los hitazos de siempre.',type:'Common Liveset',session:'Solo',links:'@djaz.ok',reg:'Nov 2026'},
- {i:'202',artist:'KITZAKI',alias:'KITZAKI',genre:'Experimental',exp:'',bio:'Vino desde Perú y puso al estudio a bailar desde el primer minuto. Le gustan los BPM altos, la experimentación y no repetir la fórmula: texturas oscuras y envolventes que, de golpe, se cruzan con vocales, edits y referencias inesperadas. Una mezcla filosa, versátil y juguetona, que te hace sonreír mientras intentás adivinar qué va a sonar después.',type:'Common Liveset',session:'Solo',links:'@kitzaki_',reg:'Dic 2026'},
+ {i:'202',artist:'KITZAKI',alias:'KITZAKI',genre:'Bounce Techno',exp:'',bio:'Vino desde Perú y puso al estudio a bailar desde el primer minuto. Le gustan los BPM altos, la experimentación y no repetir la fórmula: texturas oscuras y envolventes que, de golpe, se cruzan con vocales, edits y referencias inesperadas. Una mezcla filosa, versátil y juguetona, que te hace sonreír mientras intentás adivinar qué va a sonar después.',type:'Common Liveset',session:'Solo',links:'@kitzaki_',reg:'Dic 2026'},
  {i:'203',artist:'CORZY',alias:'CORZY',genre:'Bounce Techno · Hard Trance · Hard Groove',exp:'',bio:'En la semana es licenciado en Administración y analista de impuestos; cuando corta con la oficina, suelta con música lo que no dice con palabras. Lo suyo es el bounce techno oscuro, picante y de mala onda, cruzado con hard trance, hardgroove y hard techno. El giro está en las vocales: un contraste bien clubby para tanta energía.',type:'DJ JAM',session:'Solo',links:'@_corzy',reg:'Dic 2026'},
  {i:'204',artist:'NACK',alias:'NACK',genre:'Hard Bounce',exp:'',bio:'Hace dos años saltaba en la pista y hoy maneja el volumen desde la cabina. Se formó en Tekgen, y es DJ, productor y residente de Kickzone. Escuchó de todo desde chico y se le nota al mezclar: hard bounce saltón, pegajoso y sin prejuicios, con Creeds, Serafina, Sopik y Mandragora entre sus referentes. ¿Su plan? Adrenalina, reírse y bailar sin darle demasiadas vueltas a nada.',type:'DJ JAM',session:'Solo',links:'@nack.wav',reg:'Dic 2026'},
  {i:'205',artist:'BRUZCO',alias:'BRUZCO',genre:'Industrial · Hard Techno',exp:'',bio:'Ligado a la música desde los nueve años, encontró en la producción electrónica y en la mezcla un canal de liberación: ese instante donde solo mandan las frecuencias y las vibraciones. Cruza misticismos de distintas religiones con hardkicks, un puente directo entre lo esotérico y el industrial hard techno. Le tocó cerrar la primera DJ JAM de Kickzone y sacudió el estudio de punta a punta.',type:'DJ JAM',session:'Solo',links:'@bruzcokz',reg:'Dic 2026'},
  {i:'206',artist:'GONZA ACUÑA',alias:'GONZA ACUÑA',genre:'House',exp:'',bio:'Baterista desde chico, nunca había pensado en ser DJ hasta que un amigo lo llevó a un club, cerca de los 20. Primero alquiló la cabina para practicar; meses después volvió para dejar su set. La batería sigue ahí: house groovero, percusivo y orgánico, sobrio pero bien pistero. No necesita pose de showman, y cada tanto suelta un edit de un clásico que nada tiene que ver con el house y te saca una sonrisa.',type:'Common Liveset',session:'Solo',links:'@gonzaacuna_',reg:'Dic 2026'},
  {i:'207',artist:'JULIEN',alias:'JULIEN',genre:'House',exp:'',bio:'Amante del house y con alma de clubber, quiere devolverle a la pista tantos años de escucha, ahora desde las bandejas. Lo mueven el sonido de los 90 y lo analógico: esa sensación de rave donde todos bailaban sin conocerse y sin celulares cortando el viaje, traída al presente con tracks actuales.',type:'DJ JAM',session:'Solo',links:'',reg:'Dic 2026'},
  {i:'208',artist:'MATT SELVA',alias:'MATT',genre:'Deep House · Minimal · Deep Tech',exp:'',bio:'DJ, selector y fundador de House Music Sessions, el ciclo que desde hace cinco años junta gente alrededor del house en Rabieta, en el Hipódromo de Palermo. Se mueve entre deep house, minimal y deep tech, con groove constante y mezclas largas. Carlos Alfonsín, Jorge Savoretti y el minimal rumano son su brújula, y los sets extensos, su forma de subir la energía en el momento justo.',type:'DJ JAM',session:'Solo',links:'@housemusicsessions',reg:'Dic 2026'},
- {i:'209',artist:'MARCOS',alias:'MARCOS',genre:'Tech House · Melodic House',exp:'',bio:'Llegó por recomendación de un colega, con menos de un año en la mezcla y muchas ganas de sumar horas. Se mueve entre el tech house y el house melódico, con una línea potente y de mucha presencia. Lo que busca es conectar con el ritmo sin dejar afuera la emoción: que en la pista también haya lugar para sentir.',type:'DJ JAM',session:'Solo',links:'',reg:'Dic 2026'},
+ {i:'209',artist:'MARCOS REICHEL',alias:'MARCOS',genre:'Tech House · Melodic House',exp:'',bio:'Llegó por recomendación de un colega, con menos de un año en la mezcla y muchas ganas de sumar horas. Se mueve entre el tech house y el house melódico, con una línea potente y de mucha presencia. Lo que busca es conectar con el ritmo sin dejar afuera la emoción: que en la pista también haya lugar para sentir.',type:'DJ JAM',session:'Solo',links:'@marcosreiichel',reg:'Dic 2026'},
  {i:'210',artist:'FABRI PODESTA',alias:'FABRI PODESTA',genre:'Open Format · Breakbeat',exp:'',bio:'Más de cinco años de cabina y ninguna intención de quedarse en un solo estilo. Su open format conecta géneros distintos con capas de sonidos y efectos que llevan la pista bien arriba. Al Archivo vino con sintetizadores y otros instrumentos además de las bandejas, y armó el sonido en vivo, con mucho breakbeat en el medio.',type:'DJ JAM',session:'Solo',links:'',reg:'Dic 2026'},
  {i:'211',artist:'SKULLTWINS',alias:'SKULLTWINS',genre:'Neurofunk · Drum & Bass',exp:'',bio:'Alejandro Aguas y Juan Carlos López forman este proyecto entre Argentina y Venezuela, parte de la familia Killerdrumz, con una meta clara: lo más pesado del neurofunk. En la cabina funcionan como una sola mezcla continua, oscura, densa y de corte quirúrgico, entre ritmos rotos y pasajes industriales. Crudo, técnico y bien metido en el under de la región.',type:'DJ JAM',session:'Solo',links:'@nmindnb · @lowz0r',reg:'Dic 2026'},
  {i:'212',artist:'JULIEN B2B MATT',alias:'JULIEN B2B MATT',genre:'House · Deep House · Minimal',exp:'',bio:'Dos amores por el house en una misma cabina. Julien trae la rave de los 90, lo analógico y años de pista; Matt Selva, el deep house, el minimal y esas mezclas largas que suben la energía sin apuro.',type:'DJ JAM',session:'B2B',links:'@housemusicsessions',reg:'Dic 2026'},
- {i:'213',artist:'PACHO B2B MARCOS',alias:'PACHO B2B MARCOS',genre:'Tech House · Melodic House',exp:'',bio:'Un cruce entre dos momentos distintos: Pacho en su segunda vuelta por el estudio y Marcos en su estreno. El groove de tech house más clásico y suelto de uno se mezcla con la línea melódica, potente y con presencia del otro.',type:'DJ JAM',session:'B2B',links:'@martinf_c',reg:'Dic 2026'},
+ {i:'213',artist:'PACHO B2B MARCOS',alias:'PACHO B2B MARCOS',genre:'Tech House · Melodic House',exp:'',bio:'Un cruce entre dos momentos distintos: Pacho en su segunda vuelta por el estudio y Marcos en su estreno. El groove de tech house más clásico y suelto de uno se mezcla con la línea melódica, potente y con presencia del otro.',type:'DJ JAM',session:'B2B',links:'@martinf_c · @marcosreiichel',reg:'Dic 2026'},
  {i:'214',artist:'HARDFEMUR B2B TROMIX',alias:'HARDFEMUR B2B TROMIX',genre:'Hard Techno · Industrial · Psy',exp:'',bio:'Ya habían grabado por separado y se juntaron por primera vez para estrenar los CDJ en la última DJ JAM del año, con una intro armada solo para este cruce. La presión y los grooves densos de Hardfemur se encuentran con los golpes secos y el movimiento constante de Tromix: hard techno pesado, mucho industrial y pasajes de psy que le cambian el rumbo al set.',type:'DJ JAM',session:'B2B',links:'@hardfemur · @tromix.music',reg:'Dic 2026'},
  {i:'215',artist:'AGUS OLIVO B2B FABRI PODESTA',alias:'AGUS OLIVO B2B FABRI PODESTA',genre:'Breakbeat · Hard Groove · Open Format',exp:'',bio:'El único set custom de la jornada: además de las bandejas, Fabri sumó sintetizadores y otros instrumentos para armar el sonido en vivo, con mucho breakbeat en el medio. El recorrido sin etiquetas de Agus y el open format de Fabri cerraron juntos la última fecha del año, con el set 220 del Archivo.',type:'DJ JAM',session:'B2B',links:'@agus.olivo_',reg:'Dic 2026'},
  {i:'021',artist:'RISCO B2B MATI PINO',alias:'RISCO B2B MATI PINO',genre:'House · UK Garage · Minimal · Tech House',exp:'—',bio:'Juntos construyeron un set dinámico, donde cada transición fue parte de una conversación fluida entre dos identidades que se potencian.<br><br>Risco viene del house clásico y sus ramificaciones: UK garage, deep oscuro, percusiones secas y texturas envolventes. Más allá de lo musical, defiende una escena sin etiquetas ni filtros, que también impulsa desde su proyecto TRECEDOCE.<br><br>Mati Pino trabaja sus sets como una narrativa en movimiento: navega entre el minimal, el house y el tech house, con influencias de los 80s, 90s y 2000s, buscando equilibrio entre lo que le conecta y lo que pide el entorno.',type:'DJ JAM',session:'B2B',links:'',reg:''},
@@ -4227,9 +4229,19 @@ window.addEventListener('pageshow', function(){ try{
   sessionStorage.removeItem('asdl_vuelta');
   setTimeout(function(){ var c=document.getElementById('content'); if(c) c.scrollTop=v.y||0; }, 900);
 }catch(err){} });
-// Entradas desde las páginas de DJ: ?ir=djsets|agenda|renta y ?dj=NOMBRE
+// ═══ Direcciones propias: /djsets, /grabatuset y /alquilerdeequipos ═══
+// Las páginas djsets.html, grabatuset.html y alquilerdeequipos.html son copias de este archivo que arma _tools/rutas.js.
+function _rutas(){ return {djsets:'/djsets', agenda:'/grabatuset', renta:'/alquilerdeequipos'}; }
+function _rutaDe(pg, sub){ return pg==='home' ? '/' : (_rutas()[pg]||'/?ir='+pg)+(sub && sub!=='djs' ? '?sub='+sub : ''); }
+function _rutaPg(){
+  var ir=new URLSearchParams(location.search).get('ir'); if(ir) return ir;
+  var c=location.pathname.toLowerCase().replace(/\.html$/,'').replace(/\/+$/,''), R=_rutas();
+  return Object.keys(R).filter(function(k){ return R[k]===c; })[0]||'';
+}
+// Entradas desde las páginas de DJ o un enlace directo, y ?dj=NOMBRE
 document.addEventListener('DOMContentLoaded', function(){ try{
-  var q=new URLSearchParams(location.search), ir=q.get('ir'), dj=q.get('dj');
+  var q=new URLSearchParams(location.search), ir=_rutaPg(), dj=q.get('dj');
+  if(q.get('panel')) setTimeout(showLogin, 500);
   if(dj){ setTimeout(function(){ navTo('djsets', document.querySelector('.nt[data-pg="djsets"]')); openFicha('N:'+dj); }, 400); }
   else if(ir==='djsets'||ir==='agenda'||ir==='renta'||ir==='archivo'){ setTimeout(function(){
     var sb0=document.querySelector('.snt[data-sub="'+(q.get('sub')||'djs')+'"]');
@@ -4286,7 +4298,7 @@ function renderFooters(){
     + '<nav aria-label="Archivo"><h4>Archivo</h4><ul>'
     +   '<li><button type="button" onclick="asdlFootGo(\'home\')">Inicio</button></li>'
     +   '<li><button type="button" onclick="asdlFootGo(\'djsets\')">DJ Sets</button></li>'
-    +   '<li><a href="/dj/">DJs del Archivo</a></li>'
+    +   '<li><a href="/djsdelarchivo">DJs del Archivo</a></li>'
     +   '<li><button type="button" onclick="asdlFootGo(\'renta\')">Alquiler de equipos</button></li>'
     +   '<li><button type="button" onclick="asdlPrivacidad()">Política de privacidad</button></li></ul></nav>'
     + '<nav aria-label="Grabá"><h4>Grabá</h4><ul>'
@@ -4340,7 +4352,7 @@ function _navAnotar(pg, sub){
   var h=history.state||{};
   if(h.pg===pg && (h.sub||'')===sub && !h.ov) return;
   _navGuardarLugar();
-  var u = pg==='home' ? '/' : '/?ir='+pg+(sub && sub!=='djs' ? '&sub='+sub : '');
+  var u = _rutaDe(pg, sub);
   try{ history.pushState({pg:pg,sub:sub},'',u); }catch(err){}
 }
 // Clic en un enlace del menú: navega sin recargar. Con Ctrl, Cmd o Shift se abre en otra pestaña, como cualquier enlace.
@@ -4356,10 +4368,12 @@ function _navMarcar(){
 }
 function _navCapa(){ return fichaIsOpen() || !!document.getElementById('encuentro'); }
 (function(){
-  var q=new URLSearchParams(location.search), pg=q.get('ir')||(q.get('dj')?'djsets':q.get('jornada')?'agenda':'home');
+  var q=new URLSearchParams(location.search), pg=_rutaPg()||(q.get('dj')?'djsets':q.get('jornada')?'agenda':'home'), url='';
+  // Los enlaces viejos (?ir=…) siguen andando y pasan a la dirección nueva
+  if(_rutas()[q.get('ir')]){ var qs=new URLSearchParams(q); qs.delete('ir'); url=_rutas()[pg]+(qs.toString()?'?'+qs:'')+location.hash; }
   if(['home','djsets','agenda','renta','archivo'].indexOf(pg)<0) pg='home';
   var h=history.state;
-  try{ history.replaceState({pg:pg,sub:pg==='djsets'?(q.get('sub')||'djs'):'',y:(h&&h.pg===pg&&h.y)||0},''); }catch(err){}
+  try{ history.replaceState({pg:pg,sub:pg==='djsets'?(q.get('sub')||'djs'):'',y:(h&&h.pg===pg&&h.y)||0},'',url||location.href); }catch(err){}
 })();
 // La ficha y el encuentro B2B se abren encima de la página: Atrás los cierra.
 document.addEventListener('DOMContentLoaded', function(){
@@ -7122,7 +7136,7 @@ function _setsDeArtista(nombre, alias){
   }).sort(function(p,q){ return p.fecha < q.fecha ? -1 : p.fecha > q.fecha ? 1 : 0; });
 }
 
-function smBuildCard(s, delay){
+function smBuildCard(s, delay, enJam){
   var _displayName = smGetName(s.id, s.artista);
   var isPend   = s.estado === 'Pendiente';
 
@@ -7236,7 +7250,7 @@ function smBuildCard(s, delay){
 
   var body = document.createElement('div');
   body.className = 'gc-set-body';
-  body.innerHTML = '<div class="gc-set-tipo">' + (s.categoria||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;') + '</div>'
+  body.innerHTML = (enJam ? '' : '<div class="gc-set-tipo">' + (s.categoria||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;') + '</div>')
     + '<div class="gc-set-name">' + _displayName + '</div>'
     + eH + mH
     + '<div class="gc-set-fecha">' + smDate(s.fecha) + '</div>';
@@ -7272,8 +7286,8 @@ function smBuildCard(s, delay){
   var rows = '';
   // Todo entra siempre en la tarjeta: hasta tres géneros, y la fecha junto al número de set.
   var gen3 = String(genre||'').split(/\s*[·,\/|]\s*/).filter(Boolean).slice(0,3).join(' · ');
-  rows += '<div class="ficha-row"><span class="k">Tipo</span><span class="v">' + (s.categoria || '') + '</span></div>';
-  if(gen3) rows += '<div class="ficha-row"><span class="k">G&eacute;nero</span><span class="v">' + gen3 + '</span></div>';
+  if(!enJam) rows += '<div class="ficha-row"><span class="k">Tipo</span><span class="v">' + (s.categoria || '') + '</span></div>';
+  if(gen3) rows += '<div class="ficha-row"><span class="k">G&eacute;nero</span><span class="v v-gen">' + gen3 + '</span></div>';
   if(s.fecha) rows += '<div class="ficha-row"><span class="k">Fecha</span><span class="v">' + smDate(s.fecha) + '</span></div>';
   rows += '<div class="ficha-row"><span class="k">Registro</span><span class="v">' + s.id + (hasMulti ? ' · set ' + chronoNum + ' de ' + allSets.length : '') + '</span></div>';
   ficha.innerHTML =
@@ -7285,6 +7299,16 @@ function smBuildCard(s, delay){
     +   '</div>'
     + '</div>';
   card.appendChild(ficha);
+  // Si los géneros no entran en una línea, se muestran dos (o uno, si los dos son largos): nunca uno cortado.
+  var vg=ficha.querySelector('.v-gen');
+  if(vg){
+    var gs=gen3.split(' · '), ancho=0;
+    var medir=function(){
+      if(!vg.clientWidth || vg.clientWidth===ancho) return; ancho=vg.clientWidth;
+      for(var n=gs.length; n>0; n--){ vg.textContent=gs.slice(0,n).join(' · '); if(vg.scrollWidth<=vg.clientWidth) break; }
+    };
+    card.addEventListener('mouseenter', medir); card.addEventListener('focus', medir);
+  }
   // Listener del botón ABRIR REGISTRO → abre la ficha completa del DJ
   ficha.querySelectorAll('.ficha-btn-archive').forEach(function(btn){
     btn.addEventListener('click', function(e){
@@ -7484,7 +7508,7 @@ function renderJamsInto(c){
     fila.className='jfila'; fila.tabIndex=0; fila.setAttribute('role','group'); fila.setAttribute('aria-label',cat+': '+sets.length+' sets. Deslizá para verlos todos.');
     var copias=Math.max(2, Math.ceil((window.innerWidth*2)/(sets.length*280)));
     for(var v=0; v<copias; v++) sets.forEach(function(s){
-      var k=smBuildCard(s, 0); if(window._revealObs) window._revealObs.unobserve(k);
+      var k=smBuildCard(s, 0, true); if(window._revealObs) window._revealObs.unobserve(k);
       k.classList.remove('reveal-pending');
       if(v>0){ k.setAttribute('aria-hidden','true'); k.tabIndex=-1; }
       fila.appendChild(k);

@@ -13,12 +13,16 @@ const hash=t=>[...t].reduce((h,c)=>(h*31+c.charCodeAt(0))>>>0,7);
 const fecha=f=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(f||'');return m?`${m[3]}.${m[2]}.${m[1]}`:''};
 const ORD=['1er','2do','3er','4to','5to','6to','7mo','8vo','9no','10mo'];
 const SITE='https://archivosecretodellab.com';
-const CSS=`:root{--k:#0a0a0a;--b:#1b00e6;--w:#fff;--m:rgba(255,255,255,.7);--l:rgba(255,255,255,.12)}
-*{box-sizing:border-box;border-radius:0}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--k);color:var(--w);font-family:"IBM Plex Mono",monospace}
+const CSS=`:root{--k:#060606;--b:#1b00e6;--w:#fff;--m:rgba(255,255,255,.7);--l:rgba(255,255,255,.12)}
+*{box-sizing:border-box;border-radius:0}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--k) url('/img/textura-negra.webp') 50% 110px/900px auto;color:var(--w);font-family:"IBM Plex Mono",monospace}
 a{color:inherit;text-decoration:none}p,h1,h2{text-wrap:pretty}
-.hd{display:flex;justify-content:space-between;align-items:center;padding:20px clamp(16px,3vw,40px);border-bottom:1px solid var(--l)}
-.brand{font-family:"Space Mono",monospace;font-weight:700;font-size:13px;letter-spacing:.2em}.cnt{font-size:12px;letter-spacing:.2em;color:var(--m)}
-.nav{display:flex;gap:28px;padding:0 clamp(16px,3vw,40px);border-bottom:1px solid var(--l);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;font-size:12px;letter-spacing:.2em;color:var(--m);white-space:nowrap}.nav::-webkit-scrollbar{display:none}.nav a{padding:14px 0 12px;border-bottom:2px solid transparent;flex:none}.nav .on{color:#fff;border-bottom-color:var(--b)}a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hd{display:flex;justify-content:space-between;align-items:center;height:66px;padding:0 40px}
+.brand{font-family:"Space Mono",monospace;font-weight:700;font-size:14px;letter-spacing:.2em;text-transform:uppercase}.brand:hover{opacity:.6}.hr{display:flex;align-items:center;gap:24px}.cnt{font-size:11px;letter-spacing:.24em;color:rgba(255,255,255,.76);text-transform:uppercase}
+.lock{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;background:rgba(10,10,10,.85);border:1px solid rgba(255,255,255,.12)}.lock:hover{background:rgba(27,0,230,.2);border-color:rgba(27,0,230,.5)}
+.nav,.sub{display:flex;align-items:center;padding:0 40px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;font-size:11px;color:rgba(255,255,255,.76);white-space:nowrap;text-transform:uppercase}.nav::-webkit-scrollbar,.sub::-webkit-scrollbar{display:none}
+.nav{letter-spacing:.22em}.nav a,.sub a{display:flex;align-items:center;flex:none;border-bottom:2px solid transparent}.nav a{height:44px;padding:0 16px}.nav a:hover,.sub a:hover{color:#fff}.nav .on,.sub .on{color:#fff;border-bottom-color:var(--b)}
+.sub{letter-spacing:.18em;position:sticky;top:0;z-index:50;background:rgba(6,6,6,.92)}.sub a{height:38px;padding:0 14px}.sub .on{font-weight:600}
+a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:-2px}
 main{max-width:1180px;margin:0 auto;padding:clamp(24px,4vw,56px) clamp(16px,3vw,40px)}
 .crumb{font-size:12px;letter-spacing:.2em;color:var(--m);text-transform:uppercase;margin-bottom:36px}.crumb b{color:#fff;font-weight:400}
 .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
@@ -34,7 +38,14 @@ h1{font-family:"Space Mono",monospace;font-weight:700;overflow-wrap:anywhere;fon
 .vid{margin:0 0 12px}.vf{position:relative;aspect-ratio:16/9;background:#10101a;border:1px solid rgba(27,0,230,.55)}.vf iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}.poster{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:#10101a;cursor:pointer;display:block}.poster img{width:100%;height:100%;object-fit:cover;display:block}.poster .play{font-size:16px;padding:12px 16px;color:#fff}.tile iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}.vid figcaption{font-size:12px;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;padding:11px 0 8px;color:rgba(255,255,255,.8)}.vid figcaption b{font-weight:600}.sugs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.sg{display:block;border:1px solid var(--l);padding:18px}.sg:hover{border-color:var(--b)}.sn{display:block;font-family:"Space Mono",monospace;font-weight:700;font-size:17px;margin-bottom:6px;text-transform:uppercase}.sgg{display:block;font-size:12px;letter-spacing:.08em;color:var(--m);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sa{display:block;font-size:12px;letter-spacing:.18em;margin-top:18px;text-transform:uppercase}
 .cta{margin-top:clamp(44px,6vw,76px);background:var(--b);padding:clamp(24px,4vw,44px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.cta p{font-family:"Space Mono",monospace;font-weight:700;font-size:clamp(20px,3vw,30px);line-height:1.2;margin:0;max-width:22ch}.cta a{background:#fff;color:#0a0a0a;font-size:12px;letter-spacing:.2em;padding:15px 20px;font-weight:600;text-transform:uppercase}
 footer{border-top:1px solid var(--l);padding:26px clamp(16px,3vw,40px);font-size:12px;line-height:1.9;color:var(--m)}
-@media(max-width:760px){.top,.grid,.sugs{grid-template-columns:1fr}.cnt{display:none}.g{font-size:12px;letter-spacing:.02em}.nav{gap:4px;justify-content:space-between;letter-spacing:.04em;padding:0 12px}.nav a{padding:14px 4px 12px}.lg{display:none}.crumb{letter-spacing:.1em}.crumb a,footer a{display:inline-block;padding:12px 0}.sg{padding:20px 18px}}`;
+@media(max-width:760px){.top,.grid,.sugs{grid-template-columns:1fr}.g{font-size:12px;letter-spacing:.02em}.crumb{letter-spacing:.1em}.crumb a,footer a{display:inline-block;padding:12px 0}.sg{padding:20px 18px}}
+@media(max-width:700px){.hd{height:52px;padding:0 16px}.brand{font-size:12px;letter-spacing:.14em}.hr{gap:12px}.cnt{letter-spacing:.16em}.nav{justify-content:space-between;padding:0 12px;font-size:12px;letter-spacing:.04em}.nav a{padding:0 6px}.lg{display:none}.sub{padding:0 12px;letter-spacing:.12em}.sub a{height:44px;padding:0 10px}}
+@media(max-width:380px){.brand{font-size:11px}}@media(max-width:360px){.nav{font-size:11px;letter-spacing:0}.nav a{padding:0 4px}}`;
+// Encabezado y menús: iguales a los de index.html
+const CAB=`<header class="hd"><a class="brand" href="/">Archivo Secreto del Lab</a><div class="hr"><span class="cnt">+200 Sets</span><a class="lock" href="/?panel=1" rel="nofollow" aria-label="Acceso del equipo" title="Acceso del equipo"><svg width="14" height="16" viewBox="0 0 14 16" fill="none"><rect x="1.5" y="7" width="11" height="8.5" rx="1.75" stroke="#1B00E6" stroke-width="1.4"/><path d="M3.75 7V4.5C3.75 2.98 4.98 1.75 6.5 1.75C8.02 1.75 9.25 2.98 9.25 4.5V7" stroke="#1B00E6" stroke-width="1.4" stroke-linecap="round"/><circle cx="6.5" cy="11.2" r="1" fill="#1B00E6"/></svg></a></div></header>
+<nav class="nav" aria-label="Principal"><a href="/">Inicio</a><a class="on" href="/djsets">DJ Sets</a><a href="/grabatuset">Grabá tu set</a><a href="/alquilerdeequipos">Alquiler<span class="lg">&nbsp;de equipos</span></a></nav>
+<nav class="sub" aria-label="DJ Sets"><a href="/djsets">Todos los Sets</a><a href="/djsets?sub=jams">DJ JAM</a><a href="/djsets?sub=common">Common Livesets</a><a href="/djsets?sub=custom">Custom Livesets</a><a href="/djsets?sub=public">Archivo Público</a><a class="on" href="/djsdelarchivo">Descubrí quiénes han sido parte →</a></nav>
+<script>(function(){var a=document.querySelector('.sub .on'),s=a.parentNode;s.scrollLeft=Math.max(0,a.offsetLeft-s.offsetLeft-12)})()</script>`;
 const TRACK=`<script async src="https://www.googletagmanager.com/gtag/js?id=G-10WE08DXZN"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-10WE08DXZN');</script>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1133425549194108');fbq('track','PageView');</script>`;
@@ -46,7 +57,7 @@ function pagina(d){
  const n=String(d.sets.length).padStart(2,'0'),foto=SITE+d.foto;
  const desc=`${N} en el Archivo Secreto del Lab: ${lista(g.map(x=>x.toLowerCase()))}. Mirá ${d.sets.length>1?'sus '+d.sets.length+' sets registrados':'su set registrado'} en Buenos Aires.`;
  const ult=d.sets[d.sets.length-1],ytU=ytId(ult.yt);
- const ld=[...(ytU?[{"@context":"https://schema.org","@type":"VideoObject",name:`${N}: set ${ult.id} | Archivo Secreto del Lab`,description:`Set de ${N} en el Archivo Secreto del Lab, ${ult.etiqueta}. ${g.join(', ')}.`,thumbnailUrl:ult.cover.startsWith('http')?ult.cover:SITE+ult.cover,uploadDate:`${ult.fecha||'2026-01-01'}T12:00:00-03:00`,embedUrl:`https://www.youtube-nocookie.com/embed/${ytU}`,url:`https://www.youtube.com/watch?v=${ytU}`}]:[]),{"@context":"https://schema.org","@type":"ProfilePage",url:u,name:`${N} | Archivo Secreto del Lab`,mainEntity:{"@type":"Person",name:N,description:d.bio,image:foto,genre:g,...(d.ig.length?{sameAs:d.ig.map(h=>'https://www.instagram.com/'+h+'/')}:{})}},{"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Archivo",item:SITE+'/'},{"@type":"ListItem",position:2,name:"DJs",item:SITE+'/dj/'},{"@type":"ListItem",position:3,name:N,item:u}]}];
+ const ld=[...(ytU?[{"@context":"https://schema.org","@type":"VideoObject",name:`${N}: set ${ult.id} | Archivo Secreto del Lab`,description:`Set de ${N} en el Archivo Secreto del Lab, ${ult.etiqueta}. ${g.join(', ')}.`,thumbnailUrl:ult.cover.startsWith('http')?ult.cover:SITE+ult.cover,uploadDate:`${ult.fecha||'2026-01-01'}T12:00:00-03:00`,embedUrl:`https://www.youtube-nocookie.com/embed/${ytU}`,url:`https://www.youtube.com/watch?v=${ytU}`}]:[]),{"@context":"https://schema.org","@type":"ProfilePage",url:u,name:`${N} | Archivo Secreto del Lab`,mainEntity:{"@type":"Person",name:N,description:d.bio,image:foto,genre:g,...(d.ig.length?{sameAs:d.ig.map(h=>'https://www.instagram.com/'+h+'/')}:{})}},{"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Archivo",item:SITE+'/'},{"@type":"ListItem",position:2,name:"DJs",item:SITE+'/djsdelarchivo'},{"@type":"ListItem",position:3,name:N,item:u}]}];
  const tiles=[...d.sets].slice(0,-1).reverse().map(s=>`<a class="tile" data-yt="${ytId(s.yt)}" href="${esc(s.yt)}" target="_blank" rel="noopener"><img src="${esc(mini(s.cover))}" alt="${esc(N)}, set ${esc(s.id)} en el Archivo Secreto del Lab" loading="lazy"><span class="play">▶</span><span class="tl"><b>${esc(s.id)}</b>${s.ord?' · '+esc(s.ord):''}<br>${esc(s.etiqueta)}</span></a>`).join('');
  const sug=d.sug.map(x=>`<a class="sg" href="${esc(x.href)}"><span class="sn">${esc(x.artist)}</span><span class="sgg">${esc(x.g)}</span><span class="sa">Ver ficha →</span></a>`).join('');
  const ig=(d.ig.length?`<div class="row"><span>Instagram</span><span class="hs">${d.ig.map(h=>`<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener">@${h}</a>`).join(' ')}</span></div>`:'')+(d.yt?`<div class="row"><span>YouTube</span><a href="${esc(d.yt)}" target="_blank" rel="noopener">${esc(d.yt.replace(/^.*youtube\.com\//,''))}</a></div>`:'');
@@ -58,9 +69,8 @@ ${TRACK}
 <link rel="icon" type="image/png" href="/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>
 <style>${CSS}</style></head><body>
-<header class="hd"><a class="brand" href="/">ARCHIVO SECRETO DEL LAB</a><span class="cnt">+200 SETS</span></header>
-<nav class="nav" aria-label="Principal"><a href="/">INICIO</a><a class="on" href="/?ir=djsets">DJ SETS</a><a href="/?ir=agenda">GRABÁ TU SET</a><a href="/?ir=renta">ALQUILER<span class="lg">&nbsp;DE EQUIPOS</span></a></nav>
-<main><div class="crumb"><a href="/">Archivo</a> / <a href="/dj/">DJs</a> / <b>${esc(d.artist)}</b></div>
+${CAB}
+<main><div class="crumb"><a href="/">Archivo</a> / <a href="/djsdelarchivo">DJs</a> / <b>${esc(d.artist)}</b></div>
 <section class="top"><div class="ph">${d.foto?`<img src="${esc(encodeURI(decodeURI(mini(d.foto))))}" alt="${esc(N)}, DJ en el Archivo Secreto del Lab">`:''}</div>
 <div><span class="k">Archivo · Buenos Aires</span><h1>${esc(d.artist)}</h1><div class="g">${esc(g.join(' · '))}</div>
 <p class="bio">${esc(d.bio)}</p>
@@ -69,7 +79,7 @@ ${TRACK}
 ${ytU?`<figure class="vid"><div class="vf"><iframe src="https://www.youtube-nocookie.com/embed/${ytU}" title="${esc(N)}, set ${esc(ult.id)} en el Archivo Secreto del Lab" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><button type="button" class="poster" data-yt="${ytU}" aria-label="Reproducir el set de ${esc(N)}"><img src="${esc(mini(ult.cover))}" alt="${esc(N)}, set ${esc(ult.id)} en el Archivo Secreto del Lab"><span class="play">▶</span></button></div><figcaption><b>${esc(ult.id)}</b>${ult.ord?' · '+esc(ult.ord):''} · ${esc(ult.etiqueta)}</figcaption></figure>`:''}
 ${tiles?`<div class="grid">${tiles}</div>`:''}
 <div class="sec"><h2>Descubrí otros DJs del Archivo</h2></div><div class="sugs">${sug}</div>
-<section class="cta"><p>¿Querés que tu set sea el próximo en el Archivo?</p><a href="/?ir=agenda">→ Grabá tu set</a></section></main>
+<section class="cta"><p>¿Querés que tu set sea el próximo en el Archivo?</p><a href="/grabatuset">→ Grabá tu set</a></section></main>
 <footer>Archivo Secreto del Lab · Buenos Aires · Todos los días, con reserva previa<br><a href="https://www.instagram.com/archivosecretodellab" target="_blank" rel="noopener">@archivosecretodellab</a> · <a href="mailto:produccion@archivosecretodellab.com">produccion@archivosecretodellab.com</a> · <a href="/#privacidad">Política de privacidad</a></footer>
 <script>(function(){function src(id){return 'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0'}
 document.addEventListener('click',function(e){var p=e.target.closest&&e.target.closest('.poster');if(p){var f=p.parentNode.querySelector('iframe');f.src=src(p.dataset.yt);p.remove();return}
@@ -115,9 +125,9 @@ const hoy=data.pil.map(ultima).sort().pop();
 const cuenta={};data.pil.forEach(d=>gen(d.genre).forEach(g=>{const k=g.toLowerCase();cuenta[k]=cuenta[k]||{n:0,g};cuenta[k].n++}));
 const chips=Object.values(cuenta).sort((a,c)=>c.n-a.n).slice(0,10).map(x=>x.g);
 const dir=[...data.pil].sort((a,c)=>norm(a.artist).localeCompare(norm(c.artist))).map(d=>{const gs=gen(d.genre);return `<a class="dt" href="/dj/${d.slug}/" data-n="${esc(norm(d.artist))}" data-g="${esc(gs.join('|').toLowerCase())}">${d.foto?`<img src="${esc(encodeURI(decodeURI(mini(d.foto))))}" alt="${esc(d.artist.toUpperCase())}, DJ en el Archivo Secreto del Lab" loading="lazy">`:''}<span class="dc">${String(d.sets.length).padStart(2,'0')}</span><span class="dx"><b>${esc(d.artist)}</b><i>${esc(gs.slice(0,2).join(' · '))}</i></span></a>`}).join('');
-const CSSD=`.dh{padding:clamp(12px,3vw,32px) 0 clamp(24px,3vw,36px)}.dh h1{font-size:clamp(46px,10vw,128px);margin:14px 0 18px;max-width:9ch}.dh p{font-size:15px;line-height:1.7;color:rgba(255,255,255,.78);max-width:52ch;margin:0}
-.dc1{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.ch{background:transparent;border:1px solid var(--l);color:#fff;font:inherit;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 12px;cursor:pointer}.ch:hover{border-color:var(--b)}.ch.on{background:var(--b);border-color:var(--b)}
-.dq{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.3);color:#fff;font:inherit;font-size:14px;padding:12px 0;margin-bottom:24px;outline:0}.dq:focus{border-bottom-color:#fff}.dq::placeholder{color:var(--m)}
+const CSSD=`main.dm{max-width:none;padding:26px 40px 56px}.dh{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:18px}.dh h1{font-size:22px;line-height:1.3;letter-spacing:-.02em;margin:0}.dh span{font-size:12px;letter-spacing:.08em;color:rgba(255,255,255,.76)}
+.dc1{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0 0 20px}.ch{background:none;border:1px solid var(--l);color:rgba(255,255,255,.76);font:inherit;font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:7px 15px;cursor:pointer}.ch:hover,.ch.on{background:var(--b);border-color:var(--b);color:#fff}
+.dq{width:220px;margin-left:auto;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.3);color:#fff;font:inherit;font-size:12px;letter-spacing:.06em;padding:6px 0;outline:0}.dq:focus{border-bottom-color:#fff}.dq::placeholder{color:rgba(255,255,255,.6)}
 .dg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.dt{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#10101a}.dt[hidden]{display:none}
 .dt img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;filter:grayscale(1) contrast(1.15) brightness(.82);transform:scale(1.01);transition:filter .4s ease,transform .5s ease}
 .dt::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#0a0a0a 2%,rgba(27,0,230,.72) 46%,rgba(27,0,230,.22) 100%);transition:opacity .4s ease;pointer-events:none}
@@ -126,34 +136,34 @@ const CSSD=`.dh{padding:clamp(12px,3vw,32px) 0 clamp(24px,3vw,36px)}.dh h1{font-
 .dt.on img,.dt:focus-visible img{filter:none;transform:scale(1.04)}.dt.on::after,.dt:focus-visible::after{opacity:0}
 @media(hover:hover){.dt:hover img{filter:none;transform:scale(1.04)}.dt:hover::after{opacity:0}}
 .dv{display:none;padding:48px 0;color:var(--m);font-size:14px}.dv.on{display:block}
-@media(max-width:560px){.ch{min-height:44px}}@media(max-width:900px){.dg{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.dg{grid-template-columns:repeat(2,minmax(0,1fr))}.dx{padding:10px}}
+@media(max-width:700px){main.dm{padding:20px 12px 40px}.dh{gap:4px 12px}.dc1{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px;margin:0 -12px 6px;padding:0 12px}.dc1::-webkit-scrollbar{display:none}.ch{flex:none;min-height:44px;letter-spacing:.1em}.dh .dq{display:none}.dqm{display:block!important;width:100%;font-size:16px;min-height:44px;margin:0 0 16px}}@media(max-width:900px){.dg{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.dg{grid-template-columns:repeat(2,minmax(0,1fr))}.dx{padding:10px}}
 @media(prefers-reduced-motion:reduce){.dt img,.dt::after{transition:none}}`;
-const JSD=`(function(){var q=document.getElementById('q'),ts=[].slice.call(document.querySelectorAll('.dt')),cs=[].slice.call(document.querySelectorAll('.ch')),v=document.getElementById('dv'),g='';
+const JSD=`(function(){var qs=[].slice.call(document.querySelectorAll('.dq')),q=qs[0],dn=document.getElementById('dn'),ts=[].slice.call(document.querySelectorAll('.dt')),cs=[].slice.call(document.querySelectorAll('.ch')),v=document.getElementById('dv'),g='';
 function n(t){return String(t||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/Ø/gi,'O').toUpperCase().trim()}
-function f(){var s=n(q.value),c=0;ts.forEach(function(t){var ok=(!s||t.dataset.n.indexOf(s)>-1)&&(!g||t.dataset.g.split('|').indexOf(g)>-1);t.hidden=!ok;if(ok)c++});v.classList.toggle('on',!c)}
-q.addEventListener('input',f);cs.forEach(function(b){b.addEventListener('click',function(){var a=b.classList.contains('on');cs.forEach(function(x){x.classList.remove('on')});if(!a){b.classList.add('on');g=b.dataset.g}else g='';f()})});
+function f(){var s=n(q.value),c=0;ts.forEach(function(t){var ok=(!s||t.dataset.n.indexOf(s)>-1)&&(!g||t.dataset.g.split('|').indexOf(g)>-1);t.hidden=!ok;if(ok)c++});v.classList.toggle('on',!c);dn.textContent=c+(c===1?' ficha':' fichas')}
+qs.forEach(function(x){x.addEventListener('input',function(){q=x;f()})});cs.forEach(function(b){b.addEventListener('click',function(){var a=b.classList.contains('on');cs.forEach(function(x){x.classList.remove('on')});if(!a){b.classList.add('on');g=b.dataset.g}else g='';f()})});
 if(window.matchMedia&&matchMedia('(hover:none)').matches&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('on',e.isIntersecting)})},{rootMargin:'-38% 0px -38% 0px'});ts.forEach(function(t){o.observe(t)})}
 })();`;
-fs.writeFileSync(`${OUT}/index.html`,`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+const DIRECTORIO=`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 ${TRACK}
 <title>DJs del Archivo: la escena electrónica de Buenos Aires | Archivo Secreto del Lab</title>
-<meta name="description" content="Todos los DJs registrados en el Archivo Secreto del Lab, el registro audiovisual de la escena electrónica de Buenos Aires. Conocé a cada artista y sus sets."><link rel="canonical" href="${SITE}/dj/">
-<meta property="og:title" content="DJs del Archivo | Archivo Secreto del Lab"><meta property="og:url" content="${SITE}/dj/"><meta property="og:image" content="${SITE}/img/og-cover.jpg">
+<meta name="description" content="Todos los DJs registrados en el Archivo Secreto del Lab, el registro audiovisual de la escena electrónica de Buenos Aires. Conocé a cada artista y sus sets."><link rel="canonical" href="${SITE}/djsdelarchivo">
+<meta property="og:title" content="DJs del Archivo | Archivo Secreto del Lab"><meta property="og:url" content="${SITE}/djsdelarchivo"><meta property="og:image" content="${SITE}/img/og-cover.jpg">
 <link rel="icon" type="image/png" href="/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>${CSS}${CSSD}</style></head><body>
-<header class="hd"><a class="brand" href="/">ARCHIVO SECRETO DEL LAB</a><span class="cnt">+200 SETS</span></header>
-<nav class="nav" aria-label="Principal"><a href="/">INICIO</a><a class="on" href="/?ir=djsets">DJ SETS</a><a href="/?ir=agenda">GRABÁ TU SET</a><a href="/?ir=renta">ALQUILER<span class="lg">&nbsp;DE EQUIPOS</span></a></nav>
-<main><div class="crumb"><a href="/">Archivo</a> / <b>DJs</b></div>
-<section class="dh"><span class="k">Registro permanente</span><h1>DJs del Archivo</h1><p>Cada artista que pasó por la cabina queda en el registro. Entrá a su ficha, mirá sus sets y descubrí la escena electrónica de Buenos Aires.</p></section>
+${CAB}
+<main class="dm"><section class="dh"><h1>DJS DEL ARCHIVO</h1><span id="dn">${data.pil.length} fichas</span><input class="dq" type="search" placeholder="Buscar artista..." aria-label="Buscar artista"></section>
 <div class="dc1">${chips.map(g=>`<button type="button" class="ch" data-g="${esc(g.toLowerCase())}">${esc(g)}</button>`).join('')}</div>
-<input class="dq" id="q" type="search" placeholder="Buscar artista..." aria-label="Buscar artista">
+<input class="dq dqm" style="display:none" type="search" placeholder="Buscar artista..." aria-label="Buscar artista">
 <div class="dg">${dir}</div><div class="dv" id="dv">No encontramos artistas con esa búsqueda.</div>
-<section class="cta"><p>¿Querés que tu set sea el próximo en el Archivo?</p><a href="/?ir=agenda">→ Grabá tu set</a></section></main>
+<section class="cta"><p>¿Querés que tu set sea el próximo en el Archivo?</p><a href="/grabatuset">→ Grabá tu set</a></section></main>
 <footer>Archivo Secreto del Lab · Buenos Aires · Todos los días, con reserva previa<br><a href="https://www.instagram.com/archivosecretodellab" target="_blank" rel="noopener">@archivosecretodellab</a> · <a href="mailto:produccion@archivosecretodellab.com">produccion@archivosecretodellab.com</a> · <a href="/#privacidad">Política de privacidad</a></footer>
-<script>${JSD}</script></body></html>`);
+<script>${JSD}</script></body></html>`;
+// La dirección vieja (/dj/) lleva a la nueva
+fs.writeFileSync(`${OUT}/index.html`,`<!doctype html><html lang="es"><head><meta charset="utf-8"><title>DJs del Archivo | Archivo Secreto del Lab</title><link rel="canonical" href="${SITE}/djsdelarchivo"><meta http-equiv="refresh" content="0;url=/djsdelarchivo"></head><body><a href="/djsdelarchivo">DJs del Archivo</a></body></html>`);
 fs.writeFileSync(`${OUT}/paginas.json`,JSON.stringify(mapa));
 if(data.pil.length<100)throw new Error('Muy pocas páginas: no se reemplaza nada');
-fs.rmSync('dj',{recursive:true,force:true});fs.renameSync(OUT,'dj');
-fs.writeFileSync('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>${SITE}/</loc>\n    <lastmod>${hoy}</lastmod>\n  </url>\n  <url>\n    <loc>${SITE}/dj/</loc>\n    <lastmod>${hoy}</lastmod>\n  </url>\n`+data.pil.map(d=>`  <url>\n    <loc>${SITE}/dj/${d.slug}/</loc>\n    <lastmod>${ultima(d)}</lastmod>\n  </url>\n`).join('')+`</urlset>\n`);
+fs.rmSync('dj',{recursive:true,force:true});fs.renameSync(OUT,'dj');fs.writeFileSync('djsdelarchivo.html',DIRECTORIO);
+fs.writeFileSync('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>${SITE}/</loc>\n    <lastmod>${hoy}</lastmod>\n  </url>\n`+['djsets','grabatuset','alquilerdeequipos','djsdelarchivo'].map(u=>`  <url>\n    <loc>${SITE}/${u}</loc>\n    <lastmod>${hoy}</lastmod>\n  </url>\n`).join('')+data.pil.map(d=>`  <url>\n    <loc>${SITE}/dj/${d.slug}/</loc>\n    <lastmod>${ultima(d)}</lastmod>\n  </url>\n`).join('')+`</urlset>\n`);
 console.log('PAGINAS',pages.length,'DJS sin pagina',data.fuera);console.log(avisos.join('\n'));
 await b.close()})()
