@@ -4,7 +4,7 @@
 const fs=require('fs'),SITE='https://archivosecretodellab.com',src=fs.readFileSync('index.html','utf8');
 const R=[
  ['djsets','djsets','DJ sets grabados en Buenos Aires | Archivo Secreto del Lab','Más de 200 DJ sets de la escena electrónica de Buenos Aires: DJ JAM, Common Livesets, Custom Livesets y Archivo Público. Mirá los sets y conocé a cada artista.'],
- ['grabatuset','agenda','Grabá tu DJ set en Buenos Aires | Archivo Secreto del Lab','Grabá tu DJ set en Buenos Aires con video editado, audio masterizado, fotos y clips. Mirá los valores, elegí tu fecha y reservá online.'],
+ ['grabatuset','agenda','Grabá tu DJ set en Buenos Aires | Archivo Secreto del Lab','Grabá tu DJ set en Buenos Aires con video editado, audio masterizado, fotos y clips. Mirá los valores, dejá tus datos y te escribimos.'],
  ['alquilerdeequipos','renta','Alquiler de equipos para DJ en Buenos Aires | Archivo Secreto del Lab','Alquiler de equipos para DJ en Buenos Aires: controladora, monitores y sonido para tu fecha. Consultá valores y disponibilidad.']];
 const e=t=>t.replace(/&/g,'&amp;').replace(/"/g,'&quot;');
 for(const [ruta,pg,tit,desc] of R){
