@@ -186,7 +186,7 @@
    "name": "¿Qué equipo hay en cabina?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Todos los días, Pioneer XDJ-RX2. En la DJ JAM, CDJ-2000NXS2 con mixer DJM-900NXS2: son fechas especiales con cupos limitados, a $90.000 el set solo y $110.000 el B2B, y las anunciamos en Instagram. ¿Querés CDJ otro día o que vayamos a donde estés? Eso es un Set Custom. Si tocás con vinilos, controlador o tu propio mixer, avisanos antes de la sesión para coordinarlo."
+    "text": "Todos los días, Pioneer XDJ-RX2. En la DJ JAM, CDJ-2000NXS2 con mixer DJM-900NXS2: son fechas especiales, a $90.000 el set solo y $110.000 el B2B, y las anunciamos en Instagram. ¿Querés CDJ otro día o que vayamos a donde estés? Eso es un Set Custom. Si tocás con vinilos, controlador o tu propio mixer, avisanos antes de la sesión para coordinarlo."
    }
   },
   {
@@ -2330,6 +2330,23 @@ a.nt,a.snt,a.logo,a.cta{text-decoration:none}a.logo{color:inherit}
       @media (prefers-reduced-motion:reduce){.gts *{transition:none!important}}
       /* ── Grabá tu set: menos negro, todo a la misma escala ── */
 .gts-wrap{max-width:1280px}
+/* DJ JAM: dos mitades en espejo (explicación | postulación), con eje al centro y el pie a la misma altura */
+.gts-jam{background:none}
+.gts-jam-body{gap:0;border-top:1px solid var(--g-line);padding:0}
+.gts-jam-col{display:flex;flex-direction:column;min-width:0;padding:clamp(28px,3.4vw,48px) clamp(24px,4vw,40px)}
+.gts-jam-col+.gts-jam-col{border-left:1px solid var(--g-line)}
+.gts-jam-col .gts-h3{font-size:clamp(21px,1.9vw,26px);line-height:1.2;margin:0 0 18px}
+.gts-jam-col .gts-p{margin:0 0 14px}
+.gts-jam-col #gts-jam-p{margin-bottom:24px}
+.gts-jam-vos{color:#fff}
+#gts-jam-form{display:flex;flex-direction:column;flex:1}
+#gts-jam-form .gts-field{margin-bottom:22px}
+.gts-jam-pie{margin-top:auto;padding-top:14px}
+.gts-jam-pie .gts-fine{margin:12px 0 0!important}
+.gts-jam-faces{margin:0}.gts-jam-faces img:nth-child(n+7){display:none}
+@media(max-width:900px){.gts-jam-col+.gts-jam-col{border-left:0;border-top:1px solid var(--g-line)}}
+/* Franja central: negro pleno detrás del contenido; la textura queda a los costados y un punto más clara */
+#pg-agenda,#pg-renta{background:linear-gradient(90deg,rgba(27,0,230,.16) calc(50% - 641px),rgba(255,255,255,.16) calc(50% - 641px),rgba(255,255,255,.16) calc(50% - 640px),#000 calc(50% - 640px),#000 calc(50% + 640px),rgba(255,255,255,.16) calc(50% + 640px),rgba(255,255,255,.16) calc(50% + 641px),rgba(27,0,230,.16) calc(50% + 641px)),#060606 url('/img/textura-negra.webp') 50% 0/900px auto}
 .gts-sec{padding-top:clamp(48px,5.4vw,80px)}.gts-top{padding-top:clamp(32px,3.6vw,56px)}
 .gts-wall-top{margin-bottom:clamp(24px,2.6vw,36px)}
 .gts-h2{font-size:clamp(32px,4.3vw,60px);line-height:1.04;text-wrap:balance}.gts-p{font-size:clamp(16px,1.3vw,18px);line-height:1.65;text-wrap:pretty}
@@ -2482,25 +2499,28 @@ a.nt,a.snt,a.logo,a.cta{text-decoration:none}a.logo{color:inherit}
                 <span class="gts-jam-plus" aria-hidden="true">+</span>
               </summary>
               <div class="gts-jam-body">
-                <div>
-                  <p class="gts-jam-big">Cupos limitados.</p>
+                <div class="gts-jam-col">
+                  <div class="gts-h3">Qué es una DJ JAM.</div>
                   <p class="gts-p">Las DJ Jams son fechas en las que artistas de distintos géneros graban su DJ set de una hora, uno detrás de otro. Todos se llevan el material completo.</p>
-                  <p class="gts-p" style="margin-top:12px">Pero ese día sucede algo más que solo grabar: te encontrás con otros artistas que también quieren profesionalizar su carrera, y con un público que celebra cada set, sin importar el género ni la trayectoria.</p>
-                  <p class="gts-p" style="margin-top:12px;color:#fff"><b>Y vos podés ser parte: anotate.</b></p>
-                  <div class="gts-jam-faces" id="gts-jam-faces"></div>
-                  <p class="gts-mono">Set solo $90.000 · B2B $110.000</p>
+                  <p class="gts-p">Pero ese día sucede algo más que solo grabar: te encontrás con otros artistas que también quieren profesionalizar su carrera, y con un público que celebra cada set, sin importar el género ni la trayectoria.</p>
+                  <p class="gts-p gts-jam-vos"><b>Y vos podés ser parte: anotate.</b></p>
+                  <div class="gts-jam-pie">
+                    <div class="gts-jam-faces" id="gts-jam-faces"></div>
+                    <p class="gts-fine">Set solo $90.000 · B2B $110.000</p>
+                  </div>
                 </div>
-                <div>
+                <div class="gts-jam-col">
                   <div class="gts-jam-next" id="gts-jam-next"></div>
                   <div id="gts-jor"></div>
-                  <p class="gts-p" id="gts-jam-p" style="margin-bottom:18px">Dejanos tu nombre y tu mail. La convocatoria sale por Instagram (@archivosecretodellab) y coordinamos tu lugar antes de la jornada.</p>
+                  <div class="gts-h3" id="gts-jam-h">Postulate a la próxima jornada.</div>
+                  <p class="gts-p" id="gts-jam-p">Dejanos tu nombre y tu mail. La convocatoria sale por Instagram (@archivosecretodellab) y coordinamos tu lugar antes de la jornada.</p>
                   <div id="gts-jam-form">
                     <div class="gts-field"><label for="gts-jam-n">Nombre artístico</label><input class="gts-in" id="gts-jam-n" autocomplete="nickname" placeholder="Tu nombre de DJ o proyecto"></div>
                     <div class="gts-field"><label for="gts-jam-e">Email</label><input class="gts-in" id="gts-jam-e" type="email" inputmode="email" autocomplete="email" placeholder="tu@email.com"></div>
                     <label class="gts-check"><input type="checkbox" id="gts-jam-ok"> Quiero recibir novedades del Archivo por mail.</label>
-                    <button class="gts-btn" type="button" style="width:100%" onclick="GTS.sendJam()">Postularme <span class="arr">→</span></button>
+                    <div class="gts-jam-pie"><button class="gts-btn" type="button" style="width:100%" onclick="GTS.sendJam()">Postularme <span class="arr">→</span></button>
                     <div class="gts-err" id="gts-jam-err" role="alert"></div>
-                    <p class="gts-fine" style="margin-top:6px">Al postularte, aceptás nuestra <button type="button" class="gts-priv" onclick="asdlPrivacidad()">Política de privacidad</button>.</p>
+                    <p class="gts-fine" style="margin-top:6px">Al postularte, aceptás nuestra <button type="button" class="gts-priv" onclick="asdlPrivacidad()">Política de privacidad</button>.</p></div>
                   </div>
                 </div>
               </div>
@@ -2515,7 +2535,7 @@ a.nt,a.snt,a.logo,a.cta{text-decoration:none}a.logo{color:inherit}
             <h2 class="gts-h2">Antes de venir.</h2>
             <div class="gts-faq">
               <details><summary><em>01</em>¿Qué tengo que traer?</summary><p>Tus tracks en USB (analizados en Rekordbox) y tus auriculares. Si no tenés, te alquilamos unos por $10.000. Llegá mínimo 10 minutos antes. Si llegás tarde, la demora se descuenta de tu set. Si pasa los 20 minutos, hay que reagendar y la seña se pierde.</p></details>
-              <details><summary><em>02</em>¿Qué equipo hay en cabina?</summary><p>Todos los días, Pioneer XDJ-RX2. En la DJ JAM, CDJ-2000NXS2 con mixer DJM-900NXS2: son fechas especiales con cupos limitados, a $90.000 el set solo y $110.000 el B2B, y las anunciamos en Instagram. ¿Querés CDJ otro día o que vayamos a donde estés? Eso es un Set Custom. Si tocás con vinilos, controlador o tu propio mixer, avisanos antes de la sesión para coordinarlo.</p></details>
+              <details><summary><em>02</em>¿Qué equipo hay en cabina?</summary><p>Todos los días, Pioneer XDJ-RX2. En la DJ JAM, CDJ-2000NXS2 con mixer DJM-900NXS2: son fechas especiales, a $90.000 el set solo y $110.000 el B2B, y las anunciamos en Instagram. ¿Querés CDJ otro día o que vayamos a donde estés? Eso es un Set Custom. Si tocás con vinilos, controlador o tu propio mixer, avisanos antes de la sesión para coordinarlo.</p></details>
               <details><summary><em>03</em>¿Cómo reservo mi fecha?</summary><p>En menos de 24 hs te escribimos por WhatsApp para coordinar el día y la hora. Ahí te pasamos los datos de Mercado Pago para la seña de $40.000, que deja tu fecha reservada. La seña no tiene devolución, se descuenta del total y con ella te pasamos la dirección.</p></details>
               <details><summary><em>04</em>¿Cómo pago el resto?</summary><p>La seña se descuenta del total. El resto lo pagás el día de la grabación, en efectivo o por transferencia.</p></details>
               <details><summary><em>05</em>¿Puedo cambiar la fecha o cancelar?</summary><p>Sí, podés reprogramar: avisanos con al menos 48 hs de anticipación y elegí una nueva fecha dentro de los 12 días siguientes. La seña no tiene devolución: si cancelás, se pierde.</p></details>
